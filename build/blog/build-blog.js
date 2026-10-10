@@ -499,7 +499,8 @@ function preparePostContext(post, blogConfig, buildTimestamp) {
             twitter_image_width: String(post.hero.width || 1200),
             twitter_image_height: String(post.hero.height || 630),
             og_type: 'article',
-            title: `${post.title} | ${siteName} Blog`,
+            // seoTitle: optional <title> tuned to the search query; the H1 keeps post.title.
+            title: post.seoTitle || `${post.title} | ${siteName} Blog`,
             description: post.description,
             og_title: post.title,
             og_description: post.description,

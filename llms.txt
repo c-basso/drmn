@@ -32,8 +32,8 @@
 
 ## How-To Guides
 
-- [What Makes a Good White Noise App for iPhone](https://drmn.xyz/guides/white-noise-app/): A white noise app for iPhone needs gapless looping, background playback, a fade-out timer, and offline support. How to check for all four and set up DRMN tonight.
-- [Sound Machine App vs Bedside Machine: Which Should You Buy?](https://drmn.xyz/guides/sound-machine-app/): A sound machine app plays the same masking audio as a $50–$100 bedside device, adds mixing and fade timers, and travels with you. When hardware still wins, and how to set up your iPhone as a sleep sound machine.
+- [What Makes a Good White Noise App for iPhone](https://drmn.xyz/guides/white-noise-app/): Choosing a white noise app for iPhone? Check for gapless loops, screen-off playback, a fade-out timer and offline mode, then play white noise all night.
+- [Sound Machine App vs Bedside Machine: Which Should You Buy?](https://drmn.xyz/guides/sound-machine-app/): Can a sound machine app for sleep replace a $50 bedside device? What an iPhone app adds (mixing, fade timer, travel), when hardware still wins, and setup.
 - [The Best Sounds for Sleep, Ranked by What Wakes You](https://drmn.xyz/guides/best-sounds-for-sleep/): White, pink, and brown noise, rain, fan, and ocean waves compared: which sound to sleep to for traffic, snoring, racing thoughts, or a too-quiet room, and how to test each one.
 - [How to Fall Asleep Fast Using Sound](https://drmn.xyz/guides/fall-asleep-fast/): How to fall asleep faster with sound conditioning: the same steady audio cue every night trains your brain to switch off. The 15-minute routine, step by step, with exact settings in DRMN.
 - [Rain Sounds for Sleeping: Why They Work and How to Use Them](https://drmn.xyz/guides/rain-sounds-for-sleeping/): Rain sounds sit close to pink noise: broadband masking with a natural texture most brains accept instantly. Why rain beats pure white noise for many sleepers, and the rain + brown noise mix to try first.
