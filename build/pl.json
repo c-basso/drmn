@@ -35,7 +35,7 @@
     "app_name": "DRMN",
     "title": "Biały szum i dźwięki do snu na iPhone",
     "tagline": "Zasypiaj szybciej dzięki stabilnemu dźwiękowi ambient na iPhonie. DRMN łączy deszcz, wentylator, biały i brązowy szum, dźwięki natury, mix, tryb offline i oszczędny timer snu.",
-    "tldr": "DRMN to darmowa aplikacja iOS z dźwiękami do snu, która pomaga zasypiać o 30–50 % szybciej. Darmowa wersja: deszcz, wentylator, biały szum, timer 1 h, offline, mix i optymalizacja baterii. Pobierz za darmo z App Store.",
+    "tldr": "DRMN to darmowa aplikacja iOS z dźwiękami do snu, która pomaga zasypiać szybciej. Darmowa wersja: deszcz, wentylator, biały szum, timer 1 h, offline, mix i optymalizacja baterii. Pobierz za darmo z App Store.",
     "download_text": "Pobierz teraz",
     "download_url": "https://apps.apple.com/app/id6746480683",
     "download_aria_label": "Pobierz DRMN za darmo z App Store",
@@ -48,10 +48,6 @@
       {
         "stat": "10 000+",
         "description": "Użytkowników pobrało DRMN z App Store"
-      },
-      {
-        "stat": "30–50 % szybciej",
-        "description": "Średnia poprawa czasu zasypiania"
       },
       {
         "stat": "100 godzin",
@@ -150,7 +146,7 @@
           "<strong>Sygnalizuje odpoczynek mózgowi</strong> — stały dźwięk pomaga uspokoić umysł",
           "<strong>Wspiera głębszy sen</strong> — wybrane częstotliwości wspierają regeneracyjne cykle snu"
         ],
-        "paragraph2": "Ponad 10 000 pobrań w App Store. Użytkownicy zasypiają średnio o 30–50 % szybciej i rzadziej budzą się w nocy. Zacznij dzień z energią."
+        "paragraph2": "Ponad 10 000 pobrań w App Store. Zacznij dzień z energią."
       },
       {
         "title": "Nie tylko do snu — także do koncentracji",
@@ -338,7 +334,7 @@
       },
       {
         "question": "Czy DRMN to dobra aplikacja białego szumu na iPhone?",
-        "answer": "DRMN ma ponad 10 000 pobrań. Zawiera deszcz, wentylator, biały i brązowy szum oraz ponad 100 godzin ambientu i dźwięków natury. Użytkownicy często zasypiają o 30–50 % szybciej, gdy przeszkadza im hałas w tle."
+        "answer": "DRMN ma ponad 10 000 pobrań. Zawiera deszcz, wentylator, biały i brązowy szum oraz ponad 100 godzin ambientu i dźwięków natury."
       },
       {
         "question": "Czy jest darmowa aplikacja białego szumu na iPhone?",

@@ -35,7 +35,7 @@
     "app_name": "DRMN",
     "title": "Tiếng ồn trắng và âm thanh giúp ngủ cho iPhone",
     "tagline": "Chìm vào giấc nhanh hơn với âm ambient ổn định trên iPhone. DRMN kết hợp mưa, quạt, tiếng ồn trắng & nâu, âm thiên nhiên, trộn âm, chế độ ngoại tuyến và hẹn giờ ngủ tiết kiệm pin.",
-    "tldr": "DRMN là ứng dụng âm thanh ngủ iOS giúp bạn ngủ nhanh hơn 30–50%. Phiên bản miễn phí: mưa, quạt, tiếng ồn trắng, hẹn giờ 1 giờ, ngoại tuyến, trộn âm thanh & tối ưu pin. Tải miễn phí trên App Store.",
+    "tldr": "DRMN là ứng dụng âm thanh ngủ iOS giúp bạn ngủ nhanh hơn. Phiên bản miễn phí: mưa, quạt, tiếng ồn trắng, hẹn giờ 1 giờ, ngoại tuyến, trộn âm thanh & tối ưu pin. Tải miễn phí trên App Store.",
     "download_text": "Tải xuống ngay",
     "download_url": "https://apps.apple.com/app/id6746480683",
     "download_aria_label": "Tải DRMN miễn phí trên App Store",
@@ -48,10 +48,6 @@
       {
         "stat": "10.000+",
         "description": "Người dùng đã tải DRMN từ App Store"
-      },
-      {
-        "stat": "Nhanh hơn 30–50%",
-        "description": "Cải thiện trung bình thời gian chìm vào giấc"
       },
       {
         "stat": "100 giờ",
@@ -150,7 +146,7 @@
           "<strong>Báo não nghỉ ngơi</strong> — âm thanh ổn định giúp tâm trí thư giãn",
           "<strong>Khuyến khích giấc ngủ sâu</strong> — tần số được chọn hỗ trợ chu kỳ phục hồi"
         ],
-        "paragraph2": "Hơn 10.000 lượt tải trên App Store. Người dùng báo cáo ngủ nhanh hơn 30–50% & ít thức giữa đêm hơn. Bắt đầu ngày mới tràn đầy năng lượng."
+        "paragraph2": "Hơn 10.000 lượt tải trên App Store. Bắt đầu ngày mới tràn đầy năng lượng."
       },
       {
         "title": "Không chỉ để ngủ — còn để tập trung",
@@ -338,7 +334,7 @@
       },
       {
         "question": "DRMN có phải ứng dụng tiếng ồn trắng tốt cho iPhone không?",
-        "answer": "DRMN có hơn 10.000 lượt tải. Có mưa, quạt, tiếng ồn trắng & nâu, cùng hơn 100 giờ ambient và âm thiên nhiên. Người dùng thường báo ngủ nhanh hơn 30–50% khi tiếng ồn xung quanh làm phiền."
+        "answer": "DRMN có hơn 10.000 lượt tải. Có mưa, quạt, tiếng ồn trắng & nâu, cùng hơn 100 giờ ambient và âm thiên nhiên."
       },
       {
         "question": "Có ứng dụng tiếng ồn trắng miễn phí cho iPhone không?",

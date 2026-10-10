@@ -346,6 +346,29 @@
       border-radius: 999px;
       font-size: 0.8rem;
     }
+    .post-related {
+      margin-top: 2.5rem;
+    }
+    .post-related h2 {
+      font-size: 1.15rem;
+      margin-bottom: 0.75rem;
+    }
+    .post-related ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 0.5rem;
+    }
+    .post-guides ul {
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    }
+    .post-related a {
+      color: var(--color-accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .post-related a:hover { text-decoration: underline; }
     .post-nav {
       display: grid;
       grid-template-columns: 1fr 1fr;

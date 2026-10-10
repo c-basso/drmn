@@ -35,7 +35,7 @@
     "app_name": "DRMN",
     "title": "Hvid støj og søvnlyde til iPhone",
     "tagline": "Fald hurtigere i søvn med stabil ambient lyd på din iPhone. DRMN kombinerer regn, ventilator, hvid og brun støj, naturlyde, mix, offline-tilstand og batterivenlig søvntimer.",
-    "tldr": "DRMN er en gratis iOS søvnlyds-app, der hjælper dig med at falde i søvn 30–50 % hurtigere. Gratis version inkluderer regn, ventilator, hvid støj, 1-times timer, offline-tilstand, lydmix og batterioptimering. Hent gratis i App Store.",
+    "tldr": "DRMN er en gratis iOS søvnlyds-app, der hjælper dig med at falde i søvn hurtigere. Gratis version inkluderer regn, ventilator, hvid støj, 1-times timer, offline-tilstand, lydmix og batterioptimering. Hent gratis i App Store.",
     "download_text": "Hent nu",
     "download_url": "https://apps.apple.com/app/id6746480683",
     "download_aria_label": "Hent DRMN gratis i App Store",
@@ -48,10 +48,6 @@
       {
         "stat": "10.000+",
         "description": "Brugere der har hentet DRMN fra App Store"
-      },
-      {
-        "stat": "30–50 % hurtigere",
-        "description": "Gennemsnitlig forbedring af indsovnning ifølge brugere"
       },
       {
         "stat": "100 timer",
@@ -150,7 +146,7 @@
           "<strong>Signalerer hvile til hjernen</strong> — stabilt lydmiljø hjælper sindet med at slappe af",
           "<strong>Fremmer dybere søvn</strong> — udvalgte frekvenser understøtter mere genoprettende søvncyklusser"
         ],
-        "paragraph2": "Over 10.000 downloads i App Store. Brugere falder i gennemsnit 30–50 % hurtigere i søvn og vågner færre gange om natten. Vågn op frisk og klar til dagen."
+        "paragraph2": "Over 10.000 downloads i App Store. Vågn op frisk og klar til dagen."
       },
       {
         "title": "Ikke kun til søvn—også til fokus",
@@ -338,7 +334,7 @@
       },
       {
         "question": "Er DRMN en god hvid støj-app til iPhone?",
-        "answer": "DRMN har i App Store over 10.000 downloads. Den inkluderer regn, ventilator, hvid og brun støj plus over 100 timers ambient- og naturlyde. Brugere siger ofte, de falder i søvn 30–50 % hurtigere, når baggrundsstøj forstyrrer."
+        "answer": "DRMN har i App Store over 10.000 downloads. Den inkluderer regn, ventilator, hvid og brun støj plus over 100 timers ambient- og naturlyde."
       },
       {
         "question": "Findes der en gratis hvid støj-app til iPhone?",

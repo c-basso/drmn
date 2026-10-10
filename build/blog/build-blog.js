@@ -12,8 +12,12 @@ const {
     FOOTER_TERMS_URL,
     FOOTER_BLOG_URL,
     BLOG_POSTS_PER_PAGE,
+    BLOG_REDIRECTS,
     getAnalyticsContext
 } = require('../constants');
+const { loadGuides } = require('../guides/build-guides');
+
+const RELATED_POSTS_COUNT = 3;
 
 const ROOT_DIR = path.join(__dirname, '..', '..');
 const BLOG_DIR = path.join(__dirname);
@@ -202,7 +206,80 @@ function enrichPosts(posts) {
             : { has_next: false };
     });
 
+    // Related posts: most shared tags first; ties go to newer posts so older, already-indexed
+    // posts pass internal links to newer ones (index is sorted newest-first).
+    enriched.forEach((post) => {
+        const tags = new Set(post.tags.map((t) => t.toLowerCase()));
+        post.related = enriched
+            .map((other, index) => ({
+                other,
+                index,
+                shared: other.tags.filter((t) => tags.has(t.toLowerCase())).length
+            }))
+            .filter(({ other, shared }) => other.slug !== post.slug && shared > 0)
+            .sort((a, b) => b.shared - a.shared || a.index - b.index)
+            .slice(0, RELATED_POSTS_COUNT)
+            .map(({ other }) => ({ title: other.title, url: other.url }));
+    });
+
     return enriched;
+}
+
+function guideLinks() {
+    return loadGuides().map((guide) => ({ title: guide.short_title || guide.card_title, url: `/guides/${guide.slug}/` }));
+}
+
+function redirectHtml(targetPath, title) {
+    const target = targetPath.startsWith('http') ? targetPath : `${SITE_URL.replace(/\/$/, '')}${targetPath}`;
+    return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Redirecting…</title>
+  <link rel="canonical" href="${target}">
+  <meta http-equiv="refresh" content="0; url=${targetPath}">
+  <script>location.replace('${targetPath}');</script>
+</head>
+<body>
+  <p><a href="${targetPath}">Continue to ${title}</a></p>
+</body>
+</html>
+`;
+}
+
+/**
+ * GitHub Pages cannot send 301s, so retired posts and pagination pages that no longer exist
+ * get a noindex page with canonical + instant refresh to their new home.
+ */
+function writeBlogRedirects(posts, totalPages) {
+    const live = new Set(posts.map((post) => post.slug));
+    const guideTitles = new Map(loadGuides().map((g) => [`/guides/${g.slug}/`, g.title]));
+    const postTitles = new Map(posts.map((p) => [p.url, p.title]));
+    for (const [slug, targetPath] of Object.entries(BLOG_REDIRECTS || {})) {
+        if (live.has(slug)) {
+            throw new Error(`BLOG_REDIRECTS has "${slug}" but build/blog/posts/${slug}.json still exists`);
+        }
+        const title = postTitles.get(targetPath) || guideTitles.get(targetPath);
+        if (!title) {
+            throw new Error(`BLOG_REDIRECTS target ${targetPath} for "${slug}" is not a live post or guide`);
+        }
+        const dir = path.join(BLOG_OUT_DIR, slug);
+        ensureDirectoryExists(dir);
+        fs.writeFileSync(path.join(dir, 'index.html'), redirectHtml(targetPath, title), 'utf8');
+        console.log(`↪️  blog/${slug}/ → ${targetPath}`);
+    }
+    const pageDir = path.join(BLOG_OUT_DIR, 'page');
+    if (fs.existsSync(pageDir)) {
+        for (const name of fs.readdirSync(pageDir)) {
+            const n = Number(name);
+            if (Number.isInteger(n) && n > totalPages && fs.existsSync(path.join(pageDir, name, 'index.html'))) {
+                fs.writeFileSync(path.join(pageDir, name, 'index.html'), redirectHtml('/blog/', 'the DRMN Blog'), 'utf8');
+                console.log(`↪️  blog/page/${n}/ → /blog/ (only ${totalPages} page(s) now)`);
+            }
+        }
+    }
 }
 
 function addNofollowToExternalLinks(html) {
@@ -437,7 +514,11 @@ function preparePostContext(post, blogConfig, buildTimestamp) {
             prev: prevNav,
             next: nextNav,
             ai_share: buildAiShareLinks(post.canonical),
-            faq
+            faq,
+            related: post.related || [],
+            has_related: Boolean(post.related && post.related.length),
+            guides: guideLinks(),
+            has_guides: guideLinks().length > 0
         },
         seo: {
             structured_data: structuredData
@@ -719,6 +800,7 @@ async function buildBlog({ buildTimestamp, buildDateIso, currentYear }) {
     }
 
     writeRssFeed(posts, buildDateIso);
+    writeBlogRedirects(posts, totalPages);
 
     const urls = collectBlogUrls(posts, totalPages);
     console.log(`📁 Blog: ${posts.length} post(s), ${totalPages} index page(s)`);

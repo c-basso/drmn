@@ -121,6 +121,28 @@
         {{/each}}
       </section>
       {{/if}}
+
+      {{#if post.has_related}}
+      <section class="post-related" aria-labelledby="post-related-heading">
+        <h2 id="post-related-heading">{{labels.related_title}}</h2>
+        <ul>
+          {{#each post.related as |item|}}
+          <li><a href="{{item.url}}">{{item.title}}</a></li>
+          {{/each}}
+        </ul>
+      </section>
+      {{/if}}
+
+      {{#if post.has_guides}}
+      <section class="post-related post-guides" aria-labelledby="post-guides-heading">
+        <h2 id="post-guides-heading">{{labels.guides_title}}</h2>
+        <ul>
+          {{#each post.guides as |item|}}
+          <li><a href="{{item.url}}">{{item.title}}</a></li>
+          {{/each}}
+        </ul>
+      </section>
+      {{/if}}
     </article>
 
     <nav class="post-nav" aria-label="Post navigation">

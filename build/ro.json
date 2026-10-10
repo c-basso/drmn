@@ -35,7 +35,7 @@
     "app_name": "DRMN",
     "title": "Zgomot alb și sunete de somn pentru iPhone",
     "tagline": "Adormi mai repede cu sunet ambient stabil pe iPhone. DRMN combină ploaia, ventilatorul, zgomotul alb și maro, sunetele din natură, mix, mod offline și un cronometru de somn prietenos cu bateria.",
-    "tldr": "DRMN este o aplicație iOS gratuită cu sunete de somn care te ajută să adormi cu 30–50 % mai repede. Versiunea gratuită include ploaie, ventilator, zgomot alb, cronometru de 1 oră, offline, mix și optimizare baterie. Descarcă gratuit din App Store.",
+    "tldr": "DRMN este o aplicație iOS gratuită cu sunete de somn care te ajută să adormi mai repede. Versiunea gratuită include ploaie, ventilator, zgomot alb, cronometru de 1 oră, offline, mix și optimizare baterie. Descarcă gratuit din App Store.",
     "download_text": "Descarcă acum",
     "download_url": "https://apps.apple.com/app/id6746480683",
     "download_aria_label": "Descarcă DRMN gratuit din App Store",
@@ -48,10 +48,6 @@
       {
         "stat": "10.000+",
         "description": "Utilizatori au descărcat DRMN din App Store"
-      },
-      {
-        "stat": "30–50 % mai repede",
-        "description": "Îmbunătățire medie a timpului de adormire"
       },
       {
         "stat": "100 de ore",
@@ -150,7 +146,7 @@
           "<strong>Semnalează odihnă creierului</strong> — sunetul constant ajută mintea să se calmeze",
           "<strong>Promovează somnul profund</strong> — frecvențe selectate susțin ciclurile regenerative de somn"
         ],
-        "paragraph2": "Peste 10.000 de descărcări în App Store. Utilizatorii adorm în medie cu 30–50 % mai repede și se trezesc mai rar noaptea. Începe ziua cu energie."
+        "paragraph2": "Peste 10.000 de descărcări în App Store. Începe ziua cu energie."
       },
       {
         "title": "Nu doar pentru somn — și pentru concentrare",
@@ -338,7 +334,7 @@
       },
       {
         "question": "Este DRMN o aplicație bună de zgomot alb pentru iPhone?",
-        "answer": "DRMN are peste 10 000 de descărcări. Include ploaie, ventilator, zgomot alb și maro, plus peste 100 de ore de ambient și sunete din natură. Utilizatorii adorm adesea cu 30–50 % mai repede când zgomotul din fundal îi deranjează."
+        "answer": "DRMN are peste 10 000 de descărcări. Include ploaie, ventilator, zgomot alb și maro, plus peste 100 de ore de ambient și sunete din natură."
       },
       {
         "question": "Există o aplicație gratuită de zgomot alb pentru iPhone?",

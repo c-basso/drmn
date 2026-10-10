@@ -35,7 +35,7 @@
     "app_name": "DRMN",
     "title": "iPhone için beyaz gürültü ve uyku sesleri",
     "tagline": "iPhone'unuzda sabit ambient seslerle daha hızlı uykuya dalın. DRMN; yağmur, vantilatör, beyaz ve kahverengi gürültü, doğa sesleri, karıştırma, çevrimdışı mod ve pil dostu uyku zamanlayıcısı sunar.",
-    "tldr": "DRMN, kullanıcıların %30–50 daha hızlı uykuya dalmasına yardımcı olan bir iOS uyku ses makinesi uygulamasıdır. Ücretsiz sürüm: yağmur, vantilatör, beyaz gürültü, 1 saatlik zamanlayıcı, çevrimdışı mod, ses karıştırma ve pil optimizasyonu. App Store'dan ücretsiz indirin.",
+    "tldr": "DRMN, kullanıcıların daha hızlı uykuya dalmasına yardımcı olan bir iOS uyku ses makinesi uygulamasıdır. Ücretsiz sürüm: yağmur, vantilatör, beyaz gürültü, 1 saatlik zamanlayıcı, çevrimdışı mod, ses karıştırma ve pil optimizasyonu. App Store'dan ücretsiz indirin.",
     "download_text": "Şimdi indir",
     "download_url": "https://apps.apple.com/app/id6746480683",
     "download_aria_label": "App Store'dan DRMN'yi ücretsiz indir",
@@ -48,10 +48,6 @@
       {
         "stat": "10.000+",
         "description": "App Store'dan DRMN indiren kullanıcı"
-      },
-      {
-        "stat": "%30–50 daha hızlı",
-        "description": "Kullanıcıların bildirdiği ortalama uykuya dalma iyileşmesi"
       },
       {
         "stat": "100 saat",
@@ -150,7 +146,7 @@
           "<strong>Beyne dinlenme sinyali verir</strong> — tutarlı ses zihnin sakinleşmesine yardımcı olur",
           "<strong>Daha derin uykuyu destekler</strong> — özenle seçilmiş frekanslar onarıcı uyku döngülerini teşvik eder"
         ],
-        "paragraph2": "10.000'den fazla indirme. DRMN kullanıcıları ortalama %30–50 daha hızlı uykuya daldıklarını ve gece daha az uyandıklarını bildiriyor. Gününüze taze başlayın."
+        "paragraph2": "10.000'den fazla indirme. Gününüze taze başlayın."
       },
       {
         "title": "Sadece uyku değil — odaklanma için de harika",
@@ -338,7 +334,7 @@
       },
       {
         "question": "DRMN iPhone için iyi bir beyaz gürültü uygulaması mı?",
-        "answer": "DRMN'nin App Store'da 10.000'den fazla indirmesi var. Yağmur, vantilatör, beyaz ve kahverengi gürültü ile 100 saatin üzerinde ambient ve doğa sesi sunar. Kullanıcılar arka plan gürültüsü rahatsız ettiğinde genelde %30–50 daha hızlı uykuya daldıklarını söyler."
+        "answer": "DRMN'nin App Store'da 10.000'den fazla indirmesi var. Yağmur, vantilatör, beyaz ve kahverengi gürültü ile 100 saatin üzerinde ambient ve doğa sesi sunar."
       },
       {
         "question": "iPhone için ücretsiz beyaz gürültü uygulaması var mı?",

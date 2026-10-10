@@ -35,7 +35,7 @@
     "app_name": "DRMN",
     "title": "Beli šum in zvoki za spanje za iPhone",
     "tagline": "Zaspi hitreje s stabilnim ambient zvokom na iPhonu. DRMN združuje dež, ventilator, beli in rjav šum, naravne zvoke, mix, offline način in varčen časovnik za spanje.",
-    "tldr": "DRMN je brezplačna iOS aplikacija z zvoki za spanje, ki ti pomaga zaspati 30–50 % hitreje. Brezplačna različica vključuje dež, ventilator, beli šum, 1-urni časovnik, offline, mix zvokov in optimizacijo baterije. Prenesi brezplačno v App Store.",
+    "tldr": "DRMN je brezplačna iOS aplikacija z zvoki za spanje, ki ti pomaga zaspati hitreje. Brezplačna različica vključuje dež, ventilator, beli šum, 1-urni časovnik, offline, mix zvokov in optimizacijo baterije. Prenesi brezplačno v App Store.",
     "download_text": "Prenesi zdaj",
     "download_url": "https://apps.apple.com/app/id6746480683",
     "download_aria_label": "Prenesi DRMN brezplačno iz App Store",
@@ -48,10 +48,6 @@
       {
         "stat": "10.000+",
         "description": "Uporabnikov je preneslo DRMN iz App Store"
-      },
-      {
-        "stat": "30–50 % hitreje",
-        "description": "Povprečno izboljšanje časa zaspavanja"
       },
       {
         "stat": "100 ur",
@@ -150,7 +146,7 @@
           "<strong>Signalizira počitek možganom</strong> — enoten zvok pomaga umirjati misli",
           "<strong>Spodbuja globlji spanec</strong> — izbrane frekvence podpirajo obnovitvene cikle spanja"
         ],
-        "paragraph2": "Več kot 10.000 prenosov v App Store. Uporabniki v povprečju zaspijo 30–50 % hitreje in se ponoči manj zbudijo. Začni dan z energijo."
+        "paragraph2": "Več kot 10.000 prenosov v App Store. Začni dan z energijo."
       },
       {
         "title": "Ne le za spanje — tudi za fokus",
@@ -338,7 +334,7 @@
       },
       {
         "question": "Je DRMN dobra aplikacija belega šuma za iPhone?",
-        "answer": "DRMN ima več kot 10 000 prenosov. Vključuje dež, ventilator, beli in rjav šum ter več kot 100 ur ambientnih in naravnih zvokov. Uporabniki pogosto zaspijo 30–50 % hitreje, ko jih moti hrup v ozadju."
+        "answer": "DRMN ima več kot 10 000 prenosov. Vključuje dež, ventilator, beli in rjav šum ter več kot 100 ur ambientnih in naravnih zvokov."
       },
       {
         "question": "Obstaja brezplačna aplikacija belega šuma za iPhone?",

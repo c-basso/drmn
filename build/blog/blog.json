@@ -39,7 +39,9 @@
     "cta_title": "Try DRMN on iPhone",
     "cta_text": "Free sleep sound machine with rain, fan, white noise, mixing, offline playback, and a sleep timer.",
     "cta_button": "Download on the App Store",
-    "cta_aria_label": "Download DRMN free from the App Store"
+    "cta_aria_label": "Download DRMN free from the App Store",
+    "related_title": "Related reading",
+    "guides_title": "How-to guides"
   },
   "footer": {
     "blog_link": "Blog",

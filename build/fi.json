@@ -35,7 +35,7 @@
     "app_name": "DRMN",
     "title": "Valkoinen kohina ja unen äänet iPhonelle",
     "tagline": "Nuku nopeammin vakaalla ambient-äänellä iPhonellasi. DRMN yhdistää sateen, tuulettimen, valkoisen ja ruskean kohinan, luontoäänet, mixauksen, offline-tilan ja akkuystävällisen uniajastimen.",
-    "tldr": "DRMN on ilmainen iOS-unen äänisovellus, joka auttaa nukahtamaan 30–50 % nopeammin. Ilmainen versio: sade, tuuletin, valkoinen kohina, 1 tunnin ajastin, offline, äänimix ja akkuoptimointi. Lataa ilmaiseksi App Storesta.",
+    "tldr": "DRMN on ilmainen iOS-unen äänisovellus, joka auttaa nukahtamaan nopeammin. Ilmainen versio: sade, tuuletin, valkoinen kohina, 1 tunnin ajastin, offline, äänimix ja akkuoptimointi. Lataa ilmaiseksi App Storesta.",
     "download_text": "Lataa nyt",
     "download_url": "https://apps.apple.com/app/id6746480683",
     "download_aria_label": "Lataa DRMN ilmaiseksi App Storesta",
@@ -48,10 +48,6 @@
       {
         "stat": "10 000+",
         "description": "Käyttäjää ladannut DRMN:n App Storesta"
-      },
-      {
-        "stat": "30–50 % nopeammin",
-        "description": "Keskimääräinen parannus nukahtamisajassa"
       },
       {
         "stat": "100 tuntia",
@@ -150,7 +146,7 @@
           "<strong>Antaa aivoille leposignaalin</strong> — tasainen ääni auttaa mielen rauhoittumaan",
           "<strong>Edistää syvempää unta</strong> — valitut taajuudet tukevat palauttavia unisyklejä"
         ],
-        "paragraph2": "Yli 10 000 latausta App Storessa. Käyttäjät nukahtavat keskimäärin 30–50 % nopeammin ja heräävät harvemmin yöllä. Aloita päivä virkeänä."
+        "paragraph2": "Yli 10 000 latausta App Storessa. Aloita päivä virkeänä."
       },
       {
         "title": "Ei vain uneen — myös keskittymiseen",
@@ -338,7 +334,7 @@
       },
       {
         "question": "Onko DRMN hyvä valkoinen kohina -sovellus iPhonelle?",
-        "answer": "DRMN:llä on App Storessa yli 10 000 latausta. Se sisältää sateen, tuulettimen, valkoisen ja ruskean kohinan sekä yli 100 tuntia ambient- ja luontoääniä. Käyttäjät kertovat usein nukahtavansa 30–50 % nopeammin, kun taustamelu häiritsee."
+        "answer": "DRMN:llä on App Storessa yli 10 000 latausta. Se sisältää sateen, tuulettimen, valkoisen ja ruskean kohinan sekä yli 100 tuntia ambient- ja luontoääniä."
       },
       {
         "question": "Onko olemassa ilmainen valkoinen kohina -sovellus iPhonelle?",

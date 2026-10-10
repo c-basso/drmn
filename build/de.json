@@ -35,7 +35,7 @@
     "app_name": "DRMN",
     "title": "Weißes Rauschen und Einschlafgeräusche für iPhone",
     "tagline": "Schlafe schneller ein mit gleichmäßigem Hintergrundsound auf deinem iPhone. DRMN kombiniert Regen, Ventilator, weißes und braunes Rauschen, Naturklänge, Mix, Offline-Modus und einen akkuschonenden Schlaf-Timer.",
-    "tldr": "DRMN ist eine kostenlose iOS-Schlafgeräte-App, die dir hilft, 30–50 % schneller einzuschlafen. Die kostenlose Version enthält Regen, Ventilator, weißes Rauschen, 1-Stunden-Timer, Offline-Modus, Sound-Mix und Akku-Optimierung. Kostenlos im App Store laden.",
+    "tldr": "DRMN ist eine kostenlose iOS-Schlafgeräte-App, die dir hilft, schneller einzuschlafen. Die kostenlose Version enthält Regen, Ventilator, weißes Rauschen, 1-Stunden-Timer, Offline-Modus, Sound-Mix und Akku-Optimierung. Kostenlos im App Store laden.",
     "download_text": "Jetzt laden",
     "download_url": "https://apps.apple.com/app/id6746480683",
     "download_aria_label": "Lade DRMN kostenlos aus dem App Store",
@@ -48,10 +48,6 @@
       {
         "stat": "10.000+",
         "description": "Nutzer, die DRMN aus dem App Store geladen haben"
-      },
-      {
-        "stat": "30–50 % schneller",
-        "description": "Durchschnittliche Verbesserung der Einschlafzeit laut Nutzern"
       },
       {
         "stat": "100 Stunden",
@@ -150,7 +146,7 @@
           "<strong>Signalisiert deinem Gehirn Ruhe</strong> — konstante Klänge helfen deinem Geist, sich zu entspannen",
           "<strong>Fördert tieferen Schlaf</strong> — sorgfältig gewählte Frequenzen unterstützen erholsame Schlafzyklen"
         ],
-        "paragraph2": "Über 10.000 Downloads im App Store. Nutzer schlafen im Schnitt 30–50 % schneller ein und wachen seltener nachts auf. Starte erholt in den Tag."
+        "paragraph2": "Über 10.000 Downloads im App Store. Starte erholt in den Tag."
       },
       {
         "title": "Nicht nur zum Schlafen—auch ideal für Fokus",
@@ -338,7 +334,7 @@
       },
       {
         "question": "Ist DRMN eine gute App für weißes Rauschen auf dem iPhone?",
-        "answer": "DRMN hat im App Store über 10.000 Downloads. Enthalten sind Regen, Ventilator, weißes und braunes Rauschen sowie 100 Stunden Ambient- und Naturaudio. Nutzer berichten oft, dass sie 30–50 % schneller einschlafen, wenn Hintergrundlärm stört."
+        "answer": "DRMN hat im App Store über 10.000 Downloads. Enthalten sind Regen, Ventilator, weißes und braunes Rauschen sowie 100 Stunden Ambient- und Naturaudio."
       },
       {
         "question": "Gibt es eine kostenlose App für weißes Rauschen auf dem iPhone?",

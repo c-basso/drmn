@@ -35,7 +35,7 @@
     "app_name": "DRMN",
     "title": "Vitt brus och sömnljud för iPhone",
     "tagline": "Somna snabbare med stabilt ambientljud på din iPhone. DRMN kombinerar regn, fläkt, vitt och brunt brus, naturljud, mix, offlineläge och en batterivänlig sömntimer.",
-    "tldr": "DRMN är en gratis iOS sömnljudsapp som hjälper dig somna 30–50 % snabbare. Gratisversionen inkluderar regn, fläkt, vitt brus, 1-timmes timer, offline, ljudmix och batterioptimering. Ladda ner gratis i App Store.",
+    "tldr": "DRMN är en gratis iOS sömnljudsapp som hjälper dig somna snabbare. Gratisversionen inkluderar regn, fläkt, vitt brus, 1-timmes timer, offline, ljudmix och batterioptimering. Ladda ner gratis i App Store.",
     "download_text": "Ladda ner nu",
     "download_url": "https://apps.apple.com/app/id6746480683",
     "download_aria_label": "Ladda ner DRMN gratis i App Store",
@@ -48,10 +48,6 @@
       {
         "stat": "10 000+",
         "description": "Användare har laddat ner DRMN från App Store"
-      },
-      {
-        "stat": "30–50 % snabbare",
-        "description": "Genomsnittlig förbättring av insomningstid"
       },
       {
         "stat": "100 timmar",
@@ -150,7 +146,7 @@
           "<strong>Signaliserar vila till hjärnan</strong> — jämnt ljud hjälper sinnet att lugna sig",
           "<strong>Främjar djupare sömn</strong> — utvalda frekvenser stödjer återhämtande sömncykler"
         ],
-        "paragraph2": "Över 10 000 nedladdningar i App Store. Användare somnar i genomsnitt 30–50 % snabbare och vaknar mer sällan på natten. Börja dagen med energi."
+        "paragraph2": "Över 10 000 nedladdningar i App Store. Börja dagen med energi."
       },
       {
         "title": "Inte bara för sömn — också för fokus",
@@ -338,7 +334,7 @@
       },
       {
         "question": "Är DRMN en bra app för vitt brus på iPhone?",
-        "answer": "DRMN har över 10 000 nedladdningar. Den inkluderar regn, fläkt, vitt och brunt brus plus över 100 timmar ambient- och naturljud. Användare säger ofta att de somnar 30–50 % snabbare när bakgrundsbuller stör."
+        "answer": "DRMN har över 10 000 nedladdningar. Den inkluderar regn, fläkt, vitt och brunt brus plus över 100 timmar ambient- och naturljud."
       },
       {
         "question": "Finns det en gratis app för vitt brus på iPhone?",

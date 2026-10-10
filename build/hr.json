@@ -35,7 +35,7 @@
     "app_name": "DRMN",
     "title": "Bijeli šum i zvukovi za spavanje za iPhone",
     "tagline": "Zaspi brže uz stabilan ambijent na svom iPhoneu. DRMN kombinira kišu, ventilator, bijeli i smeđi šum, zvukove prirode, mix, offline način rada i timer za spavanje koji štedi bateriju.",
-    "tldr": "DRMN je besplatna iOS aplikacija zvukova za spavanje koja pomaže zaspati 30–50 % brže. Besplatna verzija: kiša, ventilator, bijeli šum, timer od 1 sata, offline, mix zvukova i optimizacija baterije. Preuzmi besplatno u App Storeu.",
+    "tldr": "DRMN je besplatna iOS aplikacija zvukova za spavanje koja pomaže zaspati brže. Besplatna verzija: kiša, ventilator, bijeli šum, timer od 1 sata, offline, mix zvukova i optimizacija baterije. Preuzmi besplatno u App Storeu.",
     "download_text": "Preuzmi sada",
     "download_url": "https://apps.apple.com/app/id6746480683",
     "download_aria_label": "Preuzmi DRMN besplatno u App Storeu",
@@ -48,10 +48,6 @@
       {
         "stat": "10.000+",
         "description": "Korisnika preuzelo DRMN iz App Storea"
-      },
-      {
-        "stat": "30–50 % brže",
-        "description": "Prosječno poboljšanje vremena uspavljivanja"
       },
       {
         "stat": "100 sati",
@@ -150,7 +146,7 @@
           "<strong>Signalizira mozgu da se odmori</strong> — dosljedan zvuk pomaže umirivanju uma",
           "<strong>Potiče dublji san</strong> — odabrane frekvencije podržavaju obnoviteljske cikluse sna"
         ],
-        "paragraph2": "Preko 10.000 preuzimanja u App Storeu. Korisnici u prosjeku zaspaju 30–50 % brže i rjeđe se budi noću. Započni dan pun energije."
+        "paragraph2": "Preko 10.000 preuzimanja u App Storeu. Započni dan pun energije."
       },
       {
         "title": "Ne samo za spavanje — i za fokus",
@@ -338,7 +334,7 @@
       },
       {
         "question": "Je li DRMN dobra aplikacija bijelog šuma za iPhone?",
-        "answer": "DRMN ima u App Storeu više od 10.000 preuzimanja. Uključuje kišu, ventilator, bijeli i smeđi šum te više od 100 sati ambijentalnih i prirodnih zvukova. Korisnici često kažu da zaspiju 30–50 % brže kada im pozadinska buka smeta."
+        "answer": "DRMN ima u App Storeu više od 10.000 preuzimanja. Uključuje kišu, ventilator, bijeli i smeđi šum te više od 100 sati ambijentalnih i prirodnih zvukova."
       },
       {
         "question": "Postoji li besplatna aplikacija bijelog šuma za iPhone?",

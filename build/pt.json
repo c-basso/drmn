@@ -35,7 +35,7 @@
     "app_name": "DRMN",
     "title": "Ruído branco e sons para dormir no iPhone",
     "tagline": "Adormeça mais rápido com um som ambiente constante no seu iPhone. O DRMN combina chuva, ventilador, ruído branco e marrom, sons da natureza, mixagem, modo offline e timer para dormir com baixo consumo de bateria.",
-    "tldr": "DRMN é um app gratuito de sons para dormir no iOS que ajuda você a adormecer 30–50 % mais rápido. A versão gratuita inclui chuva, ventilador, ruído branco, timer de 1 h, offline, mixagem e otimização de bateria. Baixe grátis na App Store.",
+    "tldr": "DRMN é um app gratuito de sons para dormir no iOS que ajuda você a adormecer mais rápido. A versão gratuita inclui chuva, ventilador, ruído branco, timer de 1 h, offline, mixagem e otimização de bateria. Baixe grátis na App Store.",
     "download_text": "Baixar",
     "download_url": "https://apps.apple.com/app/id6746480683",
     "download_aria_label": "Baixe o DRMN grátis na App Store",
@@ -48,10 +48,6 @@
       {
         "stat": "10.000+",
         "description": "Usuários que baixaram DRMN na App Store"
-      },
-      {
-        "stat": "30–50 % mais rápido",
-        "description": "Melhoria média no tempo para adormecer"
       },
       {
         "stat": "100 horas",
@@ -150,7 +146,7 @@
           "<strong>Sinaliza ao cérebro para descansar</strong> — sons constantes ajudam a mente a relaxar",
           "<strong>Promove sono mais profundo</strong> — frequências selecionadas apoiam ciclos reparadores"
         ],
-        "paragraph2": "Mais de 10.000 downloads na App Store. Usuários adormecem 30–50 % mais rápido e acordam menos à noite. Comece o dia com energia."
+        "paragraph2": "Mais de 10.000 downloads na App Store. Comece o dia com energia."
       },
       {
         "title": "Não só para dormir—também para se concentrar",
@@ -338,7 +334,7 @@
       },
       {
         "question": "O DRMN é um bom app de ruído branco para iPhone?",
-        "answer": "O DRMN tem mais de 10.000 downloads. Inclui chuva, ventilador, ruído branco e marrom, além de 100 horas de áudio ambiente e da natureza. Usuários costumam dizer que adormecem 30–50 % mais rápido quando o barulho de fundo atrapalha."
+        "answer": "O DRMN tem mais de 10.000 downloads. Inclui chuva, ventilador, ruído branco e marrom, além de 100 horas de áudio ambiente e da natureza."
       },
       {
         "question": "Existe um app gratuito de ruído branco para iPhone?",

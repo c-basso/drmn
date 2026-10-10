@@ -35,7 +35,7 @@
     "app_name": "DRMN",
     "title": "Fehér zaj és alvási hangok iPhone-ra",
     "tagline": "Aludj gyorsabban állandó környezeti hanggal az iPhone-odon. A DRMN esőt, ventilátort, fehér és barna zajt, természeti hangokat, mixet, offline módot és akkumulátor-kímélő alvási időzítőt kombinál.",
-    "tldr": "A DRMN ingyenes iOS alvási hangok app, amely 30–50%-kal gyorsabb elalvást segít. Ingyenes verzió: eső, ventilátor, fehér zaj, 1 órás időzítő, offline, hangmix és akkumulátor-optimalizálás. Töltsd le ingyen az App Store-ból.",
+    "tldr": "A DRMN ingyenes iOS alvási hangok app, amely gyorsabb elalvást segít. Ingyenes verzió: eső, ventilátor, fehér zaj, 1 órás időzítő, offline, hangmix és akkumulátor-optimalizálás. Töltsd le ingyen az App Store-ból.",
     "download_text": "Letöltés most",
     "download_url": "https://apps.apple.com/app/id6746480683",
     "download_aria_label": "Töltsd le ingyen a DRMN-t az App Store-ból",
@@ -48,10 +48,6 @@
       {
         "stat": "10 000+",
         "description": "Felhasználó töltötte le a DRMN-t az App Store-ból"
-      },
-      {
-        "stat": "30–50%-kal gyorsabban",
-        "description": "Átlagos javulás az elalvási időben"
       },
       {
         "stat": "100 óra",
@@ -150,7 +146,7 @@
           "<strong>Jelzi az agynak a pihenést</strong> — az állandó hang segít lecsillapodni",
           "<strong>Mélyebb alvást segít</strong> — válogatott frekvenciák támogatják a regeneráló alvásciklusokat"
         ],
-        "paragraph2": "Több mint 10 000 letöltés az App Store-ban. A felhasználók átlagosan 30–50%-kal gyorsabban alszanak el és ritkábban ébrednek éjjel. Kezdd energikusan a napot."
+        "paragraph2": "Több mint 10 000 letöltés az App Store-ban. Kezdd energikusan a napot."
       },
       {
         "title": "Nem csak alváshoz — fókuszhoz is",
@@ -338,7 +334,7 @@
       },
       {
         "question": "Jó fehér zaj app a DRMN iPhone-ra?",
-        "answer": "A DRMN az App Store-ban több mint 10 000 letöltéssel rendelkezik. Esőt, ventilátort, fehér és barna zajt, valamint 100+ óra ambient és természeti hangot tartalmaz. A felhasználók gyakran 30–50%-kal gyorsabb elalvásról számolnak be, ha a háttérzaj zavar."
+        "answer": "A DRMN az App Store-ban több mint 10 000 letöltéssel rendelkezik. Esőt, ventilátort, fehér és barna zajt, valamint 100+ óra ambient és természeti hangot tartalmaz."
       },
       {
         "question": "Van ingyenes fehér zaj app iPhone-ra?",

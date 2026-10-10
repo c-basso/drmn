@@ -27,6 +27,20 @@ const STALE_LOCALE_REDIRECTS = {
     ta: SITE_URL
 };
 
+// Retired/merged blog posts → where they now live. build-blog writes a noindex redirect page for each
+// (GitHub Pages has no server-side 301s). Source JSON for merged posts is kept in build/blog/retired/.
+const BLOG_REDIRECTS = {
+    'layered-sound-blends-for-sleep-focus': '/blog/layered-sound-sleep-focus/',
+    'layered-sound-tactics-for-sleep-and-focus': '/blog/layered-sound-sleep-focus/',
+    // 2026-10-10 cannibalization cleanup (see gsc/index-status.csv)
+    'can-white-noise-help-you-sleep-better': '/blog/white-noise-for-sleep/',
+    'why-white-noise-sleep': '/blog/white-noise-for-sleep/',
+    'sleep-sound-guide': '/blog/white-noise-machine-guide/',
+    'sleep-sound-machine-guide': '/blog/white-noise-machine-guide/',
+    'best-sound-machine-for-sleep': '/guides/sound-machine-app/',
+    'rain-sounds-for-sleep': '/guides/rain-sounds-for-sleeping/'
+};
+
 const FEATURED_BLOG_SLUGS = [
     'drmn-vs-calm-sleep-sounds',
     'bettersleep-alternative-iphone',
@@ -86,6 +100,7 @@ const CANONICAL_URL_BY_LANGUAGE = new Map(
     LANGUAGES.map((slug) => [slug, slug === DEFAULT_LANGUAGE ? SITE_URL : `${SITE_URL}${slug}/`])
 );
 
+// Extra non-page URLs for IndexNow. Not added to sitemaps (llms.txt is not an HTML page).
 const ADDITIONAL_URLS = [`${SITE_URL}llms.txt`];
 
 // Expected JSON-LD types that should be present on each generated page.
@@ -172,6 +187,7 @@ module.exports = {
     GA_MEASUREMENT_ID,
     STALE_LOCALE_REDIRECTS,
     FEATURED_BLOG_SLUGS,
+    BLOG_REDIRECTS,
     OG_LOCALE_BY_LANGUAGE,
     CANONICAL_URL_BY_LANGUAGE,
     EXPECTED_JSON_LD_TYPES,

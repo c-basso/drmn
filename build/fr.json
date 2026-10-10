@@ -35,7 +35,7 @@
     "app_name": "DRMN",
     "title": "Bruit blanc et sons pour dormir sur iPhone",
     "tagline": "Endors-toi plus vite avec un son d'ambiance régulier sur ton iPhone. DRMN combine pluie, ventilateur, bruit blanc et marron, sons de nature, mixage, mode hors ligne et minuteur de sommeil économe en batterie.",
-    "tldr": "DRMN est une app gratuite de sons pour dormir sur iOS qui t'aide à t'endormir 30–50 % plus vite. La version gratuite inclut pluie, ventilateur, bruit blanc, minuteur 1 h, hors ligne, mixage et optimisation batterie. Télécharge-la gratuitement sur l'App Store.",
+    "tldr": "DRMN est une app gratuite de sons pour dormir sur iOS qui t'aide à t'endormir plus vite. La version gratuite inclut pluie, ventilateur, bruit blanc, minuteur 1 h, hors ligne, mixage et optimisation batterie. Télécharge-la gratuitement sur l'App Store.",
     "download_text": "Télécharger",
     "download_url": "https://apps.apple.com/app/id6746480683",
     "download_aria_label": "Télécharge DRMN gratuitement sur l'App Store",
@@ -48,10 +48,6 @@
       {
         "stat": "10 000+",
         "description": "Utilisateurs ayant téléchargé DRMN sur l'App Store"
-      },
-      {
-        "stat": "30–50 % plus vite",
-        "description": "Amélioration moyenne du temps d'endormissement"
       },
       {
         "stat": "100 heures",
@@ -150,7 +146,7 @@
           "<strong>Signale au cerveau de se reposer</strong> — des sons stables aident ton esprit à se détendre",
           "<strong>Favorise un sommeil plus profond</strong> — des fréquences choisies soutiennent des cycles réparateurs"
         ],
-        "paragraph2": "Plus de 10 000 téléchargements sur l'App Store. Les utilisateurs s'endorment 30–50 % plus vite et se réveillent moins la nuit. Commence la journée en forme."
+        "paragraph2": "Plus de 10 000 téléchargements sur l'App Store. Commence la journée en forme."
       },
       {
         "title": "Pas seulement pour dormir—aussi pour te concentrer",

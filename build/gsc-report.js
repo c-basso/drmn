@@ -11,6 +11,7 @@
  *   gsc/countries.csv       country, …
  *   gsc/index-status.csv    URL Inspection for every <loc> in sitemaps/*.xml:
  *                           verdict, coverage state, last crawl, canonicals, impressions
+ *   gsc/sitemaps.csv        Search Console sitemap status: last read, pending, errors, submitted vs indexed
  *   gsc/meta.json           property, date range, row counts, index-status summary
  *
  * URL Inspection quota: 2,000 calls/day and 600/min per property.
@@ -161,6 +162,29 @@ async function inspectAll(sc, siteUrl, pageStats) {
     return summary;
 }
 
+async function reportSitemaps(sc, siteUrl) {
+    const { data } = await sc.sitemaps.list({ siteUrl });
+    const rows = (data.sitemap || []).map((s) => {
+        const web = (s.contents || []).find((c) => c.type === 'web') || {};
+        return [
+            s.path, s.isSitemapsIndex ? 'index' : (s.type || ''), s.lastSubmitted || '', s.lastDownloaded || '',
+            s.isPending ? 'yes' : 'no', s.errors ?? 0, s.warnings ?? 0, web.submitted ?? '', web.indexed ?? '',
+        ];
+    });
+    fs.writeFileSync(
+        path.join(OUT_DIR, 'sitemaps.csv'),
+        toCsv(['path', 'type', 'lastSubmitted', 'lastDownloaded', 'pending', 'errors', 'warnings', 'submitted', 'indexed'], rows)
+    );
+    console.log(`🗺️  gsc/sitemaps.csv  ${rows.length} sitemap(s)`);
+    for (const [p, type, , downloaded, pending, errors, warnings, submitted] of rows) {
+        const read = downloaded ? `last read ${downloaded.slice(0, 10)}` : 'never read';
+        const flags = [pending === 'yes' ? 'pending' : '', Number(errors) ? `${errors} error(s)` : '', Number(warnings) ? `${warnings} warning(s)` : '']
+            .filter(Boolean).join(', ');
+        console.log(`     ${p}  [${type}] ${read}${submitted !== '' ? `, ${submitted} URLs` : ''}${flags ? `  ⚠️ ${flags}` : ''}`);
+    }
+    return rows.map(([p, type, lastSubmitted, lastDownloaded, pending, errors, warnings]) => ({ path: p, type, lastSubmitted, lastDownloaded, pending, errors, warnings }));
+}
+
 async function main() {
     const args = process.argv.slice(2);
     const days = Number(args.find((a) => /^\d+$/.test(a))) || 90;
@@ -199,6 +223,7 @@ async function main() {
         counts[name] = rows.length;
         console.log(`  ✅ gsc/${name}.csv  ${rows.length} rows`);
     }
+    const sitemaps = await reportSitemaps(sc, siteUrl);
     const indexStatus = skipInspect ? undefined : await inspectAll(sc, siteUrl, pageStats);
     const metaPath = path.join(OUT_DIR, 'meta.json');
     const previous = inspectOnly && fs.existsSync(metaPath) ? JSON.parse(fs.readFileSync(metaPath, 'utf8')) : {};
@@ -210,6 +235,7 @@ async function main() {
                 siteUrl,
                 ...(inspectOnly ? {} : { startDate, endDate, counts }),
                 generatedAt: new Date().toISOString(),
+                sitemaps,
                 ...(indexStatus ? { indexStatus, inspectedAt: new Date().toISOString() } : {}),
             },
             null,

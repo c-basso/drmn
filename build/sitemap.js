@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const { SITE_URL, URLS, DEFAULT_LANGUAGE, BLOG_POSTS_PER_PAGE, ADDITIONAL_URLS } = require('./constants');
+const { SITE_URL, URLS, DEFAULT_LANGUAGE, BLOG_POSTS_PER_PAGE } = require('./constants');
 const { loadPosts, collectBlogSitemapEntries } = require('./blog/build-blog');
 const { collectGuideSitemapEntries } = require('./guides/build-guides');
 
@@ -95,8 +95,7 @@ function buildLegalSitemap(siteOrigin, lastmod) {
     const legalUrls = [
         `${siteOrigin}/privacy.html`,
         `${siteOrigin}/terms.html`,
-        `${siteOrigin}/about.html`,
-        ...ADDITIONAL_URLS.filter((url) => url.startsWith(siteOrigin))
+        `${siteOrigin}/about.html`
     ];
     const lines = urlsetOpen(false);
     for (const loc of legalUrls) {
@@ -188,7 +187,7 @@ function generateSitemap({ projectRoot = path.join(__dirname, '..') } = {}) {
     writeFileEnsuringDir(legalPath, buildLegalSitemap(siteOrigin, lastmod));
     childSitemapUrls.push(`${SITE_URL}${SITEMAP_CHILD_DIR}/${SITEMAP_CHILD_FILES.legal}`);
     childSitemapLastmods.push(lastmod);
-    writtenChildFiles.push({ name: SITEMAP_CHILD_FILES.legal, urlCount: 3 + ADDITIONAL_URLS.filter((url) => url.startsWith(siteOrigin)).length });
+    writtenChildFiles.push({ name: SITEMAP_CHILD_FILES.legal, urlCount: 3 });
 
     if (blogEntries.length > 0) {
         const blogPath = path.join(childDir, SITEMAP_CHILD_FILES.blog);

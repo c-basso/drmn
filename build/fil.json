@@ -35,7 +35,7 @@
     "app_name": "DRMN",
     "title": "White noise at tunog sa pagtulog sa iPhone",
     "tagline": "Makatulog nang mas mabilis gamit ang steady na ambient sound sa iPhone mo. Pinagsasama ng DRMN ang ulan, bentilador, white at brown noise, tunog ng kalikasan, mix, offline mode, at battery-friendly na timer sa pagtulog.",
-    "tldr": "Ang DRMN ay libreng iOS sleep sound app na tumutulong makatulog nang 30–50% mas mabilis. Libreng bersyon: ulan, bentilador, white noise, 1-oras na timer, offline, sound mixing at battery optimization. I-download nang libre sa App Store.",
+    "tldr": "Ang DRMN ay libreng iOS sleep sound app na tumutulong makatulog nang mas mabilis. Libreng bersyon: ulan, bentilador, white noise, 1-oras na timer, offline, sound mixing at battery optimization. I-download nang libre sa App Store.",
     "download_text": "I-download ngayon",
     "download_url": "https://apps.apple.com/app/id6746480683",
     "download_aria_label": "I-download ang DRMN nang libre sa App Store",
@@ -48,10 +48,6 @@
       {
         "stat": "10,000+",
         "description": "User na nag-download ng DRMN sa App Store"
-      },
-      {
-        "stat": "30–50% mas mabilis",
-        "description": "Average na pagbuti sa oras ng pagtulog"
       },
       {
         "stat": "100 oras",
@@ -150,7 +146,7 @@
           "<strong>Signal sa utak na magpahinga</strong> — consistent sound ay tumutulong mag-relax ang isip",
           "<strong>Nagpo-promote ng mas malalim na tulog</strong> — piniling frequencies ay sumusuporta sa restorative sleep cycles"
         ],
-        "paragraph2": "Mahigit 10,000 download sa App Store. Ang users ay nakakatulog nang 30–50% mas mabilis at mas bihira magising sa gabi. Simulan ang araw nang may energy."
+        "paragraph2": "Mahigit 10,000 download sa App Store. Simulan ang araw nang may energy."
       },
       {
         "title": "Hindi lang sa pagtulog — maganda rin sa focus",
@@ -338,7 +334,7 @@
       },
       {
         "question": "Maganda ba ang DRMN bilang white noise app sa iPhone?",
-        "answer": "May mahigit 10,000 downloads ang DRMN sa App Store. May ulan, bentilador, white at brown noise, plus 100+ oras ng ambient at nature sounds. Madalas sinasabi ng users na 30–50% mas mabilis silang makatulog kapag nakakagambala ang background noise."
+        "answer": "May mahigit 10,000 downloads ang DRMN sa App Store. May ulan, bentilador, white at brown noise, plus 100+ oras ng ambient at nature sounds."
       },
       {
         "question": "May libreng white noise app ba para sa iPhone?",

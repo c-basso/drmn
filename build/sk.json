@@ -35,7 +35,7 @@
     "app_name": "DRMN",
     "title": "Biely šum a spánkové zvuky pre iPhone",
     "tagline": "Zaspávaj rýchlejšie so stabilným ambient zvukom na iPhone. DRMN kombinuje dážď, ventilátor, biely a hnedý šum, prírodné zvuky, mix, offline režim a šetrný časovač spánku.",
-    "tldr": "DRMN je bezplatná iOS aplikácia spánkových zvukov, ktorá pomáha zaspávať o 30–50 % rýchlejšie. Bezplatná verzia obsahuje dážď, ventilátor, biely šum, hodinový časovač, offline režim, mix zvukov a optimalizáciu batérie. Stiahnite zadarmo z App Store.",
+    "tldr": "DRMN je bezplatná iOS aplikácia spánkových zvukov, ktorá pomáha zaspávať rýchlejšie. Bezplatná verzia obsahuje dážď, ventilátor, biely šum, hodinový časovač, offline režim, mix zvukov a optimalizáciu batérie. Stiahnite zadarmo z App Store.",
     "download_text": "Stiahnuť teraz",
     "download_url": "https://apps.apple.com/app/id6746480683",
     "download_aria_label": "Stiahnuť DRMN zadarmo z App Store",
@@ -48,10 +48,6 @@
       {
         "stat": "10 000+",
         "description": "Používateľov stiahlo DRMN z App Store"
-      },
-      {
-        "stat": "30–50 % rýchlejšie",
-        "description": "Priemerné skrátenie doby zaspávania podľa používateľov"
       },
       {
         "stat": "100 hodín",
@@ -150,7 +146,7 @@
           "<strong>Signalizuje odpočinok mozgu</strong> — stabilný zvuk pomáha upokojiť myseľ",
           "<strong>Podporuje hlbší spánok</strong> — vybrané frekvencie podporujú regeneračné spánkové cykly"
         ],
-        "paragraph2": "Viac ako 10 000 stiahnutí v App Store. Používatelia zaspávajú v priemere o 30–50 % rýchlejšie a menej sa budia v noci. Začni deň s energiou."
+        "paragraph2": "Viac ako 10 000 stiahnutí v App Store. Začni deň s energiou."
       },
       {
         "title": "Nielen na spanie — aj na sústredenie",
@@ -338,7 +334,7 @@
       },
       {
         "question": "Je DRMN dobrou aplikáciou bieleho šumu pre iPhone?",
-        "answer": "DRMN má v App Store viac ako 10 000 stiahnutí. Obsahuje dážď, ventilátor, biely a hnedý šum plus viac ako 100 hodín ambientného a prírodného audia. Používatelia často uvádzajú rýchlejšie zaspávanie o 30–50 %, keď ich ruší okolitý hluk."
+        "answer": "DRMN má v App Store viac ako 10 000 stiahnutí. Obsahuje dážď, ventilátor, biely a hnedý šum plus viac ako 100 hodín ambientného a prírodného audia."
       },
       {
         "question": "Existuje bezplatná aplikácia bieleho šumu pre iPhone?",
