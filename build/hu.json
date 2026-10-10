@@ -46,10 +46,6 @@
     "title": "DRMN számokban",
     "items": [
       {
-        "stat": "4,9/5",
-        "description": "Átlagos App Store értékelés (10 értékelés)"
-      },
-      {
         "stat": "10 000+",
         "description": "Felhasználó töltötte le a DRMN-t az App Store-ból"
       },
@@ -66,7 +62,7 @@
         "description": "Offline lejátszás egy töltéssel (akkumulátor optimalizált)"
       },
       {
-        "stat": "49,2 MB",
+        "stat": "37,4 MB",
         "description": "App méret (minden iPhone modellhez optimalizálva)"
       },
       {
@@ -133,7 +129,7 @@
   },
   "content": {
     "title": "Javítsd az alvásod hanggép app-pal",
-    "intro": "A DRMN iOS alvási hanggép app fehér zajjal, esővel, ventilátorral és természeti hangokkal a gyorsabb elalvásért. Több mint 10 000 letöltés és 4,9-es értékelés. Tökéletes álmatlanságra, fókuszra és baba alvásra.",
+    "intro": "A DRMN iOS alvási hanggép app fehér zajjal, esővel, ventilátorral és természeti hangokkal a gyorsabb elalvásért. Több mint 10 000 letöltés. Tökéletes álmatlanságra, fókuszra és baba alvásra.",
     "sections": [
       {
         "title": "Hangkönyvtár az igényeidhez",
@@ -154,7 +150,7 @@
           "<strong>Jelzi az agynak a pihenést</strong> — az állandó hang segít lecsillapodni",
           "<strong>Mélyebb alvást segít</strong> — válogatott frekvenciák támogatják a regeneráló alvásciklusokat"
         ],
-        "paragraph2": "Több mint 10 000 letöltés és 4,9 az App Store-ban. A felhasználók átlagosan 30–50%-kal gyorsabban alszanak el és ritkábban ébrednek éjjel. Kezdd energikusan a napot."
+        "paragraph2": "Több mint 10 000 letöltés az App Store-ban. A felhasználók átlagosan 30–50%-kal gyorsabban alszanak el és ritkábban ébrednek éjjel. Kezdd energikusan a napot."
       },
       {
         "title": "Nem csak alváshoz — fókuszhoz is",
@@ -250,7 +246,7 @@
         },
         {
           "feature": "Fájlméret",
-          "drmn": "49,2 MB",
+          "drmn": "37,4 MB",
           "typical": "30–70 MB",
           "premium": "50–100 MB"
         },
@@ -259,12 +255,6 @@
           "drmn": "17.1+",
           "typical": "15.0+",
           "premium": "16.0+"
-        },
-        {
-          "feature": "App Store értékelés",
-          "drmn": "4,9/5 (10 értékelés)",
-          "typical": "3,5–4,5/5",
-          "premium": "4,0–4,8/5"
         }
       ]
     }
@@ -292,7 +282,7 @@
   },
   "final_cta": {
     "title": "Készen állsz a jobb alvásra ma este?",
-    "paragraph1": "Több mint 10 000 ember használja a DRMN-t a gyorsabb relaxációhoz és elalváshoz. 4,9/5 App Store értékelés, ingyenes verzió 1 órás időzítővel, offline móddal és mixszel. Töltsd le, és találd meg a neked megfelelő hangokat.",
+    "paragraph1": "Több mint 10 000 ember használja a DRMN-t a gyorsabb relaxációhoz és elalváshoz. Ingyenes verzió 1 órás időzítővel, offline móddal és mixszel. Töltsd le, és találd meg a neked megfelelő hangokat.",
     "cta_text": "Töltsd le ingyen a DRMN-t",
     "cta_url": "https://apps.apple.com/app/id6746480683",
     "cta_aria_label": "Töltsd le ingyen a DRMN-t az App Store-ból",
@@ -314,7 +304,7 @@
     "developer": "Vladimir Ivakhnenko",
     "category": "Egészség és fitnesz",
     "age_rating": "4+",
-    "file_size": "49,2 MB",
+    "file_size": "37,4 MB",
     "compatibility": "iOS 17.1 vagy újabb szükséges",
     "platform": "iPhone",
     "copyright": "© 2025 c-basso",
@@ -329,7 +319,7 @@
       {
         "name": "Lifetime Plan",
         "description": "Egyszeri vásárlás élethosszig tartó hozzáférésért",
-        "price": "$19.99",
+        "price": "$29.99",
         "type": "Egyszeri"
       }
     ]
@@ -348,7 +338,7 @@
       },
       {
         "question": "Jó fehér zaj app a DRMN iPhone-ra?",
-        "answer": "A DRMN 4,9 csillagos az App Store-ban és több mint 10 000 letöltéssel rendelkezik. Esőt, ventilátort, fehér és barna zajt, valamint 100+ óra ambient és természeti hangot tartalmaz. A felhasználók gyakran 30–50%-kal gyorsabb elalvásról számolnak be, ha a háttérzaj zavar."
+        "answer": "A DRMN az App Store-ban több mint 10 000 letöltéssel rendelkezik. Esőt, ventilátort, fehér és barna zajt, valamint 100+ óra ambient és természeti hangot tartalmaz. A felhasználók gyakran 30–50%-kal gyorsabb elalvásról számolnak be, ha a háttérzaj zavar."
       },
       {
         "question": "Van ingyenes fehér zaj app iPhone-ra?",
@@ -384,7 +374,7 @@
       },
       {
         "question": "Ki készítette a DRMN-t?",
-        "answer": "A DRMN-t Vladimir Ivakhnenko független iOS fejlesztő készítette. Az App Store-ban 4,9 csillag 10 értékelés alapján és több mint 10 000 letöltés. Kapcsolat: c-basso@ya.ru."
+        "answer": "A DRMN-t Vladimir Ivakhnenko független iOS fejlesztő készítette. Az App Store-ban több mint 10 000 letöltés. Kapcsolat: c-basso@ya.ru."
       }
     ],
     "structured_data": {
@@ -427,16 +417,11 @@
         },
         "keywords": "fehér zaj, alvási hangok, alvási hanggép, barna zaj, esőhang alváshoz, ventilátor hang alvás, baba alvási hangok, offline, alvási időzítő, fókusz, álmatlanság, ingyenes iPhone app",
         "inLanguage": "hu",
-        "datePublished": "2024-01-01",
+        "datePublished": "2025-09-29",
         "dateModified": "2025-01-15",
-        "softwareVersion": "1.5",
-        "fileSize": "49.2MB",
-        "softwareRequirements": "iOS 17.1 vagy újabb szükséges",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "10"
-        }
+        "softwareVersion": "1.10.2",
+        "fileSize": "37.4MB",
+        "softwareRequirements": "iOS 17.1 vagy újabb szükséges"
       },
       "organization": {
         "@context": "https://schema.org",
@@ -508,9 +493,6 @@
   },
   "app_store_proof": {
     "title": "Értékelve az App Store-ban",
-    "rating": "4,9",
-    "rating_max": "5",
-    "review_count": "10",
     "downloads": "10 000+",
     "description": "Valódi értékelések és vélemények az App Store-ból—nem marketing ígéretek. Olvasd el, mit mondanak a felhasználók letöltés előtt.",
     "store_url": "https://apps.apple.com/app/id6746480683",

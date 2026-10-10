@@ -46,10 +46,6 @@
     "title": "DRMN sa mga numero",
     "items": [
       {
-        "stat": "4.9/5",
-        "description": "Average na rating sa App Store (10 review)"
-      },
-      {
         "stat": "10,000+",
         "description": "User na nag-download ng DRMN sa App Store"
       },
@@ -66,7 +62,7 @@
         "description": "Offline playback sa isang charge (battery optimized)"
       },
       {
-        "stat": "49.2 MB",
+        "stat": "37.4 MB",
         "description": "Laki ng app (optimized para sa lahat ng iPhone model)"
       },
       {
@@ -133,7 +129,7 @@
   },
   "content": {
     "title": "Pagbutihin ang tulog mo gamit ang sound machine app",
-    "intro": "Ang DRMN ay iOS sleep sound machine app na may white noise, ulan, bentilador at tunog ng kalikasan para makatulog nang mas mabilis. Mahigit 10,000 download at 4.9-star rating. Perpekto para sa insomnia, focus at tulog ng sanggol.",
+    "intro": "Ang DRMN ay iOS sleep sound machine app na may white noise, ulan, bentilador at tunog ng kalikasan para makatulog nang mas mabilis. Mahigit 10,000 download. Perpekto para sa insomnia, focus at tulog ng sanggol.",
     "sections": [
       {
         "title": "Sound library na dinisenyo para sa iyong pangangailangan",
@@ -154,7 +150,7 @@
           "<strong>Signal sa utak na magpahinga</strong> — consistent sound ay tumutulong mag-relax ang isip",
           "<strong>Nagpo-promote ng mas malalim na tulog</strong> — piniling frequencies ay sumusuporta sa restorative sleep cycles"
         ],
-        "paragraph2": "Mahigit 10,000 download at 4.9 sa App Store. Ang users ay nakakatulog nang 30–50% mas mabilis at mas bihira magising sa gabi. Simulan ang araw nang may energy."
+        "paragraph2": "Mahigit 10,000 download sa App Store. Ang users ay nakakatulog nang 30–50% mas mabilis at mas bihira magising sa gabi. Simulan ang araw nang may energy."
       },
       {
         "title": "Hindi lang sa pagtulog — maganda rin sa focus",
@@ -250,7 +246,7 @@
         },
         {
           "feature": "File size",
-          "drmn": "49.2 MB",
+          "drmn": "37.4 MB",
           "typical": "30–70 MB",
           "premium": "50–100 MB"
         },
@@ -259,12 +255,6 @@
           "drmn": "17.1+",
           "typical": "15.0+",
           "premium": "16.0+"
-        },
-        {
-          "feature": "App Store rating",
-          "drmn": "4.9/5 (10 review)",
-          "typical": "3.5–4.5/5",
-          "premium": "4.0–4.8/5"
         }
       ]
     }
@@ -292,7 +282,7 @@
   },
   "final_cta": {
     "title": "Handa ka na bang mas magandang tulog ngayong gabi?",
-    "paragraph1": "Mahigit 10,000 ang gumagamit ng DRMN para mas mabilis mag-relax at makatulog. Rated 4.9/5 sa App Store, may libreng bersyon na may 1-oras na timer, offline, at mix. I-download at hanapin ang tunog na swak sa iyo.",
+    "paragraph1": "Mahigit 10,000 ang gumagamit ng DRMN para mas mabilis mag-relax at makatulog. May libreng bersyon na may 1-oras na timer, offline, at mix. I-download at hanapin ang tunog na swak sa iyo.",
     "cta_text": "I-download ang DRMN nang libre",
     "cta_url": "https://apps.apple.com/app/id6746480683",
     "cta_aria_label": "I-download ang DRMN nang libre sa App Store",
@@ -314,7 +304,7 @@
     "developer": "Vladimir Ivakhnenko",
     "category": "Kalusugan at Fitness",
     "age_rating": "4+",
-    "file_size": "49.2 MB",
+    "file_size": "37.4 MB",
     "compatibility": "Kailangan ng iOS 17.1 o mas bago",
     "platform": "iPhone",
     "copyright": "© 2025 c-basso",
@@ -329,7 +319,7 @@
       {
         "name": "Lifetime Plan",
         "description": "One-time purchase para sa lifetime access",
-        "price": "$19.99",
+        "price": "$29.99",
         "type": "One-time"
       }
     ]
@@ -348,7 +338,7 @@
       },
       {
         "question": "Maganda ba ang DRMN bilang white noise app sa iPhone?",
-        "answer": "May 4.9 stars ang DRMN sa App Store at mahigit 10,000 downloads. May ulan, bentilador, white at brown noise, plus 100+ oras ng ambient at nature sounds. Madalas sinasabi ng users na 30–50% mas mabilis silang makatulog kapag nakakagambala ang background noise."
+        "answer": "May mahigit 10,000 downloads ang DRMN sa App Store. May ulan, bentilador, white at brown noise, plus 100+ oras ng ambient at nature sounds. Madalas sinasabi ng users na 30–50% mas mabilis silang makatulog kapag nakakagambala ang background noise."
       },
       {
         "question": "May libreng white noise app ba para sa iPhone?",
@@ -384,7 +374,7 @@
       },
       {
         "question": "Sino ang gumawa ng DRMN?",
-        "answer": "Ginawa ang DRMN ni Vladimir Ivakhnenko, independent iOS developer. May 4.9 stars sa 10 reviews sa App Store at mahigit 10,000 downloads. Contact: c-basso@ya.ru."
+        "answer": "Ginawa ang DRMN ni Vladimir Ivakhnenko, independent iOS developer. Sa App Store, may mahigit 10,000 downloads. Contact: c-basso@ya.ru."
       }
     ],
     "structured_data": {
@@ -427,16 +417,11 @@
         },
         "keywords": "white noise, tunog sa pagtulog, sleep sound machine, brown noise, tunog ng ulan sa pagtulog, tunog ng bentilador, baby sleep sounds, offline, timer sa pagtulog, focus sounds, insomnia, libreng iPhone app",
         "inLanguage": "tl",
-        "datePublished": "2024-01-01",
+        "datePublished": "2025-09-29",
         "dateModified": "2025-01-15",
-        "softwareVersion": "1.5",
-        "fileSize": "49.2MB",
-        "softwareRequirements": "Kailangan ng iOS 17.1 o mas bago",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "10"
-        }
+        "softwareVersion": "1.10.2",
+        "fileSize": "37.4MB",
+        "softwareRequirements": "Kailangan ng iOS 17.1 o mas bago"
       },
       "organization": {
         "@context": "https://schema.org",
@@ -508,9 +493,6 @@
   },
   "app_store_proof": {
     "title": "Na-rate sa App Store",
-    "rating": "4.9",
-    "rating_max": "5",
-    "review_count": "10",
     "downloads": "10,000+",
     "description": "Tunay na rating at review mula sa App Store—hindi marketing promise. Basahin muna ang sinasabi ng users bago mag-download.",
     "store_url": "https://apps.apple.com/app/id6746480683",

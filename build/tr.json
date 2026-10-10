@@ -46,10 +46,6 @@
     "title": "DRMN rakamlarla",
     "items": [
       {
-        "stat": "4,9/5",
-        "description": "App Store ortalama puanı (10 değerlendirme)"
-      },
-      {
         "stat": "10.000+",
         "description": "App Store'dan DRMN indiren kullanıcı"
       },
@@ -66,7 +62,7 @@
         "description": "Tek şarjda çevrimdışı oynatma (pil optimize)"
       },
       {
-        "stat": "49,2 MB",
+        "stat": "37,4 MB",
         "description": "Uygulama boyutu (tüm iPhone modelleri için optimize)"
       },
       {
@@ -133,7 +129,7 @@
   },
   "content": {
     "title": "Bir ses makinesi uygulamasıyla uykunuzu dönüştürün",
-    "intro": "DRMN; beyaz gürültü, yağmur, vantilatör ve doğa sesleriyle daha hızlı uykuya dalmanıza yardımcı olan bir iOS uyku ses makinesi uygulamasıdır. 10.000'den fazla indirme ve 4,9 puan. Uykusuzluk, işte odaklanma veya bebek uykusu için ideal.",
+    "intro": "DRMN; beyaz gürültü, yağmur, vantilatör ve doğa sesleriyle daha hızlı uykuya dalmanıza yardımcı olan bir iOS uyku ses makinesi uygulamasıdır. 10.000'den fazla indirme. Uykusuzluk, işte odaklanma veya bebek uykusu için ideal.",
     "sections": [
       {
         "title": "İhtiyaçlarınıza göre tasarlanmış ses kütüphanesi",
@@ -154,7 +150,7 @@
           "<strong>Beyne dinlenme sinyali verir</strong> — tutarlı ses zihnin sakinleşmesine yardımcı olur",
           "<strong>Daha derin uykuyu destekler</strong> — özenle seçilmiş frekanslar onarıcı uyku döngülerini teşvik eder"
         ],
-        "paragraph2": "10.000'den fazla indirme ve App Store'da 4,9 puan. DRMN kullanıcıları ortalama %30–50 daha hızlı uykuya daldıklarını ve gece daha az uyandıklarını bildiriyor. Gününüze taze başlayın."
+        "paragraph2": "10.000'den fazla indirme. DRMN kullanıcıları ortalama %30–50 daha hızlı uykuya daldıklarını ve gece daha az uyandıklarını bildiriyor. Gününüze taze başlayın."
       },
       {
         "title": "Sadece uyku değil — odaklanma için de harika",
@@ -250,7 +246,7 @@
         },
         {
           "feature": "Dosya boyutu",
-          "drmn": "49,2 MB",
+          "drmn": "37,4 MB",
           "typical": "30–70 MB",
           "premium": "50–100 MB"
         },
@@ -259,12 +255,6 @@
           "drmn": "17.1+",
           "typical": "15.0+",
           "premium": "16.0+"
-        },
-        {
-          "feature": "App Store puanı",
-          "drmn": "4,9/5 (10 değerlendirme)",
-          "typical": "3,5–4,5/5",
-          "premium": "4,0–4,8/5"
         }
       ]
     }
@@ -292,7 +282,7 @@
   },
   "final_cta": {
     "title": "Bu gece daha iyi uyumaya hazır mısınız?",
-    "paragraph1": "10.000'den fazla kişi DRMN ile rahatlayıp daha hızlı uykuya dalıyor. App Store'da 4,9/5 puan; ücretsiz sürümde 1 saatlik zamanlayıcı, çevrimdışı mod ve karıştırma var. İndirin ve sizin için işe yarayan sesleri bulun.",
+    "paragraph1": "10.000'den fazla kişi DRMN ile rahatlayıp daha hızlı uykuya dalıyor. Ücretsiz sürümde 1 saatlik zamanlayıcı, çevrimdışı mod ve karıştırma var. İndirin ve sizin için işe yarayan sesleri bulun.",
     "cta_text": "DRMN'yi ücretsiz indir",
     "cta_url": "https://apps.apple.com/app/id6746480683",
     "cta_aria_label": "App Store'dan DRMN'yi ücretsiz indir",
@@ -314,7 +304,7 @@
     "developer": "Vladimir Ivakhnenko",
     "category": "Sağlık ve Fitness",
     "age_rating": "4+",
-    "file_size": "49,2 MB",
+    "file_size": "37,4 MB",
     "compatibility": "iOS 17.1 veya üzeri gerekir",
     "platform": "iPhone",
     "copyright": "© 2025 c-basso",
@@ -329,7 +319,7 @@
       {
         "name": "Lifetime Plan",
         "description": "Tek seferlik satın alma — ömür boyu erişim",
-        "price": "$19.99",
+        "price": "$29.99",
         "type": "Tek seferlik"
       }
     ]
@@ -348,7 +338,7 @@
       },
       {
         "question": "DRMN iPhone için iyi bir beyaz gürültü uygulaması mı?",
-        "answer": "DRMN'nin App Store'da 4,9 puanı ve 10.000'den fazla indirmesi var. Yağmur, vantilatör, beyaz ve kahverengi gürültü ile 100 saatin üzerinde ambient ve doğa sesi sunar. Kullanıcılar arka plan gürültüsü rahatsız ettiğinde genelde %30–50 daha hızlı uykuya daldıklarını söyler."
+        "answer": "DRMN'nin App Store'da 10.000'den fazla indirmesi var. Yağmur, vantilatör, beyaz ve kahverengi gürültü ile 100 saatin üzerinde ambient ve doğa sesi sunar. Kullanıcılar arka plan gürültüsü rahatsız ettiğinde genelde %30–50 daha hızlı uykuya daldıklarını söyler."
       },
       {
         "question": "iPhone için ücretsiz beyaz gürültü uygulaması var mı?",
@@ -384,7 +374,7 @@
       },
       {
         "question": "DRMN'yi kim geliştirdi?",
-        "answer": "DRMN, bağımsız iOS geliştirici Vladimir Ivakhnenko tarafından geliştirilmiştir. App Store'da 10 değerlendirmeden 4,9 puan ve 10.000'den fazla indirmesi var. İletişim: c-basso@ya.ru."
+        "answer": "DRMN, bağımsız iOS geliştirici Vladimir Ivakhnenko tarafından geliştirilmiştir. App Store'da 10.000'den fazla indirmesi var. İletişim: c-basso@ya.ru."
       }
     ],
     "structured_data": {
@@ -427,16 +417,11 @@
         },
         "keywords": "beyaz gürültü, uyku sesleri, uyku ses makinesi, kahverengi gürültü, yağmur sesi uyku, vantilatör sesi, bebek uyku sesleri, çevrimdışı, uyku zamanlayıcısı, odaklanma sesleri, uykusuzluk, ücretsiz iPhone uygulaması",
         "inLanguage": "tr",
-        "datePublished": "2024-01-01",
+        "datePublished": "2025-09-29",
         "dateModified": "2025-01-15",
-        "softwareVersion": "1.5",
-        "fileSize": "49.2MB",
-        "softwareRequirements": "iOS 17.1 veya üzeri gerekir",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "10"
-        }
+        "softwareVersion": "1.10.2",
+        "fileSize": "37.4MB",
+        "softwareRequirements": "iOS 17.1 veya üzeri gerekir"
       },
       "organization": {
         "@context": "https://schema.org",
@@ -508,9 +493,6 @@
   },
   "app_store_proof": {
     "title": "App Store'da değerlendirildi",
-    "rating": "4,9",
-    "rating_max": "5",
-    "review_count": "10",
     "downloads": "10.000+",
     "description": "App Store'daki gerçek puanlar ve yorumlar—pazarlama vaatleri değil. İndirmeden önce kullanıcıların ne dediğini görün.",
     "store_url": "https://apps.apple.com/app/id6746480683",

@@ -7,6 +7,7 @@ const { SITE_URL, APP_STORE_URL, APP_ID, DEFAULT_OG_LOGO, getAnalyticsContext } 
 const ROOT_DIR = path.join(__dirname, '..', '..');
 const PAGES_DIR = path.join(__dirname, 'pages');
 const TEMPLATE_PATH = path.join(__dirname, 'template-guide.html');
+const HUB_TEMPLATE_PATH = path.join(__dirname, 'template-guides-index.html');
 const GUIDES_OUT_DIR = path.join(ROOT_DIR, 'guides');
 
 const APP_FULL_NAME = 'Sound Machine Deep Sleep DRMN';
@@ -30,6 +31,10 @@ const LABELS = {
 
 function readJsonFile(filePath) {
     return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+}
+
+function absoluteHubUrl() {
+    return `${SITE_URL.replace(/\/?$/, '/')}guides/`;
 }
 
 function absoluteGuideUrl(slug) {
@@ -119,7 +124,7 @@ function buildBreadcrumbSchema(guide, canonical) {
         '@type': 'BreadcrumbList',
         itemListElement: [
             { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
-            { '@type': 'ListItem', position: 2, name: 'Guides', item: `${SITE_URL.replace(/\/?$/, '/')}#guides` },
+            { '@type': 'ListItem', position: 2, name: 'Guides', item: absoluteHubUrl() },
             { '@type': 'ListItem', position: 3, name: guide.title, item: canonical }
         ]
     };
@@ -161,6 +166,82 @@ function prepareGuideContext(guide, buildTimestamp) {
     };
 }
 
+const HUB = {
+    meta_title: 'Sleep Sound Guides: White Noise, Rain, Fan & Deep Sleep Sounds | DRMN',
+    og_title: 'Sleep Sound Guides — How to Use Sound to Sleep Better',
+    description: 'Practical guides on white noise apps, sound machines, rain and fan sounds, deep sleep sounds, baby white noise, snoring, and sleep timers — with exact steps in DRMN.',
+    kicker: 'Guides',
+    title: 'Sleep sound guides',
+    intro: 'Each guide answers one sleep question first — which sound to play, how loud, for how long — then shows the exact steps to do it in Sound Machine Deep Sleep DRMN on iPhone.',
+    read_label: 'Read the guide →',
+    cta_tagline: 'Free white noise, rain, fan and deep sleep sounds with a fade-out timer.'
+};
+
+function buildHubSchemas(guides) {
+    const hubUrl = absoluteHubUrl();
+    return {
+        collection_page: {
+            '@context': 'https://schema.org',
+            '@type': 'CollectionPage',
+            name: HUB.og_title,
+            description: HUB.description,
+            url: hubUrl,
+            inLanguage: 'en',
+            isPartOf: { '@type': 'WebSite', name: 'DRMN', url: SITE_URL },
+            mainEntity: {
+                '@type': 'ItemList',
+                numberOfItems: guides.length,
+                itemListElement: guides.map((guide, index) => ({
+                    '@type': 'ListItem',
+                    position: index + 1,
+                    url: absoluteGuideUrl(guide.slug),
+                    name: guide.title
+                }))
+            }
+        },
+        breadcrumb_list: {
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+                { '@type': 'ListItem', position: 2, name: 'Guides', item: hubUrl }
+            ]
+        }
+    };
+}
+
+function buildGuidesHub(guides, buildTimestamp) {
+    const template = fs.readFileSync(HUB_TEMPLATE_PATH, 'utf8');
+    const context = {
+        meta: {
+            version: buildTimestamp,
+            title: HUB.meta_title,
+            description: HUB.description,
+            og_title: HUB.og_title,
+            og_image: `${SITE_URL.replace(/\/?$/, '/')}img/icon-1024.png`,
+            canonical: absoluteHubUrl(),
+            app_store_id: APP_ID
+        },
+        hub: {
+            ...HUB,
+            items: guides.map((guide) => ({
+                title: guide.card_title,
+                description: guide.card_description,
+                url: `/guides/${guide.slug}/`
+            }))
+        },
+        labels: LABELS,
+        cta: { url: APP_STORE_URL },
+        footer: { copyright: `© ${new Date(buildTimestamp).getFullYear()} c-basso` },
+        seo: { structured_data: buildHubSchemas(guides) },
+        analytics: getAnalyticsContext()
+    };
+    const html = renderTemplate(template, context, 'guides');
+    fs.mkdirSync(GUIDES_OUT_DIR, { recursive: true });
+    fs.writeFileSync(path.join(GUIDES_OUT_DIR, 'index.html'), html, 'utf8');
+    console.log('✅ Successfully built guides/index.html');
+}
+
 function buildGuides({ buildTimestamp }) {
     const guides = loadGuides();
     if (guides.length === 0) {
@@ -179,25 +260,31 @@ function buildGuides({ buildTimestamp }) {
         console.log(`✅ Successfully built guides/${guide.slug}/index.html`);
     }
 
-    console.log(`📁 Guides: ${guides.length} page(s)`);
+    buildGuidesHub(guides, buildTimestamp);
+
+    console.log(`📁 Guides: ${guides.length} page(s) + hub`);
     return collectGuideUrls(guides);
 }
 
 function collectGuideUrls(guides = loadGuides()) {
-    return guides.map((guide) => absoluteGuideUrl(guide.slug));
+    return [absoluteHubUrl(), ...guides.map((guide) => absoluteGuideUrl(guide.slug))];
 }
 
 function collectGuideSitemapEntries() {
-    return loadGuides().map((guide) => ({
+    const entries = loadGuides().map((guide) => ({
         loc: absoluteGuideUrl(guide.slug),
         lastmod: String(guide.dateModified || guide.datePublished).slice(0, 10)
     }));
+    const hubLastmod = entries.map((entry) => entry.lastmod).sort().pop();
+    return [{ loc: absoluteHubUrl(), lastmod: hubLastmod }, ...entries];
 }
 
 /** Landing-page guide cards (same content for every locale; guides are English). */
 function getGuideCards() {
     const guides = loadGuides();
     return {
+        hub_url: '/guides/',
+        hub_label: 'All sleep sound guides →',
         items: guides.map((guide) => ({
             title: guide.card_title,
             description: guide.card_description,

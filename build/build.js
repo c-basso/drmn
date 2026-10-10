@@ -96,7 +96,7 @@ function writeLlmsFile(defaultLocaleData) {
         'DRMN is a free iOS app with white noise and sleep sounds for iPhone.';
     const privacyUrl = absoluteSiteUrl(FOOTER_PRIVACY_URL);
     const termsUrl = absoluteSiteUrl(FOOTER_TERMS_URL);
-    const fileSize = defaultLocaleData.app_info?.file_size || '49.2 MB';
+    const fileSize = defaultLocaleData.app_info?.file_size || '37.4 MB';
     const minIos = defaultLocaleData.seo?.structured_data?.software_application?.softwareRequirements || 'iOS 17.1 or later';
 
     const lines = [
@@ -119,7 +119,6 @@ function writeLlmsFile(defaultLocaleData) {
         `- Minimum iOS: ${minIos}`,
         '- Category: Health & Fitness',
         `- Developer: ${defaultLocaleData.app_info?.developer || 'Vladimir Ivakhnenko'}`,
-        '- App Store Rating: 4.9/5 stars (10 reviews)',
         '- User-reported: App Store reviewers often cite faster sleep onset when masking background noise (individual results vary)',
         '',
         '## Features',

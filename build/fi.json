@@ -46,10 +46,6 @@
     "title": "DRMN lukuina",
     "items": [
       {
-        "stat": "4,9/5",
-        "description": "Keskimääräinen App Store -arvio (10 arviota)"
-      },
-      {
         "stat": "10 000+",
         "description": "Käyttäjää ladannut DRMN:n App Storesta"
       },
@@ -66,7 +62,7 @@
         "description": "Offline-toisto yhdellä latauksella (akku optimoitu)"
       },
       {
-        "stat": "49,2 Mt",
+        "stat": "37,4 Mt",
         "description": "Sovelluksen koko (optimoitu kaikille iPhone-malleille)"
       },
       {
@@ -133,7 +129,7 @@
   },
   "content": {
     "title": "Paranna untasi unen äänilaite-sovelluksella",
-    "intro": "DRMN on iOS-unen äänilaite valkoisella kohinalla, sateella, tuulettimella ja luontoäänillä nopeampaan nukahtamiseen. Yli 10 000 latausta ja 4,9 tähden arvio. Täydellinen unettomuuteen, keskittymiseen ja vauvan uneen.",
+    "intro": "DRMN on iOS-unen äänilaite valkoisella kohinalla, sateella, tuulettimella ja luontoäänillä nopeampaan nukahtamiseen. Yli 10 000 latausta. Täydellinen unettomuuteen, keskittymiseen ja vauvan uneen.",
     "sections": [
       {
         "title": "Äänikirjasto tarpeisiisi",
@@ -154,7 +150,7 @@
           "<strong>Antaa aivoille leposignaalin</strong> — tasainen ääni auttaa mielen rauhoittumaan",
           "<strong>Edistää syvempää unta</strong> — valitut taajuudet tukevat palauttavia unisyklejä"
         ],
-        "paragraph2": "Yli 10 000 latausta ja 4,9 App Storessa. Käyttäjät nukahtavat keskimäärin 30–50 % nopeammin ja heräävät harvemmin yöllä. Aloita päivä virkeänä."
+        "paragraph2": "Yli 10 000 latausta App Storessa. Käyttäjät nukahtavat keskimäärin 30–50 % nopeammin ja heräävät harvemmin yöllä. Aloita päivä virkeänä."
       },
       {
         "title": "Ei vain uneen — myös keskittymiseen",
@@ -250,7 +246,7 @@
         },
         {
           "feature": "Tiedostokoko",
-          "drmn": "49,2 Mt",
+          "drmn": "37,4 Mt",
           "typical": "30–70 Mt",
           "premium": "50–100 Mt"
         },
@@ -259,12 +255,6 @@
           "drmn": "17.1+",
           "typical": "15.0+",
           "premium": "16.0+"
-        },
-        {
-          "feature": "App Store -arvio",
-          "drmn": "4,9/5 (10 arviota)",
-          "typical": "3,5–4,5/5",
-          "premium": "4,0–4,8/5"
         }
       ]
     }
@@ -292,7 +282,7 @@
   },
   "final_cta": {
     "title": "Valmis nukkumaan paremmin tänä yönä?",
-    "paragraph1": "Yli 10 000 ihmistä käyttää DRMN:ää rentoutuakseen ja nukahtaakseen nopeammin. App Store -arvio 4,9/5, ilmainen versio sisältää tunnin ajastimen, offline-tilan ja mixauksen. Lataa ja löydä sinulle sopivat äänet.",
+    "paragraph1": "Yli 10 000 ihmistä käyttää DRMN:ää rentoutuakseen ja nukahtaakseen nopeammin. Ilmainen versio sisältää tunnin ajastimen, offline-tilan ja mixauksen. Lataa ja löydä sinulle sopivat äänet.",
     "cta_text": "Lataa DRMN ilmaiseksi",
     "cta_url": "https://apps.apple.com/app/id6746480683",
     "cta_aria_label": "Lataa DRMN ilmaiseksi App Storesta",
@@ -314,7 +304,7 @@
     "developer": "Vladimir Ivakhnenko",
     "category": "Terveys ja kunto",
     "age_rating": "4+",
-    "file_size": "49,2 Mt",
+    "file_size": "37,4 Mt",
     "compatibility": "Vaatii iOS 17.1:n tai uudemman",
     "platform": "iPhone",
     "copyright": "© 2025 c-basso",
@@ -329,7 +319,7 @@
       {
         "name": "Lifetime Plan",
         "description": "Kertaluonteinen ostos elinikäiseen käyttöön",
-        "price": "$19.99",
+        "price": "$29.99",
         "type": "Kertaluonteinen"
       }
     ]
@@ -348,7 +338,7 @@
       },
       {
         "question": "Onko DRMN hyvä valkoinen kohina -sovellus iPhonelle?",
-        "answer": "DRMN:llä on 4,9 tähteä App Storessa ja yli 10 000 latausta. Se sisältää sateen, tuulettimen, valkoisen ja ruskean kohinan sekä yli 100 tuntia ambient- ja luontoääniä. Käyttäjät kertovat usein nukahtavansa 30–50 % nopeammin, kun taustamelu häiritsee."
+        "answer": "DRMN:llä on App Storessa yli 10 000 latausta. Se sisältää sateen, tuulettimen, valkoisen ja ruskean kohinan sekä yli 100 tuntia ambient- ja luontoääniä. Käyttäjät kertovat usein nukahtavansa 30–50 % nopeammin, kun taustamelu häiritsee."
       },
       {
         "question": "Onko olemassa ilmainen valkoinen kohina -sovellus iPhonelle?",
@@ -384,7 +374,7 @@
       },
       {
         "question": "Kuka loi DRMN:n?",
-        "answer": "DRMN:n kehitti itsenäinen iOS-kehittäjä Vladimir Ivakhnenko. App Storessa 4,9 tähteä 10 arvostelussa ja yli 10 000 latausta. Yhteystiedot: c-basso@ya.ru."
+        "answer": "DRMN:n kehitti itsenäinen iOS-kehittäjä Vladimir Ivakhnenko. App Storessa yli 10 000 latausta. Yhteystiedot: c-basso@ya.ru."
       }
     ],
     "structured_data": {
@@ -427,16 +417,11 @@
         },
         "keywords": "valkoinen kohina, unen äänet, unen äänilaite, ruskea kohina, sadeääni uneen, tuulettimen ääni uneen, vauvan unen äänet, offline, uniajastin, keskittymisäänet, unettomuus, ilmainen iPhone-sovellus",
         "inLanguage": "fi",
-        "datePublished": "2024-01-01",
+        "datePublished": "2025-09-29",
         "dateModified": "2025-01-15",
-        "softwareVersion": "1.5",
-        "fileSize": "49.2MB",
-        "softwareRequirements": "Vaatii iOS 17.1:n tai uudemman",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "10"
-        }
+        "softwareVersion": "1.10.2",
+        "fileSize": "37.4MB",
+        "softwareRequirements": "Vaatii iOS 17.1:n tai uudemman"
       },
       "organization": {
         "@context": "https://schema.org",
@@ -508,9 +493,6 @@
   },
   "app_store_proof": {
     "title": "Arvioitu App Storessa",
-    "rating": "4,9",
-    "rating_max": "5",
-    "review_count": "10",
     "downloads": "10 000+",
     "description": "Oikeat arviot ja arvostelut App Storesta—ei markkinointilupauksia. Lue mitä käyttäjät sanovat ennen latausta.",
     "store_url": "https://apps.apple.com/app/id6746480683",

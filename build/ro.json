@@ -46,10 +46,6 @@
     "title": "DRMN în cifre",
     "items": [
       {
-        "stat": "4,9/5",
-        "description": "Evaluare medie în App Store (10 recenzii)"
-      },
-      {
         "stat": "10.000+",
         "description": "Utilizatori au descărcat DRMN din App Store"
       },
@@ -66,7 +62,7 @@
         "description": "Redare offline la o încărcare (baterie optimizată)"
       },
       {
-        "stat": "49,2 MB",
+        "stat": "37,4 MB",
         "description": "Dimensiunea aplicației (optimizată pentru toate modelele iPhone)"
       },
       {
@@ -133,7 +129,7 @@
   },
   "content": {
     "title": "Îmbunătățește somnul cu o aplicație aparat de sunet",
-    "intro": "DRMN este o aplicație iOS aparat de sunet pentru somn cu zgomot alb, ploaie, ventilator și sunete din natură, pentru adormire mai rapidă. Peste 10.000 de descărcări și evaluare 4,9. Perfectă pentru insomnie, concentrare și somnul bebelușului.",
+    "intro": "DRMN este o aplicație iOS aparat de sunet pentru somn cu zgomot alb, ploaie, ventilator și sunete din natură, pentru adormire mai rapidă. Peste 10.000 de descărcări. Perfectă pentru insomnie, concentrare și somnul bebelușului.",
     "sections": [
       {
         "title": "Bibliotecă de sunete pentru nevoile tale",
@@ -154,7 +150,7 @@
           "<strong>Semnalează odihnă creierului</strong> — sunetul constant ajută mintea să se calmeze",
           "<strong>Promovează somnul profund</strong> — frecvențe selectate susțin ciclurile regenerative de somn"
         ],
-        "paragraph2": "Peste 10.000 de descărcări și 4,9 în App Store. Utilizatorii adorm în medie cu 30–50 % mai repede și se trezesc mai rar noaptea. Începe ziua cu energie."
+        "paragraph2": "Peste 10.000 de descărcări în App Store. Utilizatorii adorm în medie cu 30–50 % mai repede și se trezesc mai rar noaptea. Începe ziua cu energie."
       },
       {
         "title": "Nu doar pentru somn — și pentru concentrare",
@@ -250,7 +246,7 @@
         },
         {
           "feature": "Dimensiune fișier",
-          "drmn": "49,2 MB",
+          "drmn": "37,4 MB",
           "typical": "30–70 MB",
           "premium": "50–100 MB"
         },
@@ -259,12 +255,6 @@
           "drmn": "17.1+",
           "typical": "15.0+",
           "premium": "16.0+"
-        },
-        {
-          "feature": "Evaluare App Store",
-          "drmn": "4,9/5 (10 recenzii)",
-          "typical": "3,5–4,5/5",
-          "premium": "4,0–4,8/5"
         }
       ]
     }
@@ -292,7 +282,7 @@
   },
   "final_cta": {
     "title": "Gata să dormi mai bine în seara asta?",
-    "paragraph1": "Peste 10 000 de persoane folosesc DRMN pentru a se relaxa și a adormi mai repede. Evaluat 4,9/5 în App Store, cu versiune gratuită care include cronometru de o oră, offline și mix. Descarcă și găsește sunetele care ți se potrivesc.",
+    "paragraph1": "Peste 10 000 de persoane folosesc DRMN pentru a se relaxa și a adormi mai repede. Versiunea gratuită include cronometru de o oră, offline și mix. Descarcă și găsește sunetele care ți se potrivesc.",
     "cta_text": "Descarcă DRMN gratuit",
     "cta_url": "https://apps.apple.com/app/id6746480683",
     "cta_aria_label": "Descarcă DRMN gratuit din App Store",
@@ -314,7 +304,7 @@
     "developer": "Vladimir Ivakhnenko",
     "category": "Sănătate și fitness",
     "age_rating": "4+",
-    "file_size": "49,2 MB",
+    "file_size": "37,4 MB",
     "compatibility": "Necesită iOS 17.1 sau o versiune ulterioară",
     "platform": "iPhone",
     "copyright": "© 2025 c-basso",
@@ -329,7 +319,7 @@
       {
         "name": "Lifetime Plan",
         "description": "Achiziție unică — acces pe viață",
-        "price": "$19.99",
+        "price": "$29.99",
         "type": "O singură dată"
       }
     ]
@@ -348,7 +338,7 @@
       },
       {
         "question": "Este DRMN o aplicație bună de zgomot alb pentru iPhone?",
-        "answer": "DRMN are 4,9 stele în App Store și peste 10 000 de descărcări. Include ploaie, ventilator, zgomot alb și maro, plus peste 100 de ore de ambient și sunete din natură. Utilizatorii adorm adesea cu 30–50 % mai repede când zgomotul din fundal îi deranjează."
+        "answer": "DRMN are peste 10 000 de descărcări. Include ploaie, ventilator, zgomot alb și maro, plus peste 100 de ore de ambient și sunete din natură. Utilizatorii adorm adesea cu 30–50 % mai repede când zgomotul din fundal îi deranjează."
       },
       {
         "question": "Există o aplicație gratuită de zgomot alb pentru iPhone?",
@@ -384,7 +374,7 @@
       },
       {
         "question": "Cine a creat DRMN?",
-        "answer": "DRMN a fost dezvoltat de Vladimir Ivakhnenko, dezvoltator iOS independent. În App Store are 4,9 stele din 10 recenzii și peste 10 000 de descărcări. Contact: c-basso@ya.ru."
+        "answer": "DRMN a fost dezvoltat de Vladimir Ivakhnenko, dezvoltator iOS independent. În App Store are peste 10 000 de descărcări. Contact: c-basso@ya.ru."
       }
     ],
     "structured_data": {
@@ -427,16 +417,11 @@
         },
         "keywords": "zgomot alb, sunete de somn, aparat de sunet pentru somn, zgomot maro, sunet ploaie somn, sunet ventilator somn, sunete bebeluș, offline, cronometru de somn, concentrare, insomnie, aplicație gratuită iPhone",
         "inLanguage": "ro",
-        "datePublished": "2024-01-01",
+        "datePublished": "2025-09-29",
         "dateModified": "2025-01-15",
-        "softwareVersion": "1.5",
-        "fileSize": "49.2MB",
-        "softwareRequirements": "Necesită iOS 17.1 sau o versiune ulterioară",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "10"
-        }
+        "softwareVersion": "1.10.2",
+        "fileSize": "37.4MB",
+        "softwareRequirements": "Necesită iOS 17.1 sau o versiune ulterioară"
       },
       "organization": {
         "@context": "https://schema.org",
@@ -508,9 +493,6 @@
   },
   "app_store_proof": {
     "title": "Evaluat în App Store",
-    "rating": "4,9",
-    "rating_max": "5",
-    "review_count": "10",
     "downloads": "10 000+",
     "description": "Evaluări și recenzii reale din App Store—nu promisiuni de marketing. Citește ce spun utilizatorii înainte să descarci aplicația.",
     "store_url": "https://apps.apple.com/app/id6746480683",

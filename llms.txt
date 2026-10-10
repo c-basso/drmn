@@ -13,11 +13,10 @@
 
 - Platform: iOS (iPhone)
 - Price: Free with optional premium features
-- File Size: 49.2 MB
+- File Size: 37.4 MB
 - Minimum iOS: iOS 17.1 or later
 - Category: Health & Fitness
 - Developer: Vladimir Ivakhnenko
-- App Store Rating: 4.9/5 stars (10 reviews)
 - User-reported: App Store reviewers often cite faster sleep onset when masking background noise (individual results vary)
 
 ## Features
@@ -101,4 +100,4 @@
 - Website: https://drmn.xyz/
 - App Store: https://apps.apple.com/app/id6746480683
 
-Last updated: 2026-07-12
+Last updated: 2026-10-10

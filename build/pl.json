@@ -46,10 +46,6 @@
     "title": "DRMN w liczbach",
     "items": [
       {
-        "stat": "4,9/5",
-        "description": "Średnia ocena w App Store (10 recenzji)"
-      },
-      {
         "stat": "10 000+",
         "description": "Użytkowników pobrało DRMN z App Store"
       },
@@ -66,7 +62,7 @@
         "description": "Odtwarzanie offline na jednym ładowaniu (zoptymalizowana bateria)"
       },
       {
-        "stat": "49,2 MB",
+        "stat": "37,4 MB",
         "description": "Rozmiar aplikacji (zoptymalizowany dla wszystkich modeli iPhone)"
       },
       {
@@ -133,7 +129,7 @@
   },
   "content": {
     "title": "Popraw sen dzięki aplikacji maszyny do snu",
-    "intro": "DRMN to aplikacja iOS maszyny do snu z białym szumem, deszczem, wentylatorem i dźwiękami natury, by szybciej zasypiać. Ponad 10 000 pobrań i ocena 4,9. Idealna przy bezsenności, koncentracji i śnie dziecka.",
+    "intro": "DRMN to aplikacja iOS maszyny do snu z białym szumem, deszczem, wentylatorem i dźwiękami natury, by szybciej zasypiać. Ponad 10 000 pobrań. Idealna przy bezsenności, koncentracji i śnie dziecka.",
     "sections": [
       {
         "title": "Biblioteka dźwięków na Twoje potrzeby",
@@ -154,7 +150,7 @@
           "<strong>Sygnalizuje odpoczynek mózgowi</strong> — stały dźwięk pomaga uspokoić umysł",
           "<strong>Wspiera głębszy sen</strong> — wybrane częstotliwości wspierają regeneracyjne cykle snu"
         ],
-        "paragraph2": "Ponad 10 000 pobrań i 4,9 w App Store. Użytkownicy zasypiają średnio o 30–50 % szybciej i rzadziej budzą się w nocy. Zacznij dzień z energią."
+        "paragraph2": "Ponad 10 000 pobrań w App Store. Użytkownicy zasypiają średnio o 30–50 % szybciej i rzadziej budzą się w nocy. Zacznij dzień z energią."
       },
       {
         "title": "Nie tylko do snu — także do koncentracji",
@@ -250,7 +246,7 @@
         },
         {
           "feature": "Rozmiar pliku",
-          "drmn": "49,2 MB",
+          "drmn": "37,4 MB",
           "typical": "30–70 MB",
           "premium": "50–100 MB"
         },
@@ -259,12 +255,6 @@
           "drmn": "17.1+",
           "typical": "15.0+",
           "premium": "16.0+"
-        },
-        {
-          "feature": "Ocena w App Store",
-          "drmn": "4,9/5 (10 recenzji)",
-          "typical": "3,5–4,5/5",
-          "premium": "4,0–4,8/5"
         }
       ]
     }
@@ -292,7 +282,7 @@
   },
   "final_cta": {
     "title": "Gotowy, by lepiej spać dziś wieczorem?",
-    "paragraph1": "Ponad 10 000 osób używa DRMN, żeby szybciej się zrelaksować i zasnąć. Ocena 4,9/5 w App Store, darmowa wersja z godzinnym timerem, offline i mixem. Pobierz i znajdź dźwięki, które działają dla Ciebie.",
+    "paragraph1": "Ponad 10 000 osób używa DRMN, żeby szybciej się zrelaksować i zasnąć. Darmowa wersja z godzinnym timerem, offline i mixem. Pobierz i znajdź dźwięki, które działają dla Ciebie.",
     "cta_text": "Pobierz DRMN za darmo",
     "cta_url": "https://apps.apple.com/app/id6746480683",
     "cta_aria_label": "Pobierz DRMN za darmo z App Store",
@@ -314,7 +304,7 @@
     "developer": "Vladimir Ivakhnenko",
     "category": "Zdrowie i fitness",
     "age_rating": "4+",
-    "file_size": "49,2 MB",
+    "file_size": "37,4 MB",
     "compatibility": "Wymaga iOS 17.1 lub nowszego",
     "platform": "iPhone",
     "copyright": "© 2025 c-basso",
@@ -329,7 +319,7 @@
       {
         "name": "Lifetime Plan",
         "description": "Jednorazowy zakup — dostęp na zawsze",
-        "price": "$19.99",
+        "price": "$29.99",
         "type": "Jednorazowo"
       }
     ]
@@ -348,7 +338,7 @@
       },
       {
         "question": "Czy DRMN to dobra aplikacja białego szumu na iPhone?",
-        "answer": "DRMN ma ocenę 4,9 w App Store i ponad 10 000 pobrań. Zawiera deszcz, wentylator, biały i brązowy szum oraz ponad 100 godzin ambientu i dźwięków natury. Użytkownicy często zasypiają o 30–50 % szybciej, gdy przeszkadza im hałas w tle."
+        "answer": "DRMN ma ponad 10 000 pobrań. Zawiera deszcz, wentylator, biały i brązowy szum oraz ponad 100 godzin ambientu i dźwięków natury. Użytkownicy często zasypiają o 30–50 % szybciej, gdy przeszkadza im hałas w tle."
       },
       {
         "question": "Czy jest darmowa aplikacja białego szumu na iPhone?",
@@ -384,7 +374,7 @@
       },
       {
         "question": "Kto stworzył DRMN?",
-        "answer": "DRMN stworzył niezależny deweloper iOS Vladimir Ivakhnenko. W App Store ma ocenę 4,9 na podstawie 10 recenzji i ponad 10 000 pobrań. Kontakt: c-basso@ya.ru."
+        "answer": "DRMN stworzył niezależny deweloper iOS Vladimir Ivakhnenko. W App Store ma ponad 10 000 pobrań. Kontakt: c-basso@ya.ru."
       }
     ],
     "structured_data": {
@@ -427,16 +417,11 @@
         },
         "keywords": "biały szum, dźwięki do snu, maszyna do snu, brązowy szum, dźwięk deszczu do snu, dźwięk wentylatora do snu, dźwięki dla dziecka, offline, timer snu, koncentracja, bezsenność, darmowa aplikacja iPhone",
         "inLanguage": "pl",
-        "datePublished": "2024-01-01",
+        "datePublished": "2025-09-29",
         "dateModified": "2025-01-15",
-        "softwareVersion": "1.5",
-        "fileSize": "49.2MB",
-        "softwareRequirements": "Wymaga iOS 17.1 lub nowszego",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "10"
-        }
+        "softwareVersion": "1.10.2",
+        "fileSize": "37.4MB",
+        "softwareRequirements": "Wymaga iOS 17.1 lub nowszego"
       },
       "organization": {
         "@context": "https://schema.org",
@@ -508,9 +493,6 @@
   },
   "app_store_proof": {
     "title": "Oceniane w App Store",
-    "rating": "4,9",
-    "rating_max": "5",
-    "review_count": "10",
     "downloads": "10 000+",
     "description": "Prawdziwe oceny i recenzje z App Store—to nie obietnice marketingowe. Przeczytaj, co mówią użytkownicy, zanim pobierzesz aplikację.",
     "store_url": "https://apps.apple.com/app/id6746480683",

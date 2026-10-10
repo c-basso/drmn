@@ -1,7 +1,7 @@
 # Sound Machine Deep Sleep DRMN — App Store Listing Data
 
 Source: https://apps.apple.com/us/app/white-noise-machine-drmn/id6746480683
-Pulled: 2026-07-11
+Pulled: 2026-07-11 · Re-checked: 2026-10-10 (version, size, ratings)
 
 ## Identity
 
@@ -13,13 +13,14 @@ Pulled: 2026-07-11
 | Developer | Vladimir Ivakhnenko |
 | Copyright | © c-basso |
 | Category | Health & Fitness (primary), Lifestyle |
-| Platform | iPhone only (iOS 17.1+) |
+| Platform | iPhone only (iOS 17.1+). Note: the store description text says "iPhone and iPad" — fix in App Store Connect or drop iPad |
 | Size | 37.4 MB |
 | Price | Free with in-app purchases |
 | Age rating | 4+ |
-| Current version | 1.10.1 (Jun 28, 2026) |
+| Current version | 1.10.2 (Aug 10, 2026) |
 | First released | Sep 29, 2025 |
 | Website | https://drmn.xyz |
+| Ratings (US store) | Not enough ratings to display yet (as of 2026-10-10) — do not publish a star rating or AggregateRating schema |
 
 ## In-App Purchases
 
@@ -99,6 +100,7 @@ Description keywords (as written into the listing copy):
 
 | Version | Date | Name at the time / notes |
 |---|---|---|
+| 1.10.2 | Aug 10, 2026 | Sound Machine Deep Sleep DRMN |
 | 1.10.1 | Jun 28, 2026 | Sound Machine Deep Sleep DRMN — small fixes |
 | 1.10 | Jun 12, 2026 | Sleep Sounds – DRMN |
 | 1.9 | May 31, 2026 | White Noise for Sleep – DRMN |
@@ -140,8 +142,8 @@ Sources: App Store search popularity (`keywords.csv`), Google Trends US (`top-se
 
 ### Strategy
 
-- Landing page (`website/index.html`) targets the transactional head: **white noise app, sleep sounds app, sound machine app, sounds for sleep**.
-- 10 guide pages (`website/guides/*`) each own one keyword, answer the searcher's question first, then show how to do it in DRMN.
+- Landing page (`index.html`, built from `build/en.json` + `build/template.html`) targets the transactional head: **white noise app, sleep sounds app, sound machine app, sounds for sleep**.
+- 10 guide pages (`guides/<slug>/`, built from `build/guides/pages/*.json`) plus a hub at `/guides/` linking all of them each own one keyword, answer the searcher's question first, then show how to do it in DRMN.
 - FAQ on landing = one question per guide keyword, with Learn More links to the guides (internal linking + FAQPage schema).
 - Existing blog (drmn.xyz/blog) covers informational science topics; guides are how-to/app-usage intent to avoid cannibalization.
 
@@ -164,12 +166,12 @@ Sources: App Store search popularity (`keywords.csv`), Google Trends US (`top-se
 
 Data not linked to identity (analytics + app functionality): Purchase History, User ID, Device ID, Product Interaction, Crash Data, Other Diagnostics.
 
-## Downloaded Assets (website/img/)
+## Downloaded Assets (img/, high-res originals in build/appstore-screenshots/)
 
 | File | Content |
 |---|---|
 | icon-1024.png / icon-512.png | App icon |
-| screenshot-1-cover(.webp / -hi.png) | Cover — "Fall Asleep Faster Tonight" |
+| screenshot-1-cover (.webp in img/, -hi.png in build/appstore-screenshots/) | Cover — "Fall Asleep Faster Tonight" |
 | screenshot-2-sounds | Sound library (white noise, rain, nature) |
 | screenshot-3-mix | Sound mixer — layer multiple tracks |
 | screenshot-4-fan | Fan noise / steady sounds |

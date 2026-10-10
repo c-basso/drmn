@@ -46,10 +46,6 @@
     "title": "DRMN v številkah",
     "items": [
       {
-        "stat": "4,9/5",
-        "description": "Povprečna ocena v App Store (10 ocen)"
-      },
-      {
         "stat": "10.000+",
         "description": "Uporabnikov je preneslo DRMN iz App Store"
       },
@@ -66,7 +62,7 @@
         "description": "Offline predvajanje na enem polnjenju (optimizirana baterija)"
       },
       {
-        "stat": "49,2 MB",
+        "stat": "37,4 MB",
         "description": "Velikost aplikacije (optimizirano za vse modele iPhone)"
       },
       {
@@ -133,7 +129,7 @@
   },
   "content": {
     "title": "Izboljšaj spanje z aplikacijo aparata za spanje",
-    "intro": "DRMN je iOS aplikacija aparata za spanje z belim šumom, dežjem, ventilatorjem in naravnimi zvoki za hitrejše zaspavanje. Več kot 10.000 prenosov in ocena 4,9. Idealno pri nespečnosti, fokusu in dojenčkovem spanju.",
+    "intro": "DRMN je iOS aplikacija aparata za spanje z belim šumom, dežjem, ventilatorjem in naravnimi zvoki za hitrejše zaspavanje. Več kot 10.000 prenosov. Idealno pri nespečnosti, fokusu in dojenčkovem spanju.",
     "sections": [
       {
         "title": "Knjižnica zvokov za tvoje potrebe",
@@ -154,7 +150,7 @@
           "<strong>Signalizira počitek možganom</strong> — enoten zvok pomaga umirjati misli",
           "<strong>Spodbuja globlji spanec</strong> — izbrane frekvence podpirajo obnovitvene cikle spanja"
         ],
-        "paragraph2": "Več kot 10.000 prenosov in 4,9 v App Store. Uporabniki v povprečju zaspijo 30–50 % hitreje in se ponoči manj zbudijo. Začni dan z energijo."
+        "paragraph2": "Več kot 10.000 prenosov v App Store. Uporabniki v povprečju zaspijo 30–50 % hitreje in se ponoči manj zbudijo. Začni dan z energijo."
       },
       {
         "title": "Ne le za spanje — tudi za fokus",
@@ -250,7 +246,7 @@
         },
         {
           "feature": "Velikost datoteke",
-          "drmn": "49,2 MB",
+          "drmn": "37,4 MB",
           "typical": "30–70 MB",
           "premium": "50–100 MB"
         },
@@ -259,12 +255,6 @@
           "drmn": "17.1+",
           "typical": "15.0+",
           "premium": "16.0+"
-        },
-        {
-          "feature": "Ocena App Store",
-          "drmn": "4,9/5 (10 ocen)",
-          "typical": "3,5–4,5/5",
-          "premium": "4,0–4,8/5"
         }
       ]
     }
@@ -292,7 +282,7 @@
   },
   "final_cta": {
     "title": "Pripravljen na boljši spanec nocoj?",
-    "paragraph1": "Več kot 10 000 ljudi uporablja DRMN za hitrejšo sprostitev in zaspavanje. Ocena 4,9/5 v App Store, brezplačna različica z 1-urnim časovnikom, offline načinom in mixom. Prenesi in najdi zvoke, ki ti ustrezajo.",
+    "paragraph1": "Več kot 10 000 ljudi uporablja DRMN za hitrejšo sprostitev in zaspavanje. Brezplačna različica z 1-urnim časovnikom, offline načinom in mixom. Prenesi in najdi zvoke, ki ti ustrezajo.",
     "cta_text": "Prenesi DRMN brezplačno",
     "cta_url": "https://apps.apple.com/app/id6746480683",
     "cta_aria_label": "Prenesi DRMN brezplačno iz App Store",
@@ -314,7 +304,7 @@
     "developer": "Vladimir Ivakhnenko",
     "category": "Zdravje in fitnes",
     "age_rating": "4+",
-    "file_size": "49,2 MB",
+    "file_size": "37,4 MB",
     "compatibility": "Zahteva iOS 17.1 ali novejšo različico",
     "platform": "iPhone",
     "copyright": "© 2025 c-basso",
@@ -329,7 +319,7 @@
       {
         "name": "Lifetime Plan",
         "description": "Enkratni nakup — doživljenjski dostop",
-        "price": "$19.99",
+        "price": "$29.99",
         "type": "Enkratno"
       }
     ]
@@ -348,7 +338,7 @@
       },
       {
         "question": "Je DRMN dobra aplikacija belega šuma za iPhone?",
-        "answer": "DRMN ima oceno 4,9 v App Store in več kot 10 000 prenosov. Vključuje dež, ventilator, beli in rjav šum ter več kot 100 ur ambientnih in naravnih zvokov. Uporabniki pogosto zaspijo 30–50 % hitreje, ko jih moti hrup v ozadju."
+        "answer": "DRMN ima več kot 10 000 prenosov. Vključuje dež, ventilator, beli in rjav šum ter več kot 100 ur ambientnih in naravnih zvokov. Uporabniki pogosto zaspijo 30–50 % hitreje, ko jih moti hrup v ozadju."
       },
       {
         "question": "Obstaja brezplačna aplikacija belega šuma za iPhone?",
@@ -384,7 +374,7 @@
       },
       {
         "question": "Kdo je ustvaril DRMN?",
-        "answer": "DRMN je razvil Vladimir Ivakhnenko, neodvisni iOS razvijalec. V App Store ima oceno 4,9 na podlagi 10 mnenj in več kot 10 000 prenosov. Kontakt: c-basso@ya.ru."
+        "answer": "DRMN je razvil Vladimir Ivakhnenko, neodvisni iOS razvijalec. V App Store ima več kot 10 000 prenosov. Kontakt: c-basso@ya.ru."
       }
     ],
     "structured_data": {
@@ -427,16 +417,11 @@
         },
         "keywords": "beli šum, zvoki za spanje, aparat za spanje, rjav šum, zvok dežja za spanje, zvok ventilatorja, zvoki za dojenčka, offline, časovnik za spanje, fokus, nespečnost, brezplačna aplikacija iPhone",
         "inLanguage": "sl",
-        "datePublished": "2024-01-01",
+        "datePublished": "2025-09-29",
         "dateModified": "2025-01-15",
-        "softwareVersion": "1.5",
-        "fileSize": "49.2MB",
-        "softwareRequirements": "Zahteva iOS 17.1 ali novejšo različico",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "10"
-        }
+        "softwareVersion": "1.10.2",
+        "fileSize": "37.4MB",
+        "softwareRequirements": "Zahteva iOS 17.1 ali novejšo različico"
       },
       "organization": {
         "@context": "https://schema.org",
@@ -508,9 +493,6 @@
   },
   "app_store_proof": {
     "title": "Ocenjeno v App Store",
-    "rating": "4,9",
-    "rating_max": "5",
-    "review_count": "10",
     "downloads": "10 000+",
     "description": "Prave ocene in mnenja iz App Store—ne marketinške obljube. Preberi, kaj pravijo uporabniki, preden preneseš aplikacijo.",
     "store_url": "https://apps.apple.com/app/id6746480683",

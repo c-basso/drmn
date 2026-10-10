@@ -275,6 +275,9 @@
         </a>
         {{/each}}
       </div>
+      {{#if guides_section.hub_url}}
+      <p style="margin-top:1.6rem"><a class="go" href="{{guides_section.hub_url}}">{{guides_section.hub_label}}</a></p>
+      {{/if}}
     </section>
 
     <!-- Blog guides (internal linking for SEO) -->

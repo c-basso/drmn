@@ -46,10 +46,6 @@
     "title": "DRMNの数字",
     "items": [
       {
-        "stat": "4.9/5",
-        "description": "App Storeの平均評価（10件のレビュー）"
-      },
-      {
         "stat": "1万回以上",
         "description": "App StoreからDRMNをダウンロードしたユーザー数"
       },
@@ -66,7 +62,7 @@
         "description": "1回の充電でオフライン再生（バッテリー最適化）"
       },
       {
-        "stat": "49.2 MB",
+        "stat": "37.4 MB",
         "description": "アプリサイズ（すべてのiPhoneモデル向けに最適化）"
       },
       {
@@ -133,7 +129,7 @@
   },
   "content": {
     "title": "睡眠サウンドマシンアプリで睡眠を変える",
-    "intro": "DRMNは、ホワイトノイズ、雨音、扇風機、自然音で入眠をサポートするiOS向け睡眠サウンドアプリです。1万回以上のダウンロードと4.9の評価を獲得。不眠症対策、仕事の集中、赤ちゃんの入眠など、さまざまなシーンでお役立てください。",
+    "intro": "DRMNは、ホワイトノイズ、雨音、扇風機、自然音で入眠をサポートするiOS向け睡眠サウンドアプリです。1万回以上のダウンロードを獲得。不眠症対策、仕事の集中、赤ちゃんの入眠など、さまざまなシーンでお役立てください。",
     "sections": [
       {
         "title": "ニーズに合わせたサウンドライブラリ",
@@ -154,7 +150,7 @@
           "<strong>脳に休息の合図</strong> — 一定の音環境が心を落ち着かせ、入眠を促します",
           "<strong>より深い睡眠へ</strong> — 厳選した周波数が、より回復力のある睡眠サイクルをサポート"
         ],
-        "paragraph2": "1万回以上のダウンロードとApp Store 4.9の評価。ユーザーは平均30〜50%早く入眠し、夜中の目覚めが減ったと報告しています。朝すっきり目覚め、一日を活力あるスタートで。"
+        "paragraph2": "App Storeで1万回以上のダウンロード。ユーザーは平均30〜50%早く入眠し、夜中の目覚めが減ったと報告しています。朝すっきり目覚め、一日を活力あるスタートで。"
       },
       {
         "title": "睡眠だけでなく、集中にも",
@@ -250,7 +246,7 @@
         },
         {
           "feature": "ファイルサイズ",
-          "drmn": "49.2 MB",
+          "drmn": "37.4 MB",
           "typical": "30〜70 MB",
           "premium": "50〜100 MB"
         },
@@ -259,12 +255,6 @@
           "drmn": "17.1+",
           "typical": "15.0+",
           "premium": "16.0+"
-        },
-        {
-          "feature": "App Store評価",
-          "drmn": "4.9/5（10件）",
-          "typical": "3.5〜4.5/5",
-          "premium": "4.0〜4.8/5"
         }
       ]
     }
@@ -292,7 +282,7 @@
   },
   "final_cta": {
     "title": "今夜から、より良い睡眠を",
-    "paragraph1": "1万人以上の方がDRMNでリラックスと入眠をサポートしています。App Store評価4.9/5。無料版には1時間タイマー、オフライン、ミックスが含まれます。ダウンロードして、自分に合うサウンドを見つけてください。",
+    "paragraph1": "1万人以上の方がDRMNでリラックスと入眠をサポートしています。無料版には1時間タイマー、オフライン、ミックスが含まれます。ダウンロードして、自分に合うサウンドを見つけてください。",
     "cta_text": "DRMNを無料ダウンロード",
     "cta_url": "https://apps.apple.com/app/id6746480683",
     "cta_aria_label": "App StoreからDRMNを無料ダウンロード",
@@ -314,7 +304,7 @@
     "developer": "Vladimir Ivakhnenko",
     "category": "ヘルスケア／フィットネス",
     "age_rating": "4+",
-    "file_size": "49.2 MB",
+    "file_size": "37.4 MB",
     "compatibility": "iOS 17.1以降が必要",
     "platform": "iPhone",
     "copyright": "© 2025 c-basso",
@@ -329,7 +319,7 @@
       {
         "name": "Lifetime Plan",
         "description": "買い切りで永久アクセス",
-        "price": "$19.99",
+        "price": "$29.99",
         "type": "買い切り"
       }
     ]
@@ -348,7 +338,7 @@
       },
       {
         "question": "DRMNはiPhone向けのホワイトノイズアプリとして使えますか？",
-        "answer": "DRMNはApp Store評価4.9、1万回以上のダウンロードを獲得しています。雨音、扇風機、ホワイトノイズ、ブラウンノイズに加え、100時間以上の環境音・自然音を収録。背景音が気になる方は、30〜50%早く入眠できたという声もあります。"
+        "answer": "DRMNはApp Storeで1万回以上のダウンロードを獲得しています。雨音、扇風機、ホワイトノイズ、ブラウンノイズに加え、100時間以上の環境音・自然音を収録。背景音が気になる方は、30〜50%早く入眠できたという声もあります。"
       },
       {
         "question": "無料で使えるiPhone向けホワイトノイズアプリはありますか？",
@@ -384,7 +374,7 @@
       },
       {
         "question": "DRMNを開発したのは誰ですか？",
-        "answer": "DRMNは独立系iOS開発者Vladimir Ivakhnenkoが開発しています。App Storeでは10件のレビューで4.9、1万回以上のダウンロードを獲得しています。お問い合わせ：c-basso@ya.ru。"
+        "answer": "DRMNは独立系iOS開発者Vladimir Ivakhnenkoが開発しています。App Storeでは1万回以上のダウンロードを獲得しています。お問い合わせ：c-basso@ya.ru。"
       }
     ],
     "structured_data": {
@@ -427,16 +417,11 @@
         },
         "keywords": "ホワイトノイズ, 睡眠サウンド, サウンドマシン, ブラウンノイズ, 雨の音 睡眠, 扇風機の音 睡眠, 赤ちゃん 睡眠 音, オフライン, 睡眠タイマー, 集中 サウンド, 不眠, iPhone 無料アプリ",
         "inLanguage": "ja",
-        "datePublished": "2024-01-01",
+        "datePublished": "2025-09-29",
         "dateModified": "2025-01-15",
-        "softwareVersion": "1.5",
-        "fileSize": "49.2MB",
-        "softwareRequirements": "iOS 17.1以降",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "10"
-        }
+        "softwareVersion": "1.10.2",
+        "fileSize": "37.4MB",
+        "softwareRequirements": "iOS 17.1以降"
       },
       "organization": {
         "@context": "https://schema.org",
@@ -508,9 +493,6 @@
   },
   "app_store_proof": {
     "title": "App Storeで評価されています",
-    "rating": "4.9",
-    "rating_max": "5",
-    "review_count": "10",
     "downloads": "1万+",
     "description": "App Storeの実際の評価とレビューです—マーケティング上の約束ではありません。ダウンロード前にユーザーの声をご確認ください。",
     "store_url": "https://apps.apple.com/app/id6746480683",

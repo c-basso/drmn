@@ -46,10 +46,6 @@
     "title": "DRMN 数据一览",
     "items": [
       {
-        "stat": "4.9/5",
-        "description": "App Store 平均评分（10 条评价）"
-      },
-      {
         "stat": "1 万+",
         "description": "从 App Store 下载 DRMN 的用户"
       },
@@ -66,7 +62,7 @@
         "description": "单次充电离线播放（电池优化）"
       },
       {
-        "stat": "49.2 MB",
+        "stat": "37.4 MB",
         "description": "App 大小（适配所有 iPhone 机型）"
       },
       {
@@ -133,7 +129,7 @@
   },
   "content": {
     "title": "用助眠声音机 App 改善睡眠",
-    "intro": "DRMN 是 iOS 助眠声音 App，提供白噪音、雨声、风扇与自然音，帮你更快入睡。下载量 1 万+，评分 4.9。无论失眠、工作专注还是宝宝入睡，都能找到合适的声音。",
+    "intro": "DRMN 是 iOS 助眠声音 App，提供白噪音、雨声、风扇与自然音，帮你更快入睡。下载量 1 万+。无论失眠、工作专注还是宝宝入睡，都能找到合适的声音。",
     "sections": [
       {
         "title": "按需设计的声音库",
@@ -154,7 +150,7 @@
           "<strong>向大脑发出休息信号</strong> — 稳定声环境帮助身心放松、准备入睡",
           "<strong>促进更深睡眠</strong> — 精选频率支持更具恢复力的睡眠周期"
         ],
-        "paragraph2": "下载量 1 万+，App Store 评分 4.9。用户平均入睡快 30–50%，夜间醒来更少。清晨醒来，精神饱满迎接新的一天。"
+        "paragraph2": "App Store 下载量 1 万+。用户平均入睡快 30–50%，夜间醒来更少。清晨醒来，精神饱满迎接新的一天。"
       },
       {
         "title": "不止助眠，同样适合专注",
@@ -250,7 +246,7 @@
         },
         {
           "feature": "文件大小",
-          "drmn": "49.2 MB",
+          "drmn": "37.4 MB",
           "typical": "30–70 MB",
           "premium": "50–100 MB"
         },
@@ -259,12 +255,6 @@
           "drmn": "17.1+",
           "typical": "15.0+",
           "premium": "16.0+"
-        },
-        {
-          "feature": "App Store 评分",
-          "drmn": "4.9/5（10 条评价）",
-          "typical": "3.5–4.5/5",
-          "premium": "4.0–4.8/5"
         }
       ]
     }
@@ -292,7 +282,7 @@
   },
   "final_cta": {
     "title": "今晚就开始睡得更香",
-    "paragraph1": "已有 1 万+ 用户用 DRMN 更快放松入睡。App Store 评分 4.9/5，免费基础版含 1 小时定时、离线与混音。下载试试，找到适合你的声音。",
+    "paragraph1": "已有 1 万+ 用户用 DRMN 更快放松入睡。免费基础版含 1 小时定时、离线与混音。下载试试，找到适合你的声音。",
     "cta_text": "免费下载 DRMN",
     "cta_url": "https://apps.apple.com/app/id6746480683",
     "cta_aria_label": "从 App Store 免费下载 DRMN",
@@ -314,7 +304,7 @@
     "developer": "Vladimir Ivakhnenko",
     "category": "健康健美",
     "age_rating": "4+",
-    "file_size": "49.2 MB",
+    "file_size": "37.4 MB",
     "compatibility": "需要 iOS 17.1 或更高版本",
     "platform": "iPhone",
     "copyright": "© 2025 c-basso",
@@ -329,7 +319,7 @@
       {
         "name": "Lifetime Plan",
         "description": "一次购买，永久使用",
-        "price": "$19.99",
+        "price": "$29.99",
         "type": "一次性购买"
       }
     ]
@@ -348,7 +338,7 @@
       },
       {
         "question": "DRMN 适合作为 iPhone 白噪音 App 吗？",
-        "answer": "DRMN 在 App Store 评分 4.9，下载 1 万+。包含雨声、风扇、白噪音、棕噪音，以及 100 小时以上的环境音与自然音。背景噪音困扰睡眠的用户，常反馈入睡快 30–50%。"
+        "answer": "DRMN 在 App Store 下载 1 万+。包含雨声、风扇、白噪音、棕噪音，以及 100 小时以上的环境音与自然音。背景噪音困扰睡眠的用户，常反馈入睡快 30–50%。"
       },
       {
         "question": "有免费的 iPhone 白噪音 App 吗？",
@@ -384,7 +374,7 @@
       },
       {
         "question": "谁开发了 DRMN？",
-        "answer": "DRMN 由独立 iOS 开发者 Vladimir Ivakhnenko 开发。App Store 10 条评价 4.9 分，下载 1 万+。联系：c-basso@ya.ru。"
+        "answer": "DRMN 由独立 iOS 开发者 Vladimir Ivakhnenko 开发。App Store 下载 1 万+。联系：c-basso@ya.ru。"
       }
     ],
     "structured_data": {
@@ -427,16 +417,11 @@
         },
         "keywords": "白噪音, 助眠声音, 声音机, 棕噪音, 雨声助眠, 风扇声助眠, 宝宝助眠, 离线, 睡眠定时器, 专注声音, 失眠, iPhone 免费 App",
         "inLanguage": "zh",
-        "datePublished": "2024-01-01",
+        "datePublished": "2025-09-29",
         "dateModified": "2025-01-15",
-        "softwareVersion": "1.5",
-        "fileSize": "49.2MB",
-        "softwareRequirements": "需要 iOS 17.1 或更高版本",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "10"
-        }
+        "softwareVersion": "1.10.2",
+        "fileSize": "37.4MB",
+        "softwareRequirements": "需要 iOS 17.1 或更高版本"
       },
       "organization": {
         "@context": "https://schema.org",
@@ -508,9 +493,6 @@
   },
   "app_store_proof": {
     "title": "App Store 真实评分",
-    "rating": "4.9",
-    "rating_max": "5",
-    "review_count": "10",
     "downloads": "1 万+",
     "description": "来自 App Store 的真实评分与评价，不是营销口号。下载前可以先看看用户怎么说。",
     "store_url": "https://apps.apple.com/app/id6746480683",

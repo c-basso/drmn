@@ -46,10 +46,6 @@
     "title": "DRMN dalam angka",
     "items": [
       {
-        "stat": "4,9/5",
-        "description": "Rating rata-rata App Store (10 ulasan)"
-      },
-      {
         "stat": "10.000+",
         "description": "Pengguna mengunduh DRMN dari App Store"
       },
@@ -66,7 +62,7 @@
         "description": "Pemutaran offline dalam satu charge (baterai dioptimalkan)"
       },
       {
-        "stat": "49,2 MB",
+        "stat": "37,4 MB",
         "description": "Ukuran app (dioptimalkan untuk semua model iPhone)"
       },
       {
@@ -133,7 +129,7 @@
   },
   "content": {
     "title": "Tingkatkan tidur dengan app mesin suara",
-    "intro": "DRMN adalah app mesin suara tidur iOS dengan white noise, hujan, kipas angin & suara alam untuk tidur lebih cepat. Lebih dari 10.000 unduhan & rating 4,9. Sempurna untuk insomnia, fokus & tidur bayi.",
+    "intro": "DRMN adalah app mesin suara tidur iOS dengan white noise, hujan, kipas angin & suara alam untuk tidur lebih cepat. Lebih dari 10.000 unduhan. Sempurna untuk insomnia, fokus & tidur bayi.",
     "sections": [
       {
         "title": "Perpustakaan suara sesuai kebutuhanmu",
@@ -154,7 +150,7 @@
           "<strong>Beri sinyal istirahat ke otak</strong> — suara konsisten membantu pikiran tenang",
           "<strong>Dorong tidur nyenyak</strong> — frekuensi terpilih mendukung siklus tidur restoratif"
         ],
-        "paragraph2": "Lebih dari 10.000 unduhan & 4,9 di App Store. Pengguna tidur 30–50% lebih cepat & jarang terbangun malam. Mulai hari dengan energi."
+        "paragraph2": "Lebih dari 10.000 unduhan di App Store. Pengguna tidur 30–50% lebih cepat & jarang terbangun malam. Mulai hari dengan energi."
       },
       {
         "title": "Bukan hanya tidur — juga untuk fokus",
@@ -250,7 +246,7 @@
         },
         {
           "feature": "Ukuran file",
-          "drmn": "49,2 MB",
+          "drmn": "37,4 MB",
           "typical": "30–70 MB",
           "premium": "50–100 MB"
         },
@@ -259,12 +255,6 @@
           "drmn": "17.1+",
           "typical": "15.0+",
           "premium": "16.0+"
-        },
-        {
-          "feature": "Rating App Store",
-          "drmn": "4,9/5 (10 ulasan)",
-          "typical": "3,5–4,5/5",
-          "premium": "4,0–4,8/5"
         }
       ]
     }
@@ -292,7 +282,7 @@
   },
   "final_cta": {
     "title": "Siap tidur lebih nyenyak malam ini?",
-    "paragraph1": "Lebih dari 10.000 orang memakai DRMN untuk rileks dan tidur lebih cepat. Rating 4,9/5 di App Store, versi gratis dengan timer 1 jam, offline, dan mix. Unduh dan temukan suara yang cocok untukmu.",
+    "paragraph1": "Lebih dari 10.000 orang memakai DRMN untuk rileks dan tidur lebih cepat. Versi gratis dengan timer 1 jam, offline, dan mix. Unduh dan temukan suara yang cocok untukmu.",
     "cta_text": "Unduh DRMN gratis",
     "cta_url": "https://apps.apple.com/app/id6746480683",
     "cta_aria_label": "Unduh DRMN gratis di App Store",
@@ -314,7 +304,7 @@
     "developer": "Vladimir Ivakhnenko",
     "category": "Kesehatan & Kebugaran",
     "age_rating": "4+",
-    "file_size": "49,2 MB",
+    "file_size": "37,4 MB",
     "compatibility": "Memerlukan iOS 17.1 atau lebih baru",
     "platform": "iPhone",
     "copyright": "© 2025 c-basso",
@@ -329,7 +319,7 @@
       {
         "name": "Lifetime Plan",
         "description": "Pembelian sekali untuk akses seumur hidup",
-        "price": "$19.99",
+        "price": "$29.99",
         "type": "Sekali bayar"
       }
     ]
@@ -348,7 +338,7 @@
       },
       {
         "question": "Apakah DRMN app white noise yang bagus untuk iPhone?",
-        "answer": "DRMN punya rating 4,9 di App Store dan lebih dari 10.000 unduhan. Termasuk hujan, kipas angin, white dan brown noise, plus 100+ jam suara ambient dan alam. Pengguna sering melaporkan tidur 30–50% lebih cepat saat kebisingan latar mengganggu."
+        "answer": "DRMN punya lebih dari 10.000 unduhan. Termasuk hujan, kipas angin, white dan brown noise, plus 100+ jam suara ambient dan alam. Pengguna sering melaporkan tidur 30–50% lebih cepat saat kebisingan latar mengganggu."
       },
       {
         "question": "Ada app white noise gratis untuk iPhone?",
@@ -384,7 +374,7 @@
       },
       {
         "question": "Siapa yang membuat DRMN?",
-        "answer": "DRMN dikembangkan oleh Vladimir Ivakhnenko, developer iOS independen. Di App Store rating 4,9 dari 10 ulasan dan lebih dari 10.000 unduhan. Kontak: c-basso@ya.ru."
+        "answer": "DRMN dikembangkan oleh Vladimir Ivakhnenko, developer iOS independen. Di App Store lebih dari 10.000 unduhan. Kontak: c-basso@ya.ru."
       }
     ],
     "structured_data": {
@@ -427,16 +417,11 @@
         },
         "keywords": "white noise, suara tidur, mesin suara tidur, brown noise, suara hujan tidur, suara kipas angin, suara bayi tidur, offline, timer tidur, fokus, insomnia, app iPhone gratis",
         "inLanguage": "id",
-        "datePublished": "2024-01-01",
+        "datePublished": "2025-09-29",
         "dateModified": "2025-01-15",
-        "softwareVersion": "1.5",
-        "fileSize": "49.2MB",
-        "softwareRequirements": "Memerlukan iOS 17.1 atau lebih baru",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "10"
-        }
+        "softwareVersion": "1.10.2",
+        "fileSize": "37.4MB",
+        "softwareRequirements": "Memerlukan iOS 17.1 atau lebih baru"
       },
       "organization": {
         "@context": "https://schema.org",
@@ -508,9 +493,6 @@
   },
   "app_store_proof": {
     "title": "Dinilai di App Store",
-    "rating": "4,9",
-    "rating_max": "5",
-    "review_count": "10",
     "downloads": "10.000+",
     "description": "Rating dan ulasan asli dari App Store—bukan janji marketing. Baca apa kata pengguna sebelum mengunduh.",
     "store_url": "https://apps.apple.com/app/id6746480683",

@@ -46,10 +46,6 @@
     "title": "DRMN i tal",
     "items": [
       {
-        "stat": "4,9/5",
-        "description": "Gennemsnitlig App Store-bedømmelse (10 anmeldelser)"
-      },
-      {
         "stat": "10.000+",
         "description": "Brugere der har hentet DRMN fra App Store"
       },
@@ -66,7 +62,7 @@
         "description": "Offline afspilning på én opladning (batterioptimeret)"
       },
       {
-        "stat": "49,2 MB",
+        "stat": "37,4 MB",
         "description": "App-størrelse (optimeret til alle iPhone-modeller)"
       },
       {
@@ -133,7 +129,7 @@
   },
   "content": {
     "title": "Forvandl Din Søvn med en Søvnlydsmaskine-app",
-    "intro": "DRMN er en iOS søvnlyds-app med hvid støj, regn, ventilator og naturlyde, der hjælper dig med at falde hurtigere i søvn. Over 10.000 downloads og 4,9 i bedømmelse. Til insomnia, fokus på arbejdet eller babysøvn.",
+    "intro": "DRMN er en iOS søvnlyds-app med hvid støj, regn, ventilator og naturlyde, der hjælper dig med at falde hurtigere i søvn. Over 10.000 downloads. Til insomnia, fokus på arbejdet eller babysøvn.",
     "sections": [
       {
         "title": "Et lydbibliotek designet til dine behov",
@@ -154,7 +150,7 @@
           "<strong>Signalerer hvile til hjernen</strong> — stabilt lydmiljø hjælper sindet med at slappe af",
           "<strong>Fremmer dybere søvn</strong> — udvalgte frekvenser understøtter mere genoprettende søvncyklusser"
         ],
-        "paragraph2": "Over 10.000 downloads og 4,9 i App Store. Brugere falder i gennemsnit 30–50 % hurtigere i søvn og vågner færre gange om natten. Vågn op frisk og klar til dagen."
+        "paragraph2": "Over 10.000 downloads i App Store. Brugere falder i gennemsnit 30–50 % hurtigere i søvn og vågner færre gange om natten. Vågn op frisk og klar til dagen."
       },
       {
         "title": "Ikke kun til søvn—også til fokus",
@@ -250,7 +246,7 @@
         },
         {
           "feature": "Filstørrelse",
-          "drmn": "49,2 MB",
+          "drmn": "37,4 MB",
           "typical": "30–70 MB",
           "premium": "50–100 MB"
         },
@@ -259,12 +255,6 @@
           "drmn": "17.1+",
           "typical": "15.0+",
           "premium": "16.0+"
-        },
-        {
-          "feature": "App Store-bedømmelse",
-          "drmn": "4,9/5 (10 anmeldelser)",
-          "typical": "3,5–4,5/5",
-          "premium": "4,0–4,8/5"
         }
       ]
     }
@@ -292,7 +282,7 @@
   },
   "final_cta": {
     "title": "Klar til bedre søvn i nat?",
-    "paragraph1": "Over 10.000 bruger DRMN til at slappe af og falde i søvn hurtigere. Bedømt 4,9/5 i App Store, med gratis version der inkluderer 1-times timer, offline og mix. Download og find de lyde, der virker for dig.",
+    "paragraph1": "Over 10.000 bruger DRMN til at slappe af og falde i søvn hurtigere. Den gratis version inkluderer 1-times timer, offline og mix. Download og find de lyde, der virker for dig.",
     "cta_text": "Hent DRMN gratis",
     "cta_url": "https://apps.apple.com/app/id6746480683",
     "cta_aria_label": "Hent DRMN gratis i App Store",
@@ -314,7 +304,7 @@
     "developer": "Vladimir Ivakhnenko",
     "category": "Sundhed og fitness",
     "age_rating": "4+",
-    "file_size": "49,2 MB",
+    "file_size": "37,4 MB",
     "compatibility": "Kræver iOS 17.1 eller nyere",
     "platform": "iPhone",
     "copyright": "© 2025 c-basso",
@@ -329,7 +319,7 @@
       {
         "name": "Lifetime Plan",
         "description": "Engangskøb for livstidsadgang",
-        "price": "$19.99",
+        "price": "$29.99",
         "type": "Engangskøb"
       }
     ]
@@ -348,7 +338,7 @@
       },
       {
         "question": "Er DRMN en god hvid støj-app til iPhone?",
-        "answer": "DRMN har 4,9 stjerner i App Store og over 10.000 downloads. Den inkluderer regn, ventilator, hvid og brun støj plus over 100 timers ambient- og naturlyde. Brugere siger ofte, de falder i søvn 30–50 % hurtigere, når baggrundsstøj forstyrrer."
+        "answer": "DRMN har i App Store over 10.000 downloads. Den inkluderer regn, ventilator, hvid og brun støj plus over 100 timers ambient- og naturlyde. Brugere siger ofte, de falder i søvn 30–50 % hurtigere, når baggrundsstøj forstyrrer."
       },
       {
         "question": "Findes der en gratis hvid støj-app til iPhone?",
@@ -384,7 +374,7 @@
       },
       {
         "question": "Hvem har skabt DRMN?",
-        "answer": "DRMN er udviklet af Vladimir Ivakhnenko, uafhængig iOS-udvikler. I App Store har den 4,9 stjerner på 10 anmeldelser og over 10.000 downloads. Kontakt: c-basso@ya.ru."
+        "answer": "DRMN er udviklet af Vladimir Ivakhnenko, uafhængig iOS-udvikler. I App Store har den over 10.000 downloads. Kontakt: c-basso@ya.ru."
       }
     ],
     "structured_data": {
@@ -427,16 +417,11 @@
         },
         "keywords": "hvid støj, søvnlyde, søvnlydsmaskine, brun støj, regnlyd søvn, ventilatorlyd søvn, baby søvnlyde, offline, søvntimer, fokuslyde, søvnløshed, gratis iPhone app",
         "inLanguage": "da",
-        "datePublished": "2024-01-01",
+        "datePublished": "2025-09-29",
         "dateModified": "2025-01-15",
-        "softwareVersion": "1.5",
-        "fileSize": "49.2MB",
-        "softwareRequirements": "Kræver iOS 17.1 eller nyere",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "10"
-        }
+        "softwareVersion": "1.10.2",
+        "fileSize": "37.4MB",
+        "softwareRequirements": "Kræver iOS 17.1 eller nyere"
       },
       "organization": {
         "@context": "https://schema.org",
@@ -508,9 +493,6 @@
   },
   "app_store_proof": {
     "title": "Bedømt i App Store",
-    "rating": "4,9",
-    "rating_max": "5",
-    "review_count": "10",
     "downloads": "10.000+",
     "description": "Rigtige bedømmelser og anmeldelser fra App Store—ikke marketingløfter. Læs hvad brugerne siger, før du downloader.",
     "store_url": "https://apps.apple.com/app/id6746480683",

@@ -46,10 +46,6 @@
     "title": "DRMN 숫자로 보기",
     "items": [
       {
-        "stat": "4.9/5",
-        "description": "App Store 평균 평점 (리뷰 10개)"
-      },
-      {
         "stat": "1만 회 이상",
         "description": "App Store에서 DRMN을 다운로드한 사용자"
       },
@@ -66,7 +62,7 @@
         "description": "한 번 충전으로 오프라인 재생 (배터리 최적화)"
       },
       {
-        "stat": "49.2 MB",
+        "stat": "37.4 MB",
         "description": "앱 용량 (모든 iPhone 모델에 최적화)"
       },
       {
@@ -133,7 +129,7 @@
   },
   "content": {
     "title": "수면 사운드 머신 앱으로 수면을 바꿔보세요",
-    "intro": "DRMN은 화이트 노이즈, 빗소리, 선풍기, 자연음으로 더 빨리 잠들도록 돕는 iOS 수면 사운드 앱이에요. 1만 회 이상 다운로드, 4.9점 평점. 불면, 업무 집중, 아기 수면 등 다양한 상황에 맞는 사운드를 제공해요.",
+    "intro": "DRMN은 화이트 노이즈, 빗소리, 선풍기, 자연음으로 더 빨리 잠들도록 돕는 iOS 수면 사운드 앱이에요. 1만 회 이상 다운로드. 불면, 업무 집중, 아기 수면 등 다양한 상황에 맞는 사운드를 제공해요.",
     "sections": [
       {
         "title": "필요에 맞춘 사운드 라이브러리",
@@ -154,7 +150,7 @@
           "<strong>뇌에 휴식 신호</strong> — 일정한 소리 환경이 마음을 가라앉히고 잠들기를 도와요",
           "<strong>더 깊은 수면</strong> — 엄선된 주파수가 회복력 있는 수면 주기를 지원해요"
         ],
-        "paragraph2": "1만 회 이상 다운로드, App Store 4.9점. 사용자들은 평균 30~50% 더 빨리 잠들고, 밤중 깨어남이 줄었다고 보고해요. 상쾌하게 일어나 하루를 시작하세요."
+        "paragraph2": "App Store 1만 회 이상 다운로드. 사용자들은 평균 30~50% 더 빨리 잠들고, 밤중 깨어남이 줄었다고 보고해요. 상쾌하게 일어나 하루를 시작하세요."
       },
       {
         "title": "수면뿐 아니라 집중에도",
@@ -250,7 +246,7 @@
         },
         {
           "feature": "파일 크기",
-          "drmn": "49.2 MB",
+          "drmn": "37.4 MB",
           "typical": "30~70 MB",
           "premium": "50~100 MB"
         },
@@ -259,12 +255,6 @@
           "drmn": "17.1+",
           "typical": "15.0+",
           "premium": "16.0+"
-        },
-        {
-          "feature": "App Store 평점",
-          "drmn": "4.9/5 (리뷰 10개)",
-          "typical": "3.5~4.5/5",
-          "premium": "4.0~4.8/5"
         }
       ]
     }
@@ -292,7 +282,7 @@
   },
   "final_cta": {
     "title": "오늘 밤, 더 나은 수면을 시작하세요",
-    "paragraph1": "1만 명 이상이 DRMN으로 더 빨리 이완하고 잠들어요. App Store 4.9/5점, 무료 버전에는 1시간 타이머·오프라인·믹스가 포함돼요. 다운로드해서 나에게 맞는 사운드를 찾아 보세요.",
+    "paragraph1": "1만 명 이상이 DRMN으로 더 빨리 이완하고 잠들어요. 무료 버전에는 1시간 타이머·오프라인·믹스가 포함돼요. 다운로드해서 나에게 맞는 사운드를 찾아 보세요.",
     "cta_text": "DRMN 무료 다운로드",
     "cta_url": "https://apps.apple.com/app/id6746480683",
     "cta_aria_label": "App Store에서 DRMN 무료 다운로드",
@@ -314,7 +304,7 @@
     "developer": "Vladimir Ivakhnenko",
     "category": "건강 및 피트니스",
     "age_rating": "4+",
-    "file_size": "49.2 MB",
+    "file_size": "37.4 MB",
     "compatibility": "iOS 17.1 이상 필요",
     "platform": "iPhone",
     "copyright": "© 2025 c-basso",
@@ -329,7 +319,7 @@
       {
         "name": "Lifetime Plan",
         "description": "일회 구매로 평생 이용",
-        "price": "$19.99",
+        "price": "$29.99",
         "type": "일회 구매"
       }
     ]
@@ -348,7 +338,7 @@
       },
       {
         "question": "DRMN은 iPhone용 화이트 노이즈 앱으로 괜찮나요?",
-        "answer": "DRMN은 App Store 4.9점, 1만 회 이상 다운로드를 기록했어요. 빗소리, 선풍기, 화이트·브라운 노이즈와 100시간 이상의 환경·자연음을 제공해요. 배경 소음이 신경 쓰이는 분들은 30~50% 더 빨리 잠든다는 후기도 있어요."
+        "answer": "DRMN은 App Store에서 1만 회 이상 다운로드를 기록했어요. 빗소리, 선풍기, 화이트·브라운 노이즈와 100시간 이상의 환경·자연음을 제공해요. 배경 소음이 신경 쓰이는 분들은 30~50% 더 빨리 잠든다는 후기도 있어요."
       },
       {
         "question": "무료 iPhone 화이트 노이즈 앱이 있나요?",
@@ -384,7 +374,7 @@
       },
       {
         "question": "DRMN을 만든 사람은 누구인가요?",
-        "answer": "DRMN은 독립 iOS 개발자 Vladimir Ivakhnenko가 개발했어요. App Store에서 리뷰 10개 기준 4.9점, 1만 회 이상 다운로드를 기록했어요. 문의: c-basso@ya.ru."
+        "answer": "DRMN은 독립 iOS 개발자 Vladimir Ivakhnenko가 개발했어요. App Store에서 1만 회 이상 다운로드를 기록했어요. 문의: c-basso@ya.ru."
       }
     ],
     "structured_data": {
@@ -427,16 +417,11 @@
         },
         "keywords": "화이트 노이즈, 수면 사운드, 사운드 머신, 브라운 노이즈, 빗소리 수면, 선풍기 소리 수면, 아기 수면 소리, 오프라인, 수면 타이머, 집중 사운드, 불면, iPhone 무료 앱",
         "inLanguage": "ko",
-        "datePublished": "2024-01-01",
+        "datePublished": "2025-09-29",
         "dateModified": "2025-01-15",
-        "softwareVersion": "1.5",
-        "fileSize": "49.2MB",
-        "softwareRequirements": "iOS 17.1 이상",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "10"
-        }
+        "softwareVersion": "1.10.2",
+        "fileSize": "37.4MB",
+        "softwareRequirements": "iOS 17.1 이상"
       },
       "organization": {
         "@context": "https://schema.org",
@@ -508,9 +493,6 @@
   },
   "app_store_proof": {
     "title": "App Store 평가",
-    "rating": "4.9",
-    "rating_max": "5",
-    "review_count": "10",
     "downloads": "1만+",
     "description": "App Store의 실제 평점과 리뷰예요—마케팅 문구가 아닙니다. 다운로드 전에 사용자 후기를 확인해 보세요.",
     "store_url": "https://apps.apple.com/app/id6746480683",

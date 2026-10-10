@@ -46,10 +46,6 @@
     "title": "DRMN en cifras",
     "items": [
       {
-        "stat": "4,9/5",
-        "description": "Calificación media en el App Store con 10 reseñas"
-      },
-      {
         "stat": "10.000+ descargas",
         "description": "Usuarios que han descargado DRMN desde el App Store"
       },
@@ -66,7 +62,7 @@
         "description": "De reproducción sin conexión con una sola carga (batería optimizada)"
       },
       {
-        "stat": "49,2 MB",
+        "stat": "37,4 MB",
         "description": "Tamaño de la app (optimizada para todos los modelos de iPhone)"
       },
       {
@@ -133,9 +129,6 @@
   },
   "app_store_proof": {
     "title": "Valorada en el App Store",
-    "rating": "4,9",
-    "rating_max": "5",
-    "review_count": "10",
     "downloads": "10.000+",
     "description": "Las valoraciones y reseñas vienen directamente del App Store. Lee lo que dicen los usuarios antes de descargar.",
     "store_url": "https://apps.apple.com/app/id6746480683",
@@ -156,7 +149,7 @@
   },
   "content": {
     "title": "Ruido blanco y sonidos para dormir: una app para el sueño, el estudio y el bebé",
-    "intro": "DRMN es una app de ruido blanco y sonidos para dormir para iPhone con lluvia, ventilador, ruido marrón y sonidos de naturaleza. Tiene más de 10.000 descargas y 4,9 estrellas en el App Store, y cubre tres usos principales: enmascarar el ruido para dormirte antes, poner fondo al trabajo profundo y calmar a los bebés en su habitación.",
+    "intro": "DRMN es una app de ruido blanco y sonidos para dormir para iPhone con lluvia, ventilador, ruido marrón y sonidos de naturaleza. Tiene más de 10.000 descargas en el App Store y cubre tres usos principales: enmascarar el ruido para dormirte antes, poner fondo al trabajo profundo y calmar a los bebés en su habitación.",
     "sections": [
       {
         "title": "Una biblioteca de sonidos para tus necesidades",
@@ -221,7 +214,7 @@
       "Interfaz simple: elige un sonido y pulsa play, sin configuración",
       "Funciona sin conexión tras descargar los sonidos, hasta 10 horas por carga",
       "Batería optimizada para reproducir toda la noche",
-      "Descarga gratuita, con desbloqueo de por vida opcional por 19,99 US$"
+      "Descarga gratuita, con desbloqueo de por vida opcional por 29,99 US$"
     ]
   },
   "comparison": {
@@ -279,15 +272,9 @@
         },
         {
           "feature": "Precio premium típico",
-          "drmn": "Pago único opcional de ~19,99 US$",
+          "drmn": "Pago único opcional de ~29,99 US$",
           "typical": "~69,99 US$ al año",
           "premium": "~59,99 US$ al año"
-        },
-        {
-          "feature": "Calificación App Store",
-          "drmn": "4,9/5 (10 reseñas)",
-          "typical": "4,8/5 (más de 1 M de valoraciones)",
-          "premium": "4,8/5 (más de 200.000 valoraciones)"
         }
       ]
     }
@@ -348,7 +335,7 @@
     "developer": "Vladimir Ivakhnenko",
     "category": "Salud y forma física",
     "age_rating": "4+",
-    "file_size": "49,2 MB",
+    "file_size": "37,4 MB",
     "compatibility": "Requiere iOS 17.1 o posterior",
     "platform": "iPhone",
     "copyright": "© 2025 c-basso",
@@ -363,7 +350,7 @@
       {
         "name": "Lifetime Plan",
         "description": "Compra única con acceso de por vida",
-        "price": "$19.99",
+        "price": "$29.99",
         "type": "Compra única"
       }
     ]
@@ -442,7 +429,7 @@
       },
       {
         "question": "¿Quién hace DRMN?",
-        "answer": "DRMN la desarrolla Vladimir Ivakhnenko, desarrollador independiente de iOS. La app está en el App Store con 4,9 estrellas y más de 10.000 descargas. Contacto: c-basso@ya.ru."
+        "answer": "DRMN la desarrolla Vladimir Ivakhnenko, desarrollador independiente de iOS. La app está en el App Store con más de 10.000 descargas. Contacto: c-basso@ya.ru."
       }
     ],
     "structured_data": {
@@ -486,16 +473,11 @@
         },
         "keywords": "ruido blanco, sonidos para dormir, ruido blanco para dormir, máquina de ruido blanco, ruido marrón, sonido de lluvia, ruido de ventilador, ruido blanco bebé, ruido blanco para bebés, sin conexión, temporizador para dormir, concentración, insomnio, app gratuita para dormir iPhone",
         "inLanguage": "es",
-        "datePublished": "2024-01-01",
+        "datePublished": "2025-09-29",
         "dateModified": "2026-07-10",
-        "softwareVersion": "1.5",
-        "fileSize": "49.2MB",
+        "softwareVersion": "1.10.2",
+        "fileSize": "37.4MB",
         "softwareRequirements": "iOS 17.1 o posterior",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "10"
-        },
         "installUrl": "https://apps.apple.com/app/id6746480683",
         "featureList": [
           "Ruido blanco, marrón, rosa y verde",
@@ -604,8 +586,8 @@
         "description": "superpón lluvia, ruido y ventilador en una sola mezcla"
       },
       {
-        "stat": "4,9/5",
-        "description": "calificación media de los usuarios en el App Store"
+        "stat": "31",
+        "description": "idiomas en los que está disponible la app"
       }
     ]
   },

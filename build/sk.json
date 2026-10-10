@@ -46,10 +46,6 @@
     "title": "DRMN v číslach",
     "items": [
       {
-        "stat": "4,9/5",
-        "description": "Priemerné hodnotenie v App Store (10 recenzií)"
-      },
-      {
         "stat": "10 000+",
         "description": "Používateľov stiahlo DRMN z App Store"
       },
@@ -66,7 +62,7 @@
         "description": "Offline prehrávanie na jedno nabitie (optimalizácia batérie)"
       },
       {
-        "stat": "49,2 MB",
+        "stat": "37,4 MB",
         "description": "Veľkosť aplikácie (optimalizované pre všetky modely iPhone)"
       },
       {
@@ -133,7 +129,7 @@
   },
   "content": {
     "title": "Zlepši spánok s aplikáciou prístroja na spanie",
-    "intro": "DRMN je iOS aplikácia prístroja na spanie s bielym šumom, dažďom, ventilátorom a prírodnými zvukmi na rýchlejšie zaspávanie. Viac ako 10 000 stiahnutí a hodnotenie 4,9. Ideálna pri nespavosti, sústredení a spánku bábätka.",
+    "intro": "DRMN je iOS aplikácia prístroja na spanie s bielym šumom, dažďom, ventilátorom a prírodnými zvukmi na rýchlejšie zaspávanie. Viac ako 10 000 stiahnutí. Ideálna pri nespavosti, sústredení a spánku bábätka.",
     "sections": [
       {
         "title": "Knižnica zvukov pre tvoje potreby",
@@ -154,7 +150,7 @@
           "<strong>Signalizuje odpočinok mozgu</strong> — stabilný zvuk pomáha upokojiť myseľ",
           "<strong>Podporuje hlbší spánok</strong> — vybrané frekvencie podporujú regeneračné spánkové cykly"
         ],
-        "paragraph2": "Viac ako 10 000 stiahnutí a 4,9 v App Store. Používatelia zaspávajú v priemere o 30–50 % rýchlejšie a menej sa budia v noci. Začni deň s energiou."
+        "paragraph2": "Viac ako 10 000 stiahnutí v App Store. Používatelia zaspávajú v priemere o 30–50 % rýchlejšie a menej sa budia v noci. Začni deň s energiou."
       },
       {
         "title": "Nielen na spanie — aj na sústredenie",
@@ -250,7 +246,7 @@
         },
         {
           "feature": "Veľkosť súboru",
-          "drmn": "49,2 MB",
+          "drmn": "37,4 MB",
           "typical": "30–70 MB",
           "premium": "50–100 MB"
         },
@@ -259,12 +255,6 @@
           "drmn": "17.1+",
           "typical": "15.0+",
           "premium": "16.0+"
-        },
-        {
-          "feature": "Hodnotenie App Store",
-          "drmn": "4,9/5 (10 recenzií)",
-          "typical": "3,5–4,5/5",
-          "premium": "4,0–4,8/5"
         }
       ]
     }
@@ -292,7 +282,7 @@
   },
   "final_cta": {
     "title": "Pripravený spať lepšie dnes večer?",
-    "paragraph1": "Viac ako 10 000 ľudí používa DRMN na rýchlejšiu relaxáciu a zaspávanie. Hodnotenie 4,9/5 v App Store, bezplatná verzia s hodinovým časovačom, offline režimom a mixom. Stiahni a nájdi zvuky, ktoré ti vyhovujú.",
+    "paragraph1": "Viac ako 10 000 ľudí používa DRMN na rýchlejšiu relaxáciu a zaspávanie. Bezplatná verzia s hodinovým časovačom, offline režimom a mixom. Stiahni a nájdi zvuky, ktoré ti vyhovujú.",
     "cta_text": "Stiahnuť DRMN zadarmo",
     "cta_url": "https://apps.apple.com/app/id6746480683",
     "cta_aria_label": "Stiahnuť DRMN zadarmo z App Store",
@@ -314,7 +304,7 @@
     "developer": "Vladimir Ivakhnenko",
     "category": "Zdravie a fitness",
     "age_rating": "4+",
-    "file_size": "49,2 MB",
+    "file_size": "37,4 MB",
     "compatibility": "Vyžaduje iOS 17.1 alebo novší",
     "platform": "iPhone",
     "copyright": "© 2025 c-basso",
@@ -329,7 +319,7 @@
       {
         "name": "Lifetime Plan",
         "description": "Jednorazový nákup — doživotný prístup",
-        "price": "$19.99",
+        "price": "$29.99",
         "type": "Jednorazovo"
       }
     ]
@@ -348,7 +338,7 @@
       },
       {
         "question": "Je DRMN dobrou aplikáciou bieleho šumu pre iPhone?",
-        "answer": "DRMN má v App Store hodnotenie 4,9 a viac ako 10 000 stiahnutí. Obsahuje dážď, ventilátor, biely a hnedý šum plus viac ako 100 hodín ambientného a prírodného audia. Používatelia často uvádzajú rýchlejšie zaspávanie o 30–50 %, keď ich ruší okolitý hluk."
+        "answer": "DRMN má v App Store viac ako 10 000 stiahnutí. Obsahuje dážď, ventilátor, biely a hnedý šum plus viac ako 100 hodín ambientného a prírodného audia. Používatelia často uvádzajú rýchlejšie zaspávanie o 30–50 %, keď ich ruší okolitý hluk."
       },
       {
         "question": "Existuje bezplatná aplikácia bieleho šumu pre iPhone?",
@@ -384,7 +374,7 @@
       },
       {
         "question": "Kto vytvoril DRMN?",
-        "answer": "DRMN vyvinul nezávislý iOS vývojár Vladimir Ivakhnenko. V App Store má hodnotenie 4,9 z 10 recenzií a viac ako 10 000 stiahnutí. Kontakt: c-basso@ya.ru."
+        "answer": "DRMN vyvinul nezávislý iOS vývojár Vladimir Ivakhnenko. V App Store má viac ako 10 000 stiahnutí. Kontakt: c-basso@ya.ru."
       }
     ],
     "structured_data": {
@@ -427,16 +417,11 @@
         },
         "keywords": "biely šum, spánkové zvuky, prístroj na spanie, hnedý šum, dážď na spanie, ventilátor spanie, spánok bábätka, offline, časovač spánku, sústredenie, nespavosť, bezplatná aplikácia iPhone",
         "inLanguage": "sk",
-        "datePublished": "2024-01-01",
+        "datePublished": "2025-09-29",
         "dateModified": "2025-01-15",
-        "softwareVersion": "1.5",
-        "fileSize": "49.2MB",
-        "softwareRequirements": "Vyžaduje iOS 17.1 alebo novší",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "10"
-        }
+        "softwareVersion": "1.10.2",
+        "fileSize": "37.4MB",
+        "softwareRequirements": "Vyžaduje iOS 17.1 alebo novší"
       },
       "organization": {
         "@context": "https://schema.org",
@@ -508,9 +493,6 @@
   },
   "app_store_proof": {
     "title": "Hodnotené v App Store",
-    "rating": "4,9",
-    "rating_max": "5",
-    "review_count": "10",
     "downloads": "10 000+",
     "description": "Skutočné hodnotenia a recenzie z App Store—nie marketingové sľuby. Prečítaj si, čo hovoria používatelia, než stiahneš aplikáciu.",
     "store_url": "https://apps.apple.com/app/id6746480683",

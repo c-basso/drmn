@@ -46,10 +46,6 @@
     "title": "DRMN in cifre",
     "items": [
       {
-        "stat": "4,9/5",
-        "description": "Valutazione media su App Store (10 recensioni)"
-      },
-      {
         "stat": "10.000+",
         "description": "Utenti che hanno scaricato DRMN su App Store"
       },
@@ -66,7 +62,7 @@
         "description": "Riproduzione offline con una carica (batteria ottimizzata)"
       },
       {
-        "stat": "49,2 MB",
+        "stat": "37,4 MB",
         "description": "Dimensione app (ottimizzata per tutti gli iPhone)"
       },
       {
@@ -133,7 +129,7 @@
   },
   "content": {
     "title": "Trasforma il tuo sonno con una macchina suoni",
-    "intro": "DRMN è un'app suoni per dormire su iOS con rumore bianco, pioggia, ventilatore e natura per addormentarti più velocemente. Oltre 10.000 download e 4,9 stelle. Ideale per insonnia, focus al lavoro e sonno del neonato.",
+    "intro": "DRMN è un'app suoni per dormire su iOS con rumore bianco, pioggia, ventilatore e natura per addormentarti più velocemente. Oltre 10.000 download. Ideale per insonnia, focus al lavoro e sonno del neonato.",
     "sections": [
       {
         "title": "Una biblioteca di suoni per le tue esigenze",
@@ -154,7 +150,7 @@
           "<strong>Segnala al cervello di riposare</strong> — suoni costanti aiutano la mente a rilassarsi",
           "<strong>Favorisce un sonno più profondo</strong> — frequenze selezionate supportano cicli rigeneranti"
         ],
-        "paragraph2": "Oltre 10.000 download e 4,9 stelle su App Store. Gli utenti si addormentano il 30–50 % più velocemente e si svegliano meno di notte. Inizia la giornata con energia."
+        "paragraph2": "Oltre 10.000 download su App Store. Gli utenti si addormentano il 30–50 % più velocemente e si svegliano meno di notte. Inizia la giornata con energia."
       },
       {
         "title": "Non solo per dormire—anche per concentrarti",
@@ -185,7 +181,7 @@
           "<strong>Batteria ottimizzata</strong> — per tutta la notte senza scaricare l'iPhone",
           "<strong>Gratis per iniziare</strong> — prova gratis, funzionalità premium opzionali"
         ],
-        "paragraph2": "DRMN funziona su iPhone con iOS 17.1 o successivo. La versione gratuita include timer 1 h, offline, mix e ottimizzazione batteria. Premium sblocca riproduzione più lunga e altri suoni."
+        "paragraph2": "DRMN funziona su iPhone con iOS 17.1 o successivo. La versione gratuita include un timer 1 h, offline, mix e ottimizzazione batteria. Premium sblocca riproduzione più lunga e altri suoni."
       }
     ]
   },
@@ -250,7 +246,7 @@
         },
         {
           "feature": "Dimensione file",
-          "drmn": "49,2 MB",
+          "drmn": "37,4 MB",
           "typical": "30–70 MB",
           "premium": "50–100 MB"
         },
@@ -259,12 +255,6 @@
           "drmn": "17.1+",
           "typical": "15.0+",
           "premium": "16.0+"
-        },
-        {
-          "feature": "Valutazione App Store",
-          "drmn": "4,9/5 (10 recensioni)",
-          "typical": "3,5–4,5/5",
-          "premium": "4,0–4,8/5"
         }
       ]
     }
@@ -292,7 +282,7 @@
   },
   "final_cta": {
     "title": "Pronto a dormire meglio stasera?",
-    "paragraph1": "Oltre 10.000 persone usano DRMN per rilassarsi più velocemente. Valutata 4,9/5 su App Store, con versione gratuita che include timer di un'ora, offline e mix. Scarica e trova i suoni che funzionano per te.",
+    "paragraph1": "Oltre 10.000 persone usano DRMN per rilassarsi più velocemente. La versione gratuita include un timer di un'ora, offline e mix. Scarica e trova i suoni che funzionano per te.",
     "cta_text": "Scarica DRMN gratis",
     "cta_url": "https://apps.apple.com/app/id6746480683",
     "cta_aria_label": "Scarica DRMN gratis su App Store",
@@ -314,7 +304,7 @@
     "developer": "Vladimir Ivakhnenko",
     "category": "Salute e forma fisica",
     "age_rating": "4+",
-    "file_size": "49,2 MB",
+    "file_size": "37,4 MB",
     "compatibility": "Richiede iOS 17.1 o versione successiva",
     "platform": "iPhone",
     "copyright": "© 2025 c-basso",
@@ -329,7 +319,7 @@
       {
         "name": "Lifetime Plan",
         "description": "Acquisto unico per accesso a vita",
-        "price": "$19.99",
+        "price": "$29.99",
         "type": "Acquisto unico"
       }
     ]
@@ -348,11 +338,11 @@
       },
       {
         "question": "DRMN è una buona app di rumore bianco per iPhone?",
-        "answer": "DRMN ha 4,9 stelle su App Store e oltre 10.000 download. Include pioggia, ventilatore, rumore bianco e marrone, più 100 ore di audio ambientale e natura. Gli utenti spesso dicono di addormentarsi il 30–50 % più velocemente quando il rumore di fondo disturba."
+        "answer": "DRMN ha oltre 10.000 download. Include pioggia, ventilatore, rumore bianco e marrone, più 100 ore di audio ambientale e natura. Gli utenti spesso dicono di addormentarsi il 30–50 % più velocemente quando il rumore di fondo disturba."
       },
       {
         "question": "Esiste un'app gratuita di rumore bianco per iPhone?",
-        "answer": "Sì. DRMN si scarica gratis su App Store. La versione gratuita include timer di un'ora, offline, mix e suoni base per dormire. Premium sblocca sessioni più lunghe e tracce aggiuntive—nessun abbonamento necessario per provare l'essenziale."
+        "answer": "Sì. DRMN si scarica gratis su App Store. La versione gratuita include un timer di un'ora, offline, mix e suoni base per dormire. Premium sblocca sessioni più lunghe e tracce aggiuntive—nessun abbonamento necessario per provare l'essenziale."
       },
       {
         "question": "Quali suoni sono inclusi?",
@@ -384,7 +374,7 @@
       },
       {
         "question": "Chi ha creato DRMN?",
-        "answer": "DRMN è sviluppata da Vladimir Ivakhnenko, sviluppatore iOS indipendente. Su App Store ha 4,9 stelle su 10 recensioni e oltre 10.000 download. Contatto: c-basso@ya.ru."
+        "answer": "DRMN è sviluppata da Vladimir Ivakhnenko, sviluppatore iOS indipendente. Su App Store ha oltre 10.000 download. Contatto: c-basso@ya.ru."
       }
     ],
     "structured_data": {
@@ -427,16 +417,11 @@
         },
         "keywords": "rumore bianco, suoni per dormire, macchina suoni, rumore marrone, pioggia per dormire, ventilatore per dormire, sonno neonati, offline, timer del sonno, concentrazione, insonnia, app gratuita iPhone",
         "inLanguage": "it",
-        "datePublished": "2024-01-01",
+        "datePublished": "2025-09-29",
         "dateModified": "2025-01-15",
-        "softwareVersion": "1.5",
-        "fileSize": "49.2MB",
-        "softwareRequirements": "Richiede iOS 17.1 o versione successiva",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "10"
-        }
+        "softwareVersion": "1.10.2",
+        "fileSize": "37.4MB",
+        "softwareRequirements": "Richiede iOS 17.1 o versione successiva"
       },
       "organization": {
         "@context": "https://schema.org",
@@ -463,7 +448,7 @@
             "@type": "HowToStep",
             "position": 1,
             "name": "Scarica DRMN",
-            "text": "Installa DRMN gratis da App Store su iPhone (iOS 17.1+). La versione gratuita include timer di un'ora e suoni base.",
+            "text": "Installa DRMN gratis da App Store su iPhone (iOS 17.1+). La versione gratuita include un timer di un'ora e suoni base.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
@@ -508,9 +493,6 @@
   },
   "app_store_proof": {
     "title": "Valutata su App Store",
-    "rating": "4,9",
-    "rating_max": "5",
-    "review_count": "10",
     "downloads": "10.000+",
     "description": "Valutazioni e recensioni reali su App Store—non promesse di marketing. Leggi cosa dicono gli utenti prima di scaricare.",
     "store_url": "https://apps.apple.com/app/id6746480683",

@@ -46,8 +46,8 @@
     "title": "DRMN by the Numbers",
     "items": [
       {
-        "stat": "4.9/5 stars",
-        "description": "Average App Store rating from 10 reviews"
+        "stat": "Free",
+        "description": "Free to download on the App Store, with optional in-app purchases"
       },
       {
         "stat": "10,000+ downloads",
@@ -66,7 +66,7 @@
         "description": "Offline playback on a single charge (battery-optimized)"
       },
       {
-        "stat": "49.2 MB",
+        "stat": "37.4 MB",
         "description": "App file size (optimized for all iPhone models)"
       },
       {
@@ -132,10 +132,7 @@
     ]
   },
   "app_store_proof": {
-    "title": "Rated on the App Store",
-    "rating": "4.9",
-    "rating_max": "5",
-    "review_count": "10",
+    "title": "On the App Store",
     "downloads": "10,000+",
     "description": "Ratings and reviews come straight from the App Store. Read what users say before you download.",
     "store_url": "https://apps.apple.com/app/id6746480683",
@@ -156,7 +153,7 @@
   },
   "content": {
     "title": "A Sound Machine App for Sleep, Focus, and Baby Rest",
-    "intro": "DRMN is a white noise and sleep sound machine app for iPhone with rain, fan, brown noise, and nature sounds. It has over 10,000 downloads and a 4.9-star App Store rating, and covers three main uses: masking noise so you fall asleep faster, backgrounding deep work, and settling babies in the nursery.",
+    "intro": "DRMN is a white noise and sleep sound machine app for iPhone with rain, fan, brown noise, and nature sounds. It has over 10,000 downloads and covers three main uses: masking noise so you fall asleep faster, backgrounding deep work, and settling babies in the nursery.",
     "sections": [
       {
         "title": "A Sound Library Designed for Your Needs",
@@ -221,7 +218,7 @@
       "Simple interface: pick a sound and press play, no setup",
       "Works offline once you download sounds, up to 10 hours per charge",
       "Battery-optimized for all-night playback",
-      "Free to download, with an optional $19.99 lifetime unlock"
+      "Free to download, with an optional $29.99 lifetime unlock"
     ]
   },
   "comparison": {
@@ -279,15 +276,9 @@
         },
         {
           "feature": "Typical premium price",
-          "drmn": "Optional lifetime ~$19.99",
+          "drmn": "Optional lifetime $29.99",
           "typical": "~$69.99/year",
           "premium": "~$59.99/year"
-        },
-        {
-          "feature": "App Store rating",
-          "drmn": "4.9/5 (10 reviews)",
-          "typical": "4.8/5 (1M+ ratings)",
-          "premium": "4.8/5 (200K+ ratings)"
         }
       ]
     }
@@ -348,7 +339,7 @@
     "developer": "Vladimir Ivakhnenko",
     "category": "Health & Fitness",
     "age_rating": "4+",
-    "file_size": "49.2 MB",
+    "file_size": "37.4 MB",
     "compatibility": "Requires iOS 17.1 or later",
     "platform": "iPhone",
     "copyright": "© 2025 c-basso",
@@ -363,7 +354,7 @@
       {
         "name": "Lifetime Plan",
         "description": "One-time purchase for lifetime access",
-        "price": "$19.99",
+        "price": "$29.99",
         "type": "One-time"
       }
     ]
@@ -434,15 +425,21 @@
       },
       {
         "question": "Is there a free white noise app for iPhone?",
-        "answer": "Yes. DRMN is free to download on the App Store. The free tier includes a sleep timer, offline playback, sound mixing, and core sleep sounds. Premium unlocks longer sessions and additional tracks — no subscription required to try the basics."
+        "answer": "Yes. DRMN is free to download on the App Store. The free tier includes a sleep timer, offline playback, sound mixing, and core sleep sounds. Premium unlocks longer sessions and additional tracks — no subscription required to try the basics.",
+        "link_url": "/guides/white-noise-app/",
+        "link_label": "Learn more"
       },
       {
         "question": "Does DRMN work offline?",
-        "answer": "Yes. After you download tracks, DRMN plays without internet. Battery optimization supports up to 10 hours of uninterrupted playback — enough for travel or all-night use."
+        "answer": "Yes. After you download tracks, DRMN plays without internet. Battery optimization supports up to 10 hours of uninterrupted playback — enough for travel or all-night use.",
+        "link_url": "/guides/sound-machine-app/",
+        "link_label": "Learn more"
       },
       {
         "question": "Who makes DRMN?",
-        "answer": "DRMN is developed by Vladimir Ivakhnenko, an independent iOS developer. The app is listed on the App Store with a 4.9-star rating and more than 10,000 downloads. Contact: c-basso@ya.ru."
+        "answer": "DRMN is developed by Vladimir Ivakhnenko, an independent iOS developer. The app is listed on the App Store with more than 10,000 downloads. Contact: c-basso@ya.ru.",
+        "link_url": "/about.html",
+        "link_label": "Learn more"
       }
     ],
     "structured_data": {
@@ -486,16 +483,11 @@
         },
         "keywords": "white noise, sleep sounds, sound machine, brown noise, rain sounds, fan sounds, baby sleep sounds, offline sleep app, sleep timer, focus sounds, insomnia, free sleep app iPhone",
         "inLanguage": "en",
-        "datePublished": "2024-01-01",
+        "datePublished": "2025-09-29",
         "dateModified": "2026-07-10",
-        "softwareVersion": "1.5",
-        "fileSize": "49.2MB",
+        "softwareVersion": "1.10.2",
+        "fileSize": "37.4MB",
         "softwareRequirements": "iOS 17.1 or later",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "10"
-        },
         "installUrl": "https://apps.apple.com/app/id6746480683",
         "featureList": [
           "White noise, brown noise, pink noise, and green noise",
@@ -604,8 +596,8 @@
         "description": "layer rain, noise, and fan sounds into one mix"
       },
       {
-        "stat": "4.9/5",
-        "description": "average App Store rating from users"
+        "stat": "31",
+        "description": "languages the app is available in"
       }
     ]
   },

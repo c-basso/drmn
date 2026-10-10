@@ -46,10 +46,6 @@
     "title": "DRMN qua con số",
     "items": [
       {
-        "stat": "4,9/5",
-        "description": "Điểm trung bình trên App Store (10 đánh giá)"
-      },
-      {
         "stat": "10.000+",
         "description": "Người dùng đã tải DRMN từ App Store"
       },
@@ -66,7 +62,7 @@
         "description": "Phát ngoại tuyến mỗi lần sạc (tối ưu pin)"
       },
       {
-        "stat": "49,2 MB",
+        "stat": "37,4 MB",
         "description": "Dung lượng ứng dụng (tối ưu cho mọi iPhone)"
       },
       {
@@ -133,7 +129,7 @@
   },
   "content": {
     "title": "Cải thiện giấc ngủ với ứng dụng máy phát âm thanh",
-    "intro": "DRMN là ứng dụng máy phát âm thanh ngủ iOS với tiếng ồn trắng, mưa, quạt & thiên nhiên giúp chìm vào giấc nhanh hơn. Hơn 10.000 lượt tải & điểm 4,9. Lý tưởng cho mất ngủ, tập trung & giấc ngủ em bé.",
+    "intro": "DRMN là ứng dụng máy phát âm thanh ngủ iOS với tiếng ồn trắng, mưa, quạt & thiên nhiên giúp chìm vào giấc nhanh hơn. Hơn 10.000 lượt tải. Lý tưởng cho mất ngủ, tập trung & giấc ngủ em bé.",
     "sections": [
       {
         "title": "Thư viện âm thanh theo nhu cầu của bạn",
@@ -154,7 +150,7 @@
           "<strong>Báo não nghỉ ngơi</strong> — âm thanh ổn định giúp tâm trí thư giãn",
           "<strong>Khuyến khích giấc ngủ sâu</strong> — tần số được chọn hỗ trợ chu kỳ phục hồi"
         ],
-        "paragraph2": "Hơn 10.000 lượt tải & 4,9 trên App Store. Người dùng báo cáo ngủ nhanh hơn 30–50% & ít thức giữa đêm hơn. Bắt đầu ngày mới tràn đầy năng lượng."
+        "paragraph2": "Hơn 10.000 lượt tải trên App Store. Người dùng báo cáo ngủ nhanh hơn 30–50% & ít thức giữa đêm hơn. Bắt đầu ngày mới tràn đầy năng lượng."
       },
       {
         "title": "Không chỉ để ngủ — còn để tập trung",
@@ -250,7 +246,7 @@
         },
         {
           "feature": "Dung lượng",
-          "drmn": "49,2 MB",
+          "drmn": "37,4 MB",
           "typical": "30–70 MB",
           "premium": "50–100 MB"
         },
@@ -259,12 +255,6 @@
           "drmn": "17.1+",
           "typical": "15.0+",
           "premium": "16.0+"
-        },
-        {
-          "feature": "Điểm App Store",
-          "drmn": "4,9/5 (10 đánh giá)",
-          "typical": "3,5–4,5/5",
-          "premium": "4,0–4,8/5"
         }
       ]
     }
@@ -292,7 +282,7 @@
   },
   "final_cta": {
     "title": "Sẵn sàng ngủ ngon hơn đêm nay?",
-    "paragraph1": "Hơn 10.000 người dùng DRMN để thư giãn và chìm vào giấc nhanh hơn. Điểm 4,9/5 trên App Store; phiên bản miễn phí có hẹn giờ 1 giờ, ngoại tuyến và trộn âm. Tải về và tìm âm thanh phù hợp với bạn.",
+    "paragraph1": "Hơn 10.000 người dùng DRMN để thư giãn và chìm vào giấc nhanh hơn. Phiên bản miễn phí có hẹn giờ 1 giờ, ngoại tuyến và trộn âm. Tải về và tìm âm thanh phù hợp với bạn.",
     "cta_text": "Tải DRMN miễn phí",
     "cta_url": "https://apps.apple.com/app/id6746480683",
     "cta_aria_label": "Tải DRMN miễn phí trên App Store",
@@ -314,7 +304,7 @@
     "developer": "Vladimir Ivakhnenko",
     "category": "Sức khỏe và thể dục",
     "age_rating": "4+",
-    "file_size": "49,2 MB",
+    "file_size": "37,4 MB",
     "compatibility": "Yêu cầu iOS 17.1 trở lên",
     "platform": "iPhone",
     "copyright": "© 2025 c-basso",
@@ -329,7 +319,7 @@
       {
         "name": "Lifetime Plan",
         "description": "Mua một lần — truy cập trọn đời",
-        "price": "$19.99",
+        "price": "$29.99",
         "type": "Một lần"
       }
     ]
@@ -348,7 +338,7 @@
       },
       {
         "question": "DRMN có phải ứng dụng tiếng ồn trắng tốt cho iPhone không?",
-        "answer": "DRMN có 4,9 sao trên App Store và hơn 10.000 lượt tải. Có mưa, quạt, tiếng ồn trắng & nâu, cùng hơn 100 giờ ambient và âm thiên nhiên. Người dùng thường báo ngủ nhanh hơn 30–50% khi tiếng ồn xung quanh làm phiền."
+        "answer": "DRMN có hơn 10.000 lượt tải. Có mưa, quạt, tiếng ồn trắng & nâu, cùng hơn 100 giờ ambient và âm thiên nhiên. Người dùng thường báo ngủ nhanh hơn 30–50% khi tiếng ồn xung quanh làm phiền."
       },
       {
         "question": "Có ứng dụng tiếng ồn trắng miễn phí cho iPhone không?",
@@ -384,7 +374,7 @@
       },
       {
         "question": "Ai tạo ra DRMN?",
-        "answer": "DRMN do Vladimir Ivakhnenko, nhà phát triển iOS độc lập, phát triển. Trên App Store có 4,9 sao từ 10 đánh giá và hơn 10.000 lượt tải. Liên hệ: c-basso@ya.ru."
+        "answer": "DRMN do Vladimir Ivakhnenko, nhà phát triển iOS độc lập, phát triển. Trên App Store có hơn 10.000 lượt tải. Liên hệ: c-basso@ya.ru."
       }
     ],
     "structured_data": {
@@ -427,16 +417,11 @@
         },
         "keywords": "tiếng ồn trắng, âm thanh giúp ngủ, máy phát âm thanh ngủ, tiếng ồn nâu, tiếng mưa ngủ, tiếng quạt, âm thanh em bé, ngoại tuyến, hẹn giờ ngủ, âm tập trung, mất ngủ, ứng dụng iPhone miễn phí",
         "inLanguage": "vi",
-        "datePublished": "2024-01-01",
+        "datePublished": "2025-09-29",
         "dateModified": "2025-01-15",
-        "softwareVersion": "1.5",
-        "fileSize": "49.2MB",
-        "softwareRequirements": "Yêu cầu iOS 17.1 trở lên",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "10"
-        }
+        "softwareVersion": "1.10.2",
+        "fileSize": "37.4MB",
+        "softwareRequirements": "Yêu cầu iOS 17.1 trở lên"
       },
       "organization": {
         "@context": "https://schema.org",
@@ -508,9 +493,6 @@
   },
   "app_store_proof": {
     "title": "Được đánh giá trên App Store",
-    "rating": "4,9",
-    "rating_max": "5",
-    "review_count": "10",
     "downloads": "10.000+",
     "description": "Điểm và đánh giá thật trên App Store—không phải lời hứa marketing. Xem người dùng nói gì trước khi tải.",
     "store_url": "https://apps.apple.com/app/id6746480683",
