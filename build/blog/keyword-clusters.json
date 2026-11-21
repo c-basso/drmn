@@ -63,8 +63,7 @@
           "topicPrompt": "Sleep sound machine guide covering what a sound machine and noise machine are, how they mask bedroom noise, bedside hardware vs iPhone app, volume setup, and when a portable phone app replaces a dedicated device.",
           "coveredBy": "white-noise-machine-guide",
           "relatedPosts": [
-            "sleep-sounds-basics",
-            "sound-volume-sleep-quality"
+            "white-noise-for-sleep"
           ],
           "avoidCannibalization": "Do not repeat the sound-type primer in sleep-sounds-basics — focus on the device/category (sound machine), not physics of white vs pink noise.",
           "notes": "Pillar post for the highest-volume cluster. Landing page mentions sound machine but lacks a dedicated blog anchor. Merged into /blog/white-noise-machine-guide/ on 2026-10-10 (cannibalization cleanup); do not recreate. Merged into /blog/white-noise-machine-guide/ on 2026-10-10 (cannibalization cleanup); do not recreate."
@@ -239,14 +238,14 @@
           ],
           "titleHint": "Sound Machine for Baby Sleep: Safe Volume, Sounds, and Setup",
           "topicPrompt": "Sound machine for baby sleep: nursery-safe volume (around 50 dB max), distance from crib, best steady sounds (white noise, hair dryer, vacuum hum), timer vs all night, and phone app vs dedicated nursery device.",
-          "coveredBy": "sound-machine-for-baby-sleep",
+          "coveredBy": "guides/white-noise-for-babies",
           "relatedPosts": [
-            "sleep-sounds-basics",
-            "sound-volume-sleep-quality",
+            "white-noise-for-sleep",
+            "white-noise-machine-guide",
             "all-night-sleep-sounds-vs-timer"
           ],
           "avoidCannibalization": "Landing page has baby FAQ — this post goes deeper on safety and setup, not a repeat of app feature list.",
-          "notes": "Highest-priority new post in the baby sub-cluster."
+          "notes": "Highest-priority new post in the baby sub-cluster. Merged into /guides/white-noise-for-babies/ on 2026-11-21 (consolidation); do not recreate."
         }
       ]
     },
@@ -344,7 +343,7 @@
           "coveredBy": "ocean-wave-sounds-sleep",
           "relatedPosts": [
             "guides/rain-sounds-for-sleeping",
-            "sleep-sounds-basics"
+            "white-noise-for-sleep"
           ],
           "avoidCannibalization": "Do not create a second ocean post — refresh the existing slug only.",
           "notes": "Fast win: +180% trending query. Manual update, not auto-generated."
@@ -389,12 +388,12 @@
           "relatedQueries": [],
           "titleHint": null,
           "topicPrompt": null,
-          "coveredBy": "sleep-sounds-basics",
+          "coveredBy": "white-noise-for-sleep",
           "relatedPosts": [
             "white-noise-machine-guide"
           ],
           "avoidCannibalization": null,
-          "notes": "Beginner primer — link from pillar posts."
+          "notes": "Beginner primer — link from pillar posts. Merged into /blog/white-noise-for-sleep/ on 2026-11-21 (consolidation); do not recreate."
         },
         {
           "id": "sound-colors-partial",

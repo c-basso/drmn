@@ -396,7 +396,7 @@
       {
         "question": "Can sleep sounds turn off automatically with a timer?",
         "answer": "Yes — DRMN’s sleep timer runs from a few minutes up to 10 hours and ends with a gradual fade-out, so the stop never startles you awake the way a hard cutoff can.",
-        "link_url": "/guides/sleep-sounds-with-timer/",
+        "link_url": "/blog/all-night-sleep-sounds-vs-timer/",
         "link_label": "Learn more"
       },
       {
@@ -420,7 +420,7 @@
       {
         "question": "What sounds are best for deep sleep?",
         "answer": "Lower-frequency sounds — brown noise, pink noise, ocean waves — mask disruptions without harsh high frequencies, which makes them the usual picks for deep sleep support. Keep the volume at conversation level or below.",
-        "link_url": "/guides/deep-sleep-sounds/",
+        "link_url": "/blog/pink-noise-for-deep-sleep/",
         "link_label": "Learn more"
       },
       {

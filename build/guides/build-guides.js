@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 
 const { renderTemplate, stripHtml } = require('../template-engine');
-const { SITE_URL, APP_STORE_URL, APP_ID, DEFAULT_OG_LOGO, getAnalyticsContext } = require('../constants');
+const { SITE_URL, APP_STORE_URL, APP_ID, DEFAULT_OG_LOGO, GUIDE_REDIRECTS, getAnalyticsContext } = require('../constants');
 
 const ROOT_DIR = path.join(__dirname, '..', '..');
 const PAGES_DIR = path.join(__dirname, 'pages');
@@ -242,6 +242,47 @@ function buildGuidesHub(guides, buildTimestamp) {
     console.log('✅ Successfully built guides/index.html');
 }
 
+/**
+ * GitHub Pages cannot send 301s, so merged guides get a noindex page with canonical + instant refresh.
+ */
+function writeGuideRedirects(guides) {
+    const live = new Set(guides.map((g) => g.slug));
+    const blogPostsDir = path.join(__dirname, '..', 'blog', 'posts');
+    for (const [slug, targetPath] of Object.entries(GUIDE_REDIRECTS || {})) {
+        if (live.has(slug)) {
+            throw new Error(`GUIDE_REDIRECTS has "${slug}" but build/guides/pages/${slug}.json still exists`);
+        }
+        const m = targetPath.match(/^\/(blog|guides)\/([a-z0-9-]+)\/$/);
+        const targetExists = m && (m[1] === 'guides'
+            ? live.has(m[2])
+            : fs.existsSync(path.join(blogPostsDir, `${m[2]}.json`)));
+        if (!targetExists) {
+            throw new Error(`GUIDE_REDIRECTS target ${targetPath} for "${slug}" is not a live post or guide`);
+        }
+        const target = `${SITE_URL.replace(/\/$/, '')}${targetPath}`;
+        const html = `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Redirecting…</title>
+  <link rel="canonical" href="${target}">
+  <meta http-equiv="refresh" content="0; url=${targetPath}">
+  <script>location.replace('${targetPath}');</script>
+</head>
+<body>
+  <p><a href="${targetPath}">Continue</a></p>
+</body>
+</html>
+`;
+        const dir = path.join(GUIDES_OUT_DIR, slug);
+        fs.mkdirSync(dir, { recursive: true });
+        fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf8');
+        console.log(`↪️  guides/${slug}/ → ${targetPath}`);
+    }
+}
+
 function buildGuides({ buildTimestamp }) {
     const guides = loadGuides();
     if (guides.length === 0) {
@@ -261,6 +302,7 @@ function buildGuides({ buildTimestamp }) {
     }
 
     buildGuidesHub(guides, buildTimestamp);
+    writeGuideRedirects(guides);
 
     console.log(`📁 Guides: ${guides.length} page(s) + hub`);
     return collectGuideUrls(guides);

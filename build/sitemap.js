@@ -221,6 +221,18 @@ function generateSitemap({ projectRoot = path.join(__dirname, '..') } = {}) {
     const robots = `
 User-agent: *
 Allow: /
+# Source code, tooling and internal notes served by GitHub Pages — not site content
+Disallow: /build/
+Disallow: /tasks/
+Disallow: /scripts/
+Disallow: /.claude/
+Disallow: /gsc/
+Disallow: /*.md$
+Disallow: /*.csv$
+Disallow: /package.json
+Disallow: /package-lock.json
+Disallow: /load-env.js
+Disallow: /urls.txt
 
 Sitemap: ${SITE_URL}${SITEMAP_INDEX_FILE}
   `;

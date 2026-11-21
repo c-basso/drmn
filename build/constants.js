@@ -38,7 +38,25 @@ const BLOG_REDIRECTS = {
     'sleep-sound-guide': '/blog/white-noise-machine-guide/',
     'sleep-sound-machine-guide': '/blog/white-noise-machine-guide/',
     'best-sound-machine-for-sleep': '/guides/sound-machine-app/',
-    'rain-sounds-for-sleep': '/guides/rain-sounds-for-sleeping/'
+    'rain-sounds-for-sleep': '/guides/rain-sounds-for-sleeping/',
+    // 2026-11-21 consolidation: 40 → 27 blog/guide pages (most were "Discovered – not indexed")
+    'sleep-sounds-basics': '/blog/white-noise-for-sleep/',
+    'auditory-distractions-and-sleep-latency': '/blog/white-noise-for-sleep/',
+    'sound-volume-sleep-quality': '/blog/white-noise-machine-guide/',
+    'the-science-of-sound-for-focus': '/blog/sound-masking-focus-open-office/',
+    'dynamic-multi-noise-sleep-sessions': '/blog/layered-sound-sleep-focus/',
+    'combining-sounds-for-sleep-focus': '/blog/layered-sound-sleep-focus/',
+    'theta-wave-audio-for-sleep-focus': '/blog/binaural-beats-sleep-focus/',
+    'sleep-music-what-actually-works': '/guides/best-sounds-for-sleep/',
+    'choose-sleep-sounds-by-stage': '/guides/best-sounds-for-sleep/',
+    'adaptive-soundscapes-for-shift-workers': '/blog/sound-frequency-circadian-rhythms/',
+    'sound-machine-for-baby-sleep': '/guides/white-noise-for-babies/'
+};
+
+// Retired/merged guides → where they now live. Source JSON is kept in build/guides/retired/.
+const GUIDE_REDIRECTS = {
+    'sleep-sounds-with-timer': '/blog/all-night-sleep-sounds-vs-timer/',
+    'deep-sleep-sounds': '/blog/pink-noise-for-deep-sleep/'
 };
 
 const FEATURED_BLOG_SLUGS = [
@@ -188,6 +206,7 @@ module.exports = {
     STALE_LOCALE_REDIRECTS,
     FEATURED_BLOG_SLUGS,
     BLOG_REDIRECTS,
+    GUIDE_REDIRECTS,
     OG_LOCALE_BY_LANGUAGE,
     CANONICAL_URL_BY_LANGUAGE,
     EXPECTED_JSON_LD_TYPES,
