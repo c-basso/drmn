@@ -1,13 +1,13 @@
 {
   "pages": {
     "guide:en:best-sounds-for-sleep": {
-      "hash": "f5bab535130d7607de02de6d08e3340535cb9e80",
-      "date": "2026-11-21",
+      "hash": "fe6bd3e94762a31b234d10d408c1fecf5c354e4b",
+      "date": "2026-12-14",
       "published": "2026-07-11"
     },
     "guide:en:block-out-snoring": {
-      "hash": "0578ec9c9bb9cdfa1f934487c04ccefc64816c8f",
-      "date": "2026-07-11",
+      "hash": "211a170f15ef461c55041be6376ebd489d17df6a",
+      "date": "2026-12-14",
       "published": "2026-07-11"
     },
     "guide:en:fall-asleep-fast": {
@@ -31,8 +31,8 @@
       "published": "2026-07-11"
     },
     "guide:en:white-noise-app": {
-      "hash": "8838bf01cb5f9aa5d4c0539c073eda2db9d9d0c6",
-      "date": "2026-07-11",
+      "hash": "a545f8ff539793486341275e2304330d13ba6f92",
+      "date": "2026-12-14",
       "published": "2026-07-11"
     },
     "guide:en:white-noise-for-babies": {
@@ -40,188 +40,233 @@
       "date": "2026-11-21",
       "published": "2026-07-11"
     },
+    "guide:ru:best-sounds-for-sleep": {
+      "hash": "0abeb74a3432f6ff945a52b57c767f3e9d7f6275",
+      "date": "2026-12-14",
+      "published": "2026-12-14"
+    },
+    "guide:ru:block-out-snoring": {
+      "hash": "dba81f2dfefdc9e4d0dbc9db34d50743222a5a2b",
+      "date": "2026-12-14",
+      "published": "2026-12-14"
+    },
+    "guide:ru:fall-asleep-fast": {
+      "hash": "a71930d7af9a6caac8d6e9d47bd554d9b509fa06",
+      "date": "2026-12-14",
+      "published": "2026-12-14"
+    },
+    "guide:ru:fan-noise-for-sleep": {
+      "hash": "394cb616b505f8ea588b28f9738b9b96a836c5ae",
+      "date": "2026-12-14",
+      "published": "2026-12-14"
+    },
+    "guide:ru:rain-sounds-for-sleeping": {
+      "hash": "970e78e1a55dd7cce7acb679d9c8377005965daa",
+      "date": "2026-12-14",
+      "published": "2026-12-14"
+    },
+    "guide:ru:sound-machine-app": {
+      "hash": "e8234e775f4967388e1f0bba68f24f8ec55f438b",
+      "date": "2026-12-14",
+      "published": "2026-12-14"
+    },
+    "guide:ru:white-noise-app": {
+      "hash": "25280dbc1a57640e8a487f2f53a6c6c2806ca29e",
+      "date": "2026-12-14",
+      "published": "2026-12-14"
+    },
+    "guide:ru:white-noise-for-babies": {
+      "hash": "d34f64455d2431252cececada6a277f31fd007ce",
+      "date": "2026-12-14",
+      "published": "2026-12-14"
+    },
     "home:bg": {
-      "hash": "ad4b1dfa7d022667aea231422413d1e239398669",
+      "hash": "068fa7ea3bdf08ccb9d3511929f8c728ff66824b",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:bn": {
-      "hash": "bc613543ed2f5ffa14975f3401e534318f8b81aa",
+      "hash": "8f5373ca33cd9e9d8586da09d8d058a4307f78fc",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:ca": {
-      "hash": "d1c715d0ef73137a3cebd2a9412be37c3e391e43",
+      "hash": "ff49b5604c89277af845f32e0dfef76ed7bbaebb",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:cs": {
-      "hash": "1505f9ebd1704cacf8e0bd81e1cdae919926e3b7",
+      "hash": "2b3695d466322cd0ed238b0a034b9d808beb324d",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:da": {
-      "hash": "bf6ec0ed6a1b267fc2c2dcab730666095f72f0ae",
+      "hash": "a935bf4709ed48fb6f1064c9e27195752c4e46e7",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:de": {
-      "hash": "d14307e76bc146d31789d6cc1d06c67b21d51994",
+      "hash": "3b8e7b27f1dc2d289c86abdd2936cb4c4eec277c",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:el": {
-      "hash": "970e998df6a9383f5a292cba0eb57bf2bf79b5b0",
+      "hash": "9775caf2a4be7f9da596ca1f1e8647948e59bb62",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:en": {
-      "hash": "7550a0d42efed822c1a893f31e87ff240b3b48ae",
+      "hash": "95c95e3f0019fe222179dc4e3d5d3bfbcb943f87",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:es": {
-      "hash": "a8e1b2c931b0748d0763efd9a029ba4a106e0f64",
+      "hash": "36f002c325c5caad58729431ece1cd6a85aa3a72",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:fi": {
-      "hash": "9ea3b91a8948c319c172fd0d1f283533c4c2aa94",
+      "hash": "73f874e4fc1df6f7ef139de04aa4f0ecfd43fa45",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:fil": {
-      "hash": "6191f46bbb5d5cc42ad3fb297f6390e561e25fe6",
+      "hash": "cd42a021f07bd2b0ae3fc2628e0316b99f277136",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:fr": {
-      "hash": "ac073bc477b3109de5758d775a46d2167d91f29c",
+      "hash": "fe08e5468fd9cc136f5b57156c3936dd6fec97cb",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:he": {
-      "hash": "d21c181f1ffb408da9882c41647651e3004adcfb",
+      "hash": "eab9b61302d38d0a3e3a5265fc41eadc1f325dbe",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:hi": {
-      "hash": "e36d1a2b8b7cb3ca4c2a055beb4ba74087abf71d",
+      "hash": "e4722061cdc949af22f412bc0f482a19bdd804ec",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:hr": {
-      "hash": "4c049e434c8c47590bc2740f3148e100d71687aa",
+      "hash": "66fdafd2913778038818d3f2f8b098ebefc5b307",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:hu": {
-      "hash": "3fe278ddba2b163b5eecd2c798d0d0a1191da9fe",
+      "hash": "34c296bd6514d145822be3a77b6cd59a9c3587c8",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:id": {
-      "hash": "e4fb58adf2e4c4aa0013c8f905370d5f5413b57d",
+      "hash": "0ddda8fbea87c9cd35da197ad53fb10f470aff39",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:it": {
-      "hash": "d6449ab6d7a992fba5e541605897a9ebd0ac39d7",
+      "hash": "f46baa3b398958fa5052eae5b42ff16a97e368be",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:ja": {
-      "hash": "bb67b375c818ceae0bc82dc6be0dc6c4d3d9b48b",
+      "hash": "c3b85493a497e433ccd6c414254f845f13663633",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:ko": {
-      "hash": "e61beec25cafd169406b93fe996de70e04f623a2",
+      "hash": "15bd74044bb6517af96d8ca31d4f33f40a45b9ce",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:ml": {
-      "hash": "1d2da080fac24d71d4de3f8ac7772a4ef16e7727",
+      "hash": "c82843b415a43113eb10d2c60a7108e5e693e645",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:ms": {
-      "hash": "1d1902c04f746167c82a6955c90d3d0642111c58",
+      "hash": "0b515861075d25bd1f23e7fd734637a3a3fe8ed9",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:nl": {
-      "hash": "56a1b57ae2526a64afbb8b13cada1d5166d1b457",
+      "hash": "ce69f1b57855e7cfc8dc0de17609640774ac0f91",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:no": {
-      "hash": "df1dc50c3c599cbe0744052c04e558f78612bfa9",
+      "hash": "a07246fc9e53c64eaf6763145e52d8077ea667bd",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:pl": {
-      "hash": "0de946f6c251cd1007cfc5fb70d321565b0d1f82",
+      "hash": "7e0c52cc15b0693de19da5ed37ca42733ab5a72c",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:pt": {
-      "hash": "4eb93db887a2c44ff91200e64342da65aa2e31c9",
+      "hash": "bd4ea9d49bb5fbd94a2d8783c47893e4244d431c",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:ro": {
-      "hash": "dda1e130a9b0e8110d558a8e382eae69c7bcb1ba",
+      "hash": "78bf926399a1468c93ebb6ce6a5c3d83153d6a14",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:ru": {
-      "hash": "cb42f727b0e0dbf057c9d510748bef62ca6048ec",
+      "hash": "9a46a5397c1b5f7c74fe9092e7988cafee50c48c",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:sk": {
-      "hash": "f62cd315e402e936e8f15e5fe335b38334e705fb",
+      "hash": "bebf5418ba70f65df07e0fb2e8a8e8b9128f0634",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:sl": {
-      "hash": "5a9d71a10eaa729763682282787b9a7095697053",
+      "hash": "282fe998d9ac9a200e1a15ea3e5a45ce6cf0e083",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:sv": {
-      "hash": "84d513ca790fe4cecb8a91e64c8b3f1499763633",
+      "hash": "6063844f469d14e31f35530a62e0ec11160b4a1c",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:th": {
-      "hash": "83903c499586caa88fa3c1381d66e7cde47350e6",
+      "hash": "067f0f9363f806fe9d55e3841ace9231aed0d2d7",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:tr": {
-      "hash": "c31189bd475423263aa97a9cceb2fb32c33dee33",
+      "hash": "5806ab8352497d6162d930947ecc6e264bf33d97",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:uk": {
-      "hash": "79124b6f896dc067eace71d98cc804fcd919d9de",
+      "hash": "135f04ae2bf6d67dd6bfc7e5365ece12b6b062b4",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:vi": {
-      "hash": "899032e48a605a0a238dc2ddd1ea3a9e67108346",
+      "hash": "e7b9ff5f2cc2c169bfc2047616c88a694d353641",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "home:zh": {
-      "hash": "41ca2be1bc5f82ef279fd2b8ab873ff53060edf6",
+      "hash": "f2d0594eaca07b203e7cff20eb3b9ad7a861b6cc",
       "date": "2026-12-14",
       "published": "2026-12-14"
     },
     "hub:en": {
       "hash": "6475b314ac66304aa3854279b882e6a2f005ade3",
+      "date": "2026-12-14",
+      "published": "2026-12-14"
+    },
+    "hub:ru": {
+      "hash": "f2d0103bf8841bbc50ecd64394ef4b977edecbd0",
       "date": "2026-12-14",
       "published": "2026-12-14"
     }

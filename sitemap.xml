@@ -1553,25 +1553,37 @@
 
   <url>
     <loc>https://drmn.xyz/guides/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://drmn.xyz/guides/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://drmn.xyz/ru/guides/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drmn.xyz/guides/" />
+  </url>
+
+  <url>
+    <loc>https://drmn.xyz/ru/guides/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drmn.xyz/guides/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://drmn.xyz/ru/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drmn.xyz/guides/" />
   </url>
 
   <url>
     <loc>https://drmn.xyz/guides/best-sounds-for-sleep/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://drmn.xyz/guides/best-sounds-for-sleep/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://drmn.xyz/ru/guides/best-sounds-for-sleep/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drmn.xyz/guides/best-sounds-for-sleep/" />
   </url>
 
   <url>
     <loc>https://drmn.xyz/guides/block-out-snoring/</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://drmn.xyz/guides/block-out-snoring/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://drmn.xyz/ru/guides/block-out-snoring/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drmn.xyz/guides/block-out-snoring/" />
   </url>
 
@@ -1580,6 +1592,7 @@
     <lastmod>2026-07-11</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://drmn.xyz/guides/fall-asleep-fast/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://drmn.xyz/ru/guides/fall-asleep-fast/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drmn.xyz/guides/fall-asleep-fast/" />
   </url>
 
@@ -1588,6 +1601,7 @@
     <lastmod>2026-07-11</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://drmn.xyz/guides/fan-noise-for-sleep/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://drmn.xyz/ru/guides/fan-noise-for-sleep/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drmn.xyz/guides/fan-noise-for-sleep/" />
   </url>
 
@@ -1596,6 +1610,7 @@
     <lastmod>2026-07-11</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://drmn.xyz/guides/rain-sounds-for-sleeping/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://drmn.xyz/ru/guides/rain-sounds-for-sleeping/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drmn.xyz/guides/rain-sounds-for-sleeping/" />
   </url>
 
@@ -1604,14 +1619,16 @@
     <lastmod>2026-07-11</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://drmn.xyz/guides/sound-machine-app/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://drmn.xyz/ru/guides/sound-machine-app/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drmn.xyz/guides/sound-machine-app/" />
   </url>
 
   <url>
     <loc>https://drmn.xyz/guides/white-noise-app/</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://drmn.xyz/guides/white-noise-app/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://drmn.xyz/ru/guides/white-noise-app/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drmn.xyz/guides/white-noise-app/" />
   </url>
 
@@ -1620,6 +1637,79 @@
     <lastmod>2026-11-21</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://drmn.xyz/guides/white-noise-for-babies/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://drmn.xyz/ru/guides/white-noise-for-babies/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drmn.xyz/guides/white-noise-for-babies/" />
+  </url>
+
+  <url>
+    <loc>https://drmn.xyz/ru/guides/best-sounds-for-sleep/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drmn.xyz/guides/best-sounds-for-sleep/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://drmn.xyz/ru/guides/best-sounds-for-sleep/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drmn.xyz/guides/best-sounds-for-sleep/" />
+  </url>
+
+  <url>
+    <loc>https://drmn.xyz/ru/guides/block-out-snoring/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drmn.xyz/guides/block-out-snoring/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://drmn.xyz/ru/guides/block-out-snoring/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drmn.xyz/guides/block-out-snoring/" />
+  </url>
+
+  <url>
+    <loc>https://drmn.xyz/ru/guides/fall-asleep-fast/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drmn.xyz/guides/fall-asleep-fast/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://drmn.xyz/ru/guides/fall-asleep-fast/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drmn.xyz/guides/fall-asleep-fast/" />
+  </url>
+
+  <url>
+    <loc>https://drmn.xyz/ru/guides/fan-noise-for-sleep/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drmn.xyz/guides/fan-noise-for-sleep/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://drmn.xyz/ru/guides/fan-noise-for-sleep/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drmn.xyz/guides/fan-noise-for-sleep/" />
+  </url>
+
+  <url>
+    <loc>https://drmn.xyz/ru/guides/rain-sounds-for-sleeping/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drmn.xyz/guides/rain-sounds-for-sleeping/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://drmn.xyz/ru/guides/rain-sounds-for-sleeping/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drmn.xyz/guides/rain-sounds-for-sleeping/" />
+  </url>
+
+  <url>
+    <loc>https://drmn.xyz/ru/guides/sound-machine-app/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drmn.xyz/guides/sound-machine-app/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://drmn.xyz/ru/guides/sound-machine-app/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drmn.xyz/guides/sound-machine-app/" />
+  </url>
+
+  <url>
+    <loc>https://drmn.xyz/ru/guides/white-noise-app/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drmn.xyz/guides/white-noise-app/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://drmn.xyz/ru/guides/white-noise-app/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drmn.xyz/guides/white-noise-app/" />
+  </url>
+
+  <url>
+    <loc>https://drmn.xyz/ru/guides/white-noise-for-babies/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drmn.xyz/guides/white-noise-for-babies/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://drmn.xyz/ru/guides/white-noise-for-babies/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drmn.xyz/guides/white-noise-for-babies/" />
   </url>
 

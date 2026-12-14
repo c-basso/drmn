@@ -90,36 +90,51 @@ const STRUCTURED_DATA = {
     }
 };
 
-/* Guides: English only, one file per guide in build/guides/<slug>.json, built to /guides/<slug>/. */
+/*
+ * Guides: one file per guide, build/guides/<slug>.json (English) and build/guides/<lang>/<slug>.json,
+ * built to /guides/<slug>/ and /<lang>/guides/<slug>/. A translation keeps the slug of the English guide.
+ * Languages without guides of their own link to the English ones (guidesFromDefaultLanguage in website.config.js).
+ */
 const ROOT_DIR = path.join(__dirname, '..');
 const GUIDES_DIR = path.join(__dirname, 'guides');
 const GUIDES_HUB_URL = `${SITE_URL}guides/`;
-const GUIDE_LANGUAGES = [DEFAULT_LANGUAGE];
+const GUIDE_LANGUAGES = [DEFAULT_LANGUAGE, 'ru'];
+
+const hreflangOf = (lang) => HREFLANG_BY_CODE[lang] || lang;
+const guideHubUrl = (lang = DEFAULT_LANGUAGE) => (lang === DEFAULT_LANGUAGE ? GUIDES_HUB_URL : `${SITE_URL}${lang}/guides/`);
+const guideUrlForSlug = (slug, lang = DEFAULT_LANGUAGE) => `${guideHubUrl(lang)}${slug}/`;
+const guideHubOutputPath = (lang = DEFAULT_LANGUAGE) =>
+    path.join(ROOT_DIR, lang === DEFAULT_LANGUAGE ? '' : lang, 'guides', 'index.html');
+const guideOutputPathFor = (slug, lang = DEFAULT_LANGUAGE) =>
+    path.join(ROOT_DIR, lang === DEFAULT_LANGUAGE ? '' : lang, 'guides', slug, 'index.html');
 
 function getGuideSlugs(lang = DEFAULT_LANGUAGE) {
-    if (lang !== DEFAULT_LANGUAGE || !fs.existsSync(GUIDES_DIR)) {
+    const dir = lang === DEFAULT_LANGUAGE ? GUIDES_DIR : path.join(GUIDES_DIR, lang);
+    if (!GUIDE_LANGUAGES.includes(lang) || !fs.existsSync(dir)) {
         return [];
     }
-    return fs.readdirSync(GUIDES_DIR)
+    return fs.readdirSync(dir)
         .filter((name) => name.endsWith('.json'))
         .map((name) => name.slice(0, -'.json'.length))
         .sort();
 }
 
-const guideHubUrl = () => GUIDES_HUB_URL;
-const guideUrlForSlug = (slug) => `${GUIDES_HUB_URL}${slug}/`;
-const guideOutputPathFor = (slug) => path.join(ROOT_DIR, 'guides', slug, 'index.html');
-const guideHubOutputPath = () => path.join(ROOT_DIR, 'guides', 'index.html');
-const getGuideAlternates = (slug) => [{ lang: DEFAULT_LANGUAGE, hreflang: DEFAULT_LANGUAGE, url: guideUrlForSlug(slug) }];
-const getGuideHubAlternates = () => [{ lang: DEFAULT_LANGUAGE, hreflang: DEFAULT_LANGUAGE, url: GUIDES_HUB_URL }];
+/** Every language version of a guide, for hreflang: [{ lang, hreflang, url }]. */
+const getGuideAlternates = (slug) =>
+    GUIDE_LANGUAGES.filter((lang) => getGuideSlugs(lang).includes(slug))
+        .map((lang) => ({ lang, hreflang: hreflangOf(lang), url: guideUrlForSlug(slug, lang) }));
+const getGuideHubAlternates = () =>
+    GUIDE_LANGUAGES.filter((lang) => getGuideSlugs(lang).length > 0)
+        .map((lang) => ({ lang, hreflang: hreflangOf(lang), url: guideHubUrl(lang) }));
 
-const GUIDE_URLS = getGuideSlugs().map((slug) => ({
+const GUIDE_URLS = GUIDE_LANGUAGES.flatMap((lang) => getGuideSlugs(lang).map((slug) => ({
     slug,
-    lang: DEFAULT_LANGUAGE,
-    url: guideUrlForSlug(slug),
-    outputPath: guideOutputPathFor(slug)
-}));
-const GUIDE_HUBS = [{ lang: DEFAULT_LANGUAGE, url: GUIDES_HUB_URL, outputPath: guideHubOutputPath() }];
+    lang,
+    url: guideUrlForSlug(slug, lang),
+    outputPath: guideOutputPathFor(slug, lang)
+})));
+const GUIDE_HUBS = GUIDE_LANGUAGES.filter((lang) => getGuideSlugs(lang).length > 0)
+    .map((lang) => ({ lang, url: guideHubUrl(lang), outputPath: guideHubOutputPath(lang) }));
 
 // Extra non-page URLs for IndexNow. Not added to the sitemap (they are not HTML pages).
 const ADDITIONAL_URLS = [`${SITE_URL}llms.txt`, `${SITE_URL}blog/feed.xml`];

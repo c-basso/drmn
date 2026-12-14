@@ -42,6 +42,17 @@
 - [How to Block Out Snoring With Sound Masking](https://drmn.xyz/guides/block-out-snoring/): Snoring peaks in the low frequencies, so ordinary white noise misses it. Use brown noise, or rain over brown noise, set just above the snoring volume.
 - [Fan Noise for Sleep — Without Running a Fan All Night](https://drmn.xyz/guides/fan-noise-for-sleep/): Fan sound for sleep without the cold air, dust, or electricity of a real fan. Why fan hum works as a sleep cue and how to loop it on iPhone with a timer.
 
+## How-to guides (Русский)
+- [Русский guides hub](https://drmn.xyz/ru/guides/)
+- [Каким должно быть приложение белого шума для iPhone](https://drmn.xyz/ru/guides/white-noise-app/): Выбираешь приложение белого шума для iPhone? Проверь четыре вещи: бесшовный цикл, работу с заблокированным экраном, таймер с затуханием и офлайн-режим.
+- [Приложение или прикроватный генератор белого шума: что выбрать?](https://drmn.xyz/ru/guides/sound-machine-app/): Заменит ли приложение для сна генератор белого шума за $50? Что даёт приложение на iPhone (микшер, таймер с затуханием, поездки) и когда прибор всё же лучше.
+- [Лучшие звуки для сна: выбирай по тому, что тебя будит](https://drmn.xyz/ru/guides/best-sounds-for-sleep/): Белый, розовый и коричневый шум, дождь, вентилятор и океан: какой звук для сна включить, если мешают транспорт, храп, мысли в голове или слишком тихая комната.
+- [Как быстро уснуть с помощью звука](https://drmn.xyz/ru/guides/fall-asleep-fast/): Как быстрее уснуть с помощью звука: один и тот же ровный звук каждый вечер приучает мозг отключаться. Ритуал на 15 минут с точными настройками в DRMN.
+- [Шум дождя для сна: почему он работает и как его слушать](https://drmn.xyz/ru/guides/rain-sounds-for-sleeping/): Шум дождя близок к розовому шуму: широкополосная маскировка с естественной фактурой. Почему дождь многим подходит лучше белого шума и какой микс попробовать.
+- [Белый шум для малышей: безопасная громкость, расстояние и настройка](https://drmn.xyz/ru/guides/white-noise-for-babies/): Белый шум для малышей без риска: не громче 50 децибел, не ближе 2 метров от кроватки, таймер вместо громкого звука на всю ночь. И какие звуки успокаивают.
+- [Как заглушить храп с помощью маскировки звуком](https://drmn.xyz/ru/guides/block-out-snoring/): Храп звучит на низких частотах, поэтому обычный белый шум его не перекрывает. Включи коричневый шум или дождь поверх него — чуть громче храпа, на всю ночь.
+- [Шум вентилятора для сна — без вентилятора на всю ночь](https://drmn.xyz/ru/guides/fan-noise-for-sleep/): Звук вентилятора для сна без холодного воздуха, пыли и счетов за свет. Почему гул вентилятора усыпляет и как зациклить его на iPhone с таймером затухания.
+
 ## Blog posts
 - [All posts](https://drmn.xyz/blog/)
 - [White Noise Machine: How It Works, Volume, and App Alternatives](https://drmn.xyz/blog/white-noise-machine-guide/): How a white noise machine works, whether it actually helps you sleep, how loud to set it, and when your iPhone can replace one. Plain answers, no hype.

@@ -81,14 +81,16 @@
         <h2 id="screenshots-heading">{{screenshots.title}}</h2>
         <p>{{screenshots.intro}}</p>
       </div>
-      <div class="shots" role="list">
+      <ul class="shots">
         {{#each screenshots.items as |item|}}
-        <figure class="shot" role="listitem">
-          <img src="{{item.src}}" alt="{{item.alt}}" width="600" height="1300" loading="lazy" decoding="async">
-          <figcaption><strong>{{item.caption_title}}</strong> {{item.caption_text}}</figcaption>
-        </figure>
+        <li class="shot">
+          <figure>
+            <img src="{{item.src}}" alt="{{item.alt}}" width="600" height="1300" loading="lazy" decoding="async">
+            <figcaption><strong>{{item.caption_title}}</strong> {{item.caption_text}}</figcaption>
+          </figure>
+        </li>
         {{/each}}
-      </div>
+      </ul>
     </section>
 
     <!-- How it works -->

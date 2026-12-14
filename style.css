@@ -81,6 +81,8 @@ body {
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
+/* Links without a component style of their own: readable on the dark background (the browser default blue is not). */
+a { color: var(--haze); }
 
 /* Night-sky backdrop: layered glows + fine star field */
 .sky {
@@ -306,6 +308,8 @@ section.tldr { padding: 0.5rem 0 1rem; }
 
 /* ---------- Screenshots rail ---------- */
 .shots {
+  list-style: none;
+  margin: 0;
   display: grid;
   grid-auto-flow: column;
   grid-auto-columns: min(240px, 62vw);
@@ -317,6 +321,7 @@ section.tldr { padding: 0.5rem 0 1rem; }
   scrollbar-color: var(--ink-3) transparent;
 }
 .shot { scroll-snap-align: start; }
+.shot figure { margin: 0; }
 .shot img {
   width: 100%;
   height: auto;
@@ -412,6 +417,9 @@ table.compare td strong { color: var(--text); }
 }
 .guide-card h3 { color: var(--text); margin-bottom: 0.4rem; }
 .guide-card p { color: var(--text-dim); font-size: 0.92rem; }
+/* "All guides" link under the cards: same look as the card label. */
+a.go { color: var(--moon); text-decoration: none; font-weight: 600; }
+a.go:hover { text-decoration: underline; }
 .guide-card .go {
   display: inline-block;
   margin-top: 0.9rem;

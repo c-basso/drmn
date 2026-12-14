@@ -282,7 +282,8 @@
     "cta_text": "Unduh DRMN gratis",
     "cta_url": "https://apps.apple.com/app/id6746480683",
     "cta_aria_label": "Unduh DRMN gratis di App Store",
-    "cta_img_alt": "Unduh DRMN di App Store"
+    "cta_img_alt": "Unduh DRMN di App Store",
+    "kicker": "Dapatkan app-nya"
   },
   "footer": {
     "copyright": "© 2025 DRMN. Hak cipta dilindungi.",
@@ -296,7 +297,10 @@
     "about_link": "Tentang",
     "about_url": "/about.html",
     "last_updated_label": "Terakhir diperbarui:",
-    "language_label": "Bahasa"
+    "language_label": "Bahasa",
+    "blurb": "DRMN adalah app white noise dan suara tidur untuk iPhone karya Vladimir Ivakhnenko. Gratis diunduh, bisa dipakai offline, tersedia dalam 31 bahasa.",
+    "guides_heading": "Panduan",
+    "download_link": "Unduh di App Store"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -402,7 +406,8 @@
           "@type": "ImageObject",
           "url": "https://drmn.xyz/img/logo.webp",
           "width": 176,
-          "height": 176
+          "height": 176,
+          "caption": "Pratinjau app mesin suara tidur DRMN"
         },
         "url": "https://drmn.xyz/id/",
         "author": {
@@ -419,7 +424,15 @@
         "dateModified": "2025-01-15",
         "softwareVersion": "1.10.2",
         "fileSize": "37.4MB",
-        "softwareRequirements": "Memerlukan iOS 17.1 atau lebih baru"
+        "softwareRequirements": "Memerlukan iOS 17.1 atau lebih baru",
+        "featureList": [
+          "White noise, brown noise, pink noise, dan green noise",
+          "Suara tidur hujan, ombak, badai petir, dan alam",
+          "Suara kipas angin, pengering rambut, dan penyedot debu untuk tidur bayi",
+          "Mixer suara untuk menumpuk beberapa track",
+          "Timer tidur hingga 10 jam dengan fade-out bertahap",
+          "Pemutaran offline"
+        ]
       },
       "organization": {
         "@context": "https://schema.org",
@@ -458,27 +471,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "Pick a sound",
-            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
+            "name": "Pilih suara",
+            "text": "Pilih white, brown, atau pink noise, hujan, ombak, kipas angin, atau suasana alam dari pustaka.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Mix your soundscape",
-            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
+            "name": "Buat mix-mu",
+            "text": "Tumpuk track di mixer — hujan di atas brown noise, petir di bawah ombak laut — dengan volume terpisah per track."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "Set the timer",
-            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
+            "name": "Atur timer",
+            "text": "Pilih durasi hingga 10 jam. Suara memudar perlahan, jadi berhentinya tidak mengagetkanmu sampai terbangun."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "Press play and sleep",
-            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
+            "name": "Tekan play dan tidur",
+            "text": "Kunci layar dan letakkan ponsel. Suara terus diputar sepanjang malam — bahkan saat offline."
           }
         ]
       }
@@ -503,5 +516,133 @@
     "developer_label": "Developer di App Store",
     "about_page_url": "/about.html",
     "about_page_label": "Halaman tentang"
+  },
+  "blog_promo": {
+    "title": "Panduan tidur & fokus",
+    "intro": "Artikel berbasis sains tentang white noise, suara hujan, dan sound masking — ditulis untuk membantumu memilih audio yang tepat untuk tidur dan konsentrasi (dalam bahasa Inggris).",
+    "all_link_text": "Lihat semua artikel"
+  },
+  "nav": {
+    "home_url": "/id/",
+    "screenshots": "Tangkapan layar",
+    "how_it_works": "Cara kerja",
+    "guides": "Panduan",
+    "faq": "FAQ",
+    "download": "Unduh"
+  },
+  "hero": {
+    "kicker": "White noise · Suara tidur · App mesin suara",
+    "secondary_cta": "Lihat cara kerjanya →",
+    "note": "Gratis diunduh · iPhone, iOS 17.1+ · Kesehatan & Kebugaran",
+    "screenshot_alt": "Layar utama app white noise DRMN di iPhone dengan tulisan Fall Asleep Faster Tonight"
+  },
+  "facts": {
+    "aria_label": "DRMN dalam angka",
+    "items": [
+      {
+        "stat": "10 jam",
+        "description": "timer tidur maksimal dengan fade-out bertahap"
+      },
+      {
+        "stat": "Offline",
+        "description": "unduh suara dan putar tanpa koneksi"
+      },
+      {
+        "stat": "Mixer",
+        "description": "padukan hujan, noise, dan kipas angin dalam satu mix"
+      },
+      {
+        "stat": "31",
+        "description": "bahasa yang tersedia di app"
+      }
+    ]
+  },
+  "download": {
+    "kicker": "Unduh",
+    "title": "App suara tidur, bukan mesin samping tempat tidur seharga $50",
+    "description": "DRMN menggantikan mesin white noise khusus dengan ponsel yang sudah ada di nakasmu. Gratis diunduh, tetap berbunyi sepanjang malam dengan layar terkunci, dan mencegah suara mendadak — lalu lintas, pintu, dengkuran — membangunkanmu."
+  },
+  "screenshots": {
+    "kicker": "Tangkapan layar",
+    "title": "Setiap layar dirancang untuk waktu tidur",
+    "intro": "Antarmuka gelap, kontrol besar, tidak perlu menyipitkan mata saat lampu mati.",
+    "items": [
+      {
+        "src": "/img/screenshot-2-sounds.webp",
+        "alt": "Pustaka suara tidur DRMN dengan white noise, hujan, ombak, dan suara alam",
+        "caption_title": "Pustaka suara.",
+        "caption_text": "White, brown, dan pink noise, hujan, ombak, petir, dan suasana alam."
+      },
+      {
+        "src": "/img/screenshot-3-mix.webp",
+        "alt": "Mixer suara DRMN memadukan beberapa suara tidur menjadi satu",
+        "caption_title": "Mixer suara.",
+        "caption_text": "Padukan beberapa track dengan volume terpisah untuk membangun suasanamu sendiri."
+      },
+      {
+        "src": "/img/screenshot-4-fan.webp",
+        "alt": "Suara kipas angin untuk tidur di app DRMN",
+        "caption_title": "Suara kipas angin.",
+        "caption_text": "Dengung kipas yang stabil, andalan mereka yang mudah terbangun — tanpa menyalakan kipas."
+      },
+      {
+        "src": "/img/screenshot-5-rain.webp",
+        "alt": "Suara hujan untuk tidur di app white noise DRMN",
+        "caption_title": "Suara hujan.",
+        "caption_text": "Loop hujan tanpa jeda untuk tertidur dan tetap terlelap."
+      },
+      {
+        "src": "/img/screenshot-6-fade.webp",
+        "alt": "Pengaturan fade-out bertahap di app suara tidur DRMN",
+        "caption_title": "Fade bertahap.",
+        "caption_text": "Suara memudar begitu lembut sehingga akhirnya tidak membangunkanmu."
+      },
+      {
+        "src": "/img/screenshot-7-timer.webp",
+        "alt": "Timer tidur hingga 10 jam di app DRMN",
+        "caption_title": "Timer tidur.",
+        "caption_text": "Atur dalam menit atau hingga 10 jam — pemutaran berhenti sendiri."
+      },
+      {
+        "src": "/img/screenshot-1-cover.webp",
+        "alt": "Layar sampul app DRMN: tidur lebih cepat malam ini",
+        "caption_title": "Satu ketukan menuju tidur.",
+        "caption_text": "Buka, tekan play, letakkan ponselmu."
+      }
+    ]
+  },
+  "how_it_works": {
+    "kicker": "Cara kerja",
+    "title": "Dari “tidak bisa tidur” sampai terlelap dalam empat ketukan",
+    "intro": "Suara yang stabil menutupi bunyi mendadak yang membangunkanmu — pintu, lalu lintas, dengkuran. Inilah seluruh rutinitasnya.",
+    "steps": [
+      {
+        "title": "Pilih suara",
+        "description": "Pilih white, brown, atau pink noise, hujan, ombak, kipas angin, atau suasana alam dari pustaka."
+      },
+      {
+        "title": "Buat mix-mu",
+        "description": "Tumpuk track di mixer — hujan di atas brown noise, petir di bawah ombak laut — dengan volume terpisah per track."
+      },
+      {
+        "title": "Atur timer",
+        "description": "Pilih durasi hingga 10 jam. Suara memudar perlahan, jadi berhentinya tidak mengagetkanmu sampai terbangun."
+      },
+      {
+        "title": "Tekan play dan tidur",
+        "description": "Kunci layar dan letakkan ponsel. Suara terus diputar sepanjang malam — bahkan saat offline."
+      }
+    ]
+  },
+  "guides": {
+    "kicker": "Panduan",
+    "title": "Panduan suara tidur untuk masalah nyata",
+    "intro": "Cara memakai suara untuk tidur lebih cepat, meredam dengkuran, menenangkan bayi, dan lainnya — lengkap dengan langkah tepat di DRMN (dalam bahasa Inggris).",
+    "read_label": "Baca panduan →",
+    "hub_label": "Semua panduan suara tidur →"
+  },
+  "faq_section": {
+    "kicker": "FAQ",
+    "intro": "Jawaban singkat di sini — panduan lengkap tinggal satu klik."
   }
 }

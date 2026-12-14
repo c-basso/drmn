@@ -282,7 +282,8 @@
     "cta_text": "Lataa DRMN ilmaiseksi",
     "cta_url": "https://apps.apple.com/app/id6746480683",
     "cta_aria_label": "Lataa DRMN ilmaiseksi App Storesta",
-    "cta_img_alt": "Lataa DRMN App Storesta"
+    "cta_img_alt": "Lataa DRMN App Storesta",
+    "kicker": "Hanki sovellus"
   },
   "footer": {
     "copyright": "© 2025 DRMN. Kaikki oikeudet pidätetään.",
@@ -296,7 +297,10 @@
     "about_link": "Tietoa",
     "about_url": "/about.html",
     "last_updated_label": "Viimeksi päivitetty:",
-    "language_label": "Kieli"
+    "language_label": "Kieli",
+    "blurb": "DRMN on Vladimir Ivakhnenkon tekemä valkoisen kohinan ja unen äänten sovellus iPhonelle. Ilmainen ladata, toimii offline-tilassa, saatavilla 31 kielellä.",
+    "guides_heading": "Oppaat",
+    "download_link": "Lataa App Storesta"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -402,7 +406,8 @@
           "@type": "ImageObject",
           "url": "https://drmn.xyz/img/logo.webp",
           "width": 176,
-          "height": 176
+          "height": 176,
+          "caption": "DRMN-unen äänisovelluksen esikatselu"
         },
         "url": "https://drmn.xyz/fi/",
         "author": {
@@ -419,7 +424,15 @@
         "dateModified": "2025-01-15",
         "softwareVersion": "1.10.2",
         "fileSize": "37.4MB",
-        "softwareRequirements": "Vaatii iOS 17.1:n tai uudemman"
+        "softwareRequirements": "Vaatii iOS 17.1:n tai uudemman",
+        "featureList": [
+          "Valkoinen, ruskea, vaaleanpunainen ja vihreä kohina",
+          "Sateen, meren, ukkosen ja luonnon äänet uneen",
+          "Tuulettimen, hiustenkuivaajan ja pölynimurin äänet vauvan uneen",
+          "Äänimikseri useiden raitojen yhdistämiseen",
+          "Uniajastin jopa 10 tuntia, ääni hiljenee vähitellen",
+          "Toisto offline-tilassa"
+        ]
       },
       "organization": {
         "@context": "https://schema.org",
@@ -458,27 +471,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "Pick a sound",
-            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
+            "name": "Valitse ääni",
+            "text": "Valitse kirjastosta valkoinen, ruskea tai vaaleanpunainen kohina, sade, meri, tuuletin tai luonnon äänimaisema.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Mix your soundscape",
-            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
+            "name": "Mixaa oma äänimaisemasi",
+            "text": "Yhdistä raitoja mikserissä — sadetta ruskean kohinan päälle, ukkosta meren aaltojen alle — ja säädä jokaisen raidan voimakkuutta erikseen."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "Set the timer",
-            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
+            "name": "Aseta ajastin",
+            "text": "Valitse mikä tahansa aika 10 tuntiin asti. Ääni hiljenee vähitellen, joten loppuminen ei säpsäytä sinua hereille."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "Press play and sleep",
-            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
+            "name": "Paina play ja nuku",
+            "text": "Lukitse näyttö ja laske puhelin kädestäsi. Äänet soivat koko yön — myös offline-tilassa."
           }
         ]
       }
@@ -503,5 +516,133 @@
     "developer_label": "Kehittäjä App Storessa",
     "about_page_url": "/about.html",
     "about_page_label": "Tietosivu"
+  },
+  "blog_promo": {
+    "title": "Uni- ja keskittymisoppaat",
+    "intro": "Tutkimukseen pohjautuvia artikkeleita valkoisesta kohinasta, sateen äänistä ja äänimaskauksesta — avuksi oikean äänen valintaan uneen ja keskittymiseen (englanniksi).",
+    "all_link_text": "Selaa kaikkia artikkeleita"
+  },
+  "nav": {
+    "home_url": "/fi/",
+    "screenshots": "Kuvakaappaukset",
+    "how_it_works": "Näin se toimii",
+    "guides": "Oppaat",
+    "faq": "UKK",
+    "download": "Lataa"
+  },
+  "hero": {
+    "kicker": "Valkoinen kohina · Unen äänet · Äänilaitesovellus",
+    "secondary_cta": "Katso, miten se toimii →",
+    "note": "Ilmainen ladata · iPhone, iOS 17.1+ · Terveys ja kuntoilu",
+    "screenshot_alt": "DRMN-kohinasovelluksen aloitusnäyttö iPhonessa, tekstinä Fall Asleep Faster Tonight"
+  },
+  "facts": {
+    "aria_label": "DRMN lukuina",
+    "items": [
+      {
+        "stat": "10 h",
+        "description": "uniajastimen enimmäisaika, ääni hiljenee vähitellen"
+      },
+      {
+        "stat": "Offline",
+        "description": "lataa äänet ja kuuntele ilman yhteyttä"
+      },
+      {
+        "stat": "Mikseri",
+        "description": "yhdistä sade, kohina ja tuuletin yhdeksi äänimixiksi"
+      },
+      {
+        "stat": "31",
+        "description": "kieltä, joilla sovellus on saatavilla"
+      }
+    ]
+  },
+  "download": {
+    "kicker": "Lataa",
+    "title": "Unen äänisovellus 50 dollarin yöpöytälaitteen tilalle",
+    "description": "DRMN korvaa erillisen kohinalaitteen puhelimella, joka on jo yöpöydälläsi. Sen lataaminen on ilmaista, se soi läpi yön näyttö lukittuna ja estää äkillisiä ääniä — liikennettä, ovia, kuorsausta — herättämästä sinua."
+  },
+  "screenshots": {
+    "kicker": "Kuvakaappaukset",
+    "title": "Jokainen näkymä on tehty nukkumaanmenoa varten",
+    "intro": "Tumma käyttöliittymä, isot säätimet, ei siristelyä, kun valot on sammutettu.",
+    "items": [
+      {
+        "src": "/img/screenshot-2-sounds.webp",
+        "alt": "DRMN:n unen äänten kirjasto: valkoinen kohina, sade, meri ja luonnon äänet",
+        "caption_title": "Äänikirjasto.",
+        "caption_text": "Valkoinen, ruskea ja vaaleanpunainen kohina, sade, meri, ukkonen ja luonnon äänimaisemat."
+      },
+      {
+        "src": "/img/screenshot-3-mix.webp",
+        "alt": "DRMN:n äänimikseri yhdistää useita unen ääniä yhdeksi äänimaisemaksi",
+        "caption_title": "Äänimikseri.",
+        "caption_text": "Yhdistä useita raitoja ja säädä kunkin voimakkuutta erikseen."
+      },
+      {
+        "src": "/img/screenshot-4-fan.webp",
+        "alt": "Tuulettimen ääni uneen DRMN-sovelluksessa",
+        "caption_title": "Tuulettimen ääni.",
+        "caption_text": "Tasainen tuulettimen humina, johon kevytuniset luottavat — ilman tuuletinta."
+      },
+      {
+        "src": "/img/screenshot-5-rain.webp",
+        "alt": "Sateen äänet nukkumiseen DRMN-kohinasovelluksessa",
+        "caption_title": "Sateen äänet.",
+        "caption_text": "Saumattomat sadesilmukat nukahtamiseen ja unessa pysymiseen."
+      },
+      {
+        "src": "/img/screenshot-6-fade.webp",
+        "alt": "Asteittaisen häivytyksen asetus DRMN-unen äänisovelluksessa",
+        "caption_title": "Asteittainen häivytys.",
+        "caption_text": "Ääni hiljenee niin pehmeästi, ettei loppu herätä."
+      },
+      {
+        "src": "/img/screenshot-7-timer.webp",
+        "alt": "Jopa 10 tunnin uniajastin DRMN-sovelluksessa",
+        "caption_title": "Uniajastin.",
+        "caption_text": "Aseta minuutteja tai jopa 10 tuntia — toisto loppuu itsestään."
+      },
+      {
+        "src": "/img/screenshot-1-cover.webp",
+        "alt": "DRMN-sovelluksen aloitusnäyttö: nukahda nopeammin tänä yönä",
+        "caption_title": "Yksi napautus uneen.",
+        "caption_text": "Avaa, paina play ja laske puhelin kädestäsi."
+      }
+    ]
+  },
+  "how_it_works": {
+    "kicker": "Näin se toimii",
+    "title": "”En saa unta” vaihtuu uneen neljällä napautuksella",
+    "intro": "Tasainen ääni peittää äkilliset äänet, jotka herättävät — ovet, liikenteen, kuorsauksen. Tässä koko rutiini.",
+    "steps": [
+      {
+        "title": "Valitse ääni",
+        "description": "Valitse kirjastosta valkoinen, ruskea tai vaaleanpunainen kohina, sade, meri, tuuletin tai luonnon äänimaisema."
+      },
+      {
+        "title": "Mixaa oma äänimaisemasi",
+        "description": "Yhdistä raitoja mikserissä — sadetta ruskean kohinan päälle, ukkosta meren aaltojen alle — ja säädä jokaisen raidan voimakkuutta erikseen."
+      },
+      {
+        "title": "Aseta ajastin",
+        "description": "Valitse mikä tahansa aika 10 tuntiin asti. Ääni hiljenee vähitellen, joten loppuminen ei säpsäytä sinua hereille."
+      },
+      {
+        "title": "Paina play ja nuku",
+        "description": "Lukitse näyttö ja laske puhelin kädestäsi. Äänet soivat koko yön — myös offline-tilassa."
+      }
+    ]
+  },
+  "guides": {
+    "kicker": "Oppaat",
+    "title": "Unen äänten oppaat todellisiin ongelmiin",
+    "intro": "Näin käytät ääntä nukahtaaksesi nopeammin, peittääksesi kuorsauksen, rauhoittaaksesi vauvan ja paljon muuta — tarkat vaiheet DRMN:ssä (englanniksi).",
+    "read_label": "Lue opas →",
+    "hub_label": "Kaikki unen äänten oppaat →"
+  },
+  "faq_section": {
+    "kicker": "UKK",
+    "intro": "Lyhyet vastaukset täällä — kattavat oppaat yhden napsautuksen päässä."
   }
 }

@@ -282,7 +282,8 @@
     "cta_text": "DRMNを無料ダウンロード",
     "cta_url": "https://apps.apple.com/app/id6746480683",
     "cta_aria_label": "App StoreからDRMNを無料ダウンロード",
-    "cta_img_alt": "App StoreでDRMNをダウンロード"
+    "cta_img_alt": "App StoreでDRMNをダウンロード",
+    "kicker": "アプリを入手"
   },
   "footer": {
     "copyright": "© 2025 DRMN. All rights reserved.",
@@ -296,7 +297,10 @@
     "about_link": "アプリについて",
     "about_url": "/about.html",
     "last_updated_label": "最終更新:",
-    "language_label": "言語"
+    "language_label": "言語",
+    "blurb": "DRMNは、Vladimir Ivakhnenkoが開発したiPhone向けのホワイトノイズ・睡眠サウンドアプリです。無料でダウンロードでき、オフラインでも使え、31言語に対応しています。",
+    "guides_heading": "ガイド",
+    "download_link": "App Storeでダウンロード"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -402,7 +406,8 @@
           "@type": "ImageObject",
           "url": "https://drmn.xyz/img/logo.webp",
           "width": 176,
-          "height": 176
+          "height": 176,
+          "caption": "睡眠サウンドアプリDRMNのプレビュー"
         },
         "url": "https://drmn.xyz/ja/",
         "author": {
@@ -419,7 +424,15 @@
         "dateModified": "2025-01-15",
         "softwareVersion": "1.10.2",
         "fileSize": "37.4MB",
-        "softwareRequirements": "iOS 17.1以降"
+        "softwareRequirements": "iOS 17.1以降",
+        "featureList": [
+          "ホワイトノイズ、ブラウンノイズ、ピンクノイズ、グリーンノイズ",
+          "雨音、波の音、雷雨、自然音の睡眠サウンド",
+          "赤ちゃんの寝かしつけ用の扇風機・ドライヤー・掃除機の音",
+          "複数のトラックを重ねられるサウンドミキサー",
+          "最大10時間の睡眠タイマー（徐々にフェードアウト）",
+          "オフライン再生"
+        ]
       },
       "organization": {
         "@context": "https://schema.org",
@@ -458,27 +471,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "Pick a sound",
-            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
+            "name": "サウンドを選ぶ",
+            "text": "ライブラリからホワイト・ブラウン・ピンクノイズ、雨音、波の音、扇風機、自然の環境音を選びます。",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Mix your soundscape",
-            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
+            "name": "自分のミックスを作る",
+            "text": "ミキサーでトラックを重ねます。ブラウンノイズに雨音を、波の音に雷を。音量はトラックごとに調整できます。"
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "Set the timer",
-            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
+            "name": "タイマーを設定する",
+            "text": "最大10時間まで好きな長さに。音はゆっくりフェードアウトするので、止まるときに驚いて目が覚めることはありません。"
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "Press play and sleep",
-            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
+            "name": "再生して眠る",
+            "text": "画面をロックしてiPhoneを置きます。サウンドは一晩中、オフラインでも再生されます。"
           }
         ]
       }
@@ -503,5 +516,133 @@
     "developer_label": "App Storeの開発者",
     "about_page_url": "/about.html",
     "about_page_label": "詳細ページ"
+  },
+  "blog_promo": {
+    "title": "睡眠と集中のガイド",
+    "intro": "ホワイトノイズ、雨音、サウンドマスキングについて、科学的な知見にもとづいて解説した記事です。睡眠や集中に合った音選びに役立ちます（英語）。",
+    "all_link_text": "すべての記事を見る"
+  },
+  "nav": {
+    "home_url": "/ja/",
+    "screenshots": "スクリーンショット",
+    "how_it_works": "使い方",
+    "guides": "ガイド",
+    "faq": "よくある質問",
+    "download": "ダウンロード"
+  },
+  "hero": {
+    "kicker": "ホワイトノイズ · 睡眠サウンド · サウンドマシンアプリ",
+    "secondary_cta": "使い方を見る →",
+    "note": "無料ダウンロード · iPhone、iOS 17.1以降 · ヘルスケア／フィットネス",
+    "screenshot_alt": "iPhoneに表示されたホワイトノイズアプリDRMNのホーム画面（Fall Asleep Faster Tonightの文字）"
+  },
+  "facts": {
+    "aria_label": "数字で見るDRMN",
+    "items": [
+      {
+        "stat": "10時間",
+        "description": "徐々にフェードアウトする睡眠タイマーの最大時間"
+      },
+      {
+        "stat": "オフライン",
+        "description": "サウンドをダウンロードして通信なしで再生"
+      },
+      {
+        "stat": "ミキサー",
+        "description": "雨音・ノイズ・扇風機の音をひとつにミックス"
+      },
+      {
+        "stat": "31",
+        "description": "アプリの対応言語数"
+      }
+    ]
+  },
+  "download": {
+    "kicker": "ダウンロード",
+    "title": "50ドルの枕元の機械の代わりに、睡眠サウンドアプリを",
+    "description": "DRMNなら、ナイトテーブルに置いてあるiPhoneが専用のホワイトノイズマシンの代わりになります。無料でダウンロードでき、画面をロックしたまま一晩中再生し、車の音やドアの音、いびきなどの急な物音で目が覚めるのを防ぎます。"
+  },
+  "screenshots": {
+    "kicker": "スクリーンショット",
+    "title": "すべての画面を、寝る前のために",
+    "intro": "暗いインターフェースと大きなボタン。明かりを消したあとも目を凝らす必要はありません。",
+    "items": [
+      {
+        "src": "/img/screenshot-2-sounds.webp",
+        "alt": "ホワイトノイズ、雨音、波の音、自然音が並ぶDRMNの睡眠サウンドライブラリ",
+        "caption_title": "サウンドライブラリ。",
+        "caption_text": "ホワイト・ブラウン・ピンクノイズ、雨音、波の音、雷、自然の環境音。"
+      },
+      {
+        "src": "/img/screenshot-3-mix.webp",
+        "alt": "複数の睡眠サウンドを重ねるDRMNのサウンドミキサー",
+        "caption_title": "サウンドミキサー。",
+        "caption_text": "複数のトラックを個別の音量で重ねて、自分だけのサウンドを作れます。"
+      },
+      {
+        "src": "/img/screenshot-4-fan.webp",
+        "alt": "DRMNアプリで再生中の睡眠用の扇風機の音",
+        "caption_title": "扇風機の音。",
+        "caption_text": "眠りの浅い人が頼りにする一定の扇風機の音を、扇風機なしで。"
+      },
+      {
+        "src": "/img/screenshot-5-rain.webp",
+        "alt": "ホワイトノイズアプリDRMNの睡眠用の雨音",
+        "caption_title": "雨音。",
+        "caption_text": "途切れずにループする雨音で、寝つきも眠りの持続も。"
+      },
+      {
+        "src": "/img/screenshot-6-fade.webp",
+        "alt": "睡眠サウンドアプリDRMNのフェードアウト設定",
+        "caption_title": "ゆるやかなフェード。",
+        "caption_text": "音がとても穏やかに小さくなるので、終わりで目が覚めません。"
+      },
+      {
+        "src": "/img/screenshot-7-timer.webp",
+        "alt": "DRMNアプリの最大10時間の睡眠タイマー",
+        "caption_title": "睡眠タイマー。",
+        "caption_text": "分単位から最大10時間まで設定でき、再生は自動で止まります。"
+      },
+      {
+        "src": "/img/screenshot-1-cover.webp",
+        "alt": "DRMNアプリのカバー画面：今夜はもっと早く眠る",
+        "caption_title": "ワンタップで眠りへ。",
+        "caption_text": "開いて、再生を押して、iPhoneを置くだけ。"
+      }
+    ]
+  },
+  "how_it_works": {
+    "kicker": "使い方",
+    "title": "「眠れない」から眠りまで、4回のタップで",
+    "intro": "一定の音が、目を覚まさせる急な物音（ドア、車、いびき）を覆い隠します。手順はこれだけです。",
+    "steps": [
+      {
+        "title": "サウンドを選ぶ",
+        "description": "ライブラリからホワイト・ブラウン・ピンクノイズ、雨音、波の音、扇風機、自然の環境音を選びます。"
+      },
+      {
+        "title": "自分のミックスを作る",
+        "description": "ミキサーでトラックを重ねます。ブラウンノイズに雨音を、波の音に雷を。音量はトラックごとに調整できます。"
+      },
+      {
+        "title": "タイマーを設定する",
+        "description": "最大10時間まで好きな長さに。音はゆっくりフェードアウトするので、止まるときに驚いて目が覚めることはありません。"
+      },
+      {
+        "title": "再生して眠る",
+        "description": "画面をロックしてiPhoneを置きます。サウンドは一晩中、オフラインでも再生されます。"
+      }
+    ]
+  },
+  "guides": {
+    "kicker": "ガイド",
+    "title": "実際の悩みに答える睡眠サウンドガイド",
+    "intro": "音を使って早く眠る方法、いびきを紛らわす方法、赤ちゃんを落ち着かせる方法など。DRMNでの具体的な手順つきです（英語）。",
+    "read_label": "ガイドを読む →",
+    "hub_label": "睡眠サウンドガイドをすべて見る →"
+  },
+  "faq_section": {
+    "kicker": "よくある質問",
+    "intro": "ここでは短く回答しています。詳しいガイドはワンクリックで。"
   }
 }

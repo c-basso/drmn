@@ -282,7 +282,8 @@
     "cta_text": "Pobierz DRMN za darmo",
     "cta_url": "https://apps.apple.com/app/id6746480683",
     "cta_aria_label": "Pobierz DRMN za darmo z App Store",
-    "cta_img_alt": "Pobierz DRMN w App Store"
+    "cta_img_alt": "Pobierz DRMN w App Store",
+    "kicker": "Pobierz aplikację"
   },
   "footer": {
     "copyright": "© 2025 DRMN. Wszelkie prawa zastrzeżone.",
@@ -296,7 +297,10 @@
     "about_link": "O aplikacji",
     "about_url": "/about.html",
     "last_updated_label": "Ostatnia aktualizacja:",
-    "language_label": "Język"
+    "language_label": "Język",
+    "blurb": "DRMN to aplikacja z białym szumem i dźwiękami do snu na iPhone'a, stworzona przez Vladimira Ivakhnenko. Darmowa do pobrania, działa offline, dostępna w 31 językach.",
+    "guides_heading": "Poradniki",
+    "download_link": "Pobierz z App Store"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -402,7 +406,8 @@
           "@type": "ImageObject",
           "url": "https://drmn.xyz/img/logo.webp",
           "width": 176,
-          "height": 176
+          "height": 176,
+          "caption": "Podgląd aplikacji z dźwiękami do snu DRMN"
         },
         "url": "https://drmn.xyz/pl/",
         "author": {
@@ -419,7 +424,15 @@
         "dateModified": "2025-01-15",
         "softwareVersion": "1.10.2",
         "fileSize": "37.4MB",
-        "softwareRequirements": "Wymaga iOS 17.1 lub nowszego"
+        "softwareRequirements": "Wymaga iOS 17.1 lub nowszego",
+        "featureList": [
+          "Biały, brązowy, różowy i zielony szum",
+          "Odgłosy deszczu, morza, burzy i natury do snu",
+          "Dźwięki wentylatora, suszarki i odkurzacza dla snu niemowlęcia",
+          "Mikser do nakładania kilku ścieżek",
+          "Timer snu do 10 godzin ze stopniowym wyciszaniem",
+          "Odtwarzanie offline"
+        ]
       },
       "organization": {
         "@context": "https://schema.org",
@@ -458,27 +471,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "Pick a sound",
-            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
+            "name": "Wybierz dźwięk",
+            "text": "Wybierz z biblioteki biały, brązowy lub różowy szum, deszcz, morze, wentylator albo odgłosy natury.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Mix your soundscape",
-            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
+            "name": "Stwórz swój miks",
+            "text": "Nakładaj ścieżki w mikserze — deszcz na brązowy szum, grzmoty pod falami morza — z osobną głośnością dla każdej."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "Set the timer",
-            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
+            "name": "Ustaw timer",
+            "text": "Wybierz dowolny czas do 10 godzin. Dźwięk cichnie stopniowo, więc jego koniec nigdy Cię nie wybudzi."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "Press play and sleep",
-            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
+            "name": "Naciśnij play i śpij",
+            "text": "Zablokuj ekran i odłóż telefon. Dźwięki grają całą noc — nawet offline."
           }
         ]
       }
@@ -503,5 +516,133 @@
     "developer_label": "Deweloper w App Store",
     "about_page_url": "/about.html",
     "about_page_label": "Strona o aplikacji"
+  },
+  "blog_promo": {
+    "title": "Poradniki o śnie i skupieniu",
+    "intro": "Artykuły oparte na badaniach o białym szumie, odgłosach deszczu i maskowaniu dźwięku — pomogą Ci wybrać właściwe audio do snu i koncentracji (po angielsku).",
+    "all_link_text": "Zobacz wszystkie artykuły"
+  },
+  "nav": {
+    "home_url": "/pl/",
+    "screenshots": "Zrzuty ekranu",
+    "how_it_works": "Jak to działa",
+    "guides": "Poradniki",
+    "faq": "FAQ",
+    "download": "Pobierz"
+  },
+  "hero": {
+    "kicker": "Biały szum · Dźwięki do snu · Maszyna do snu",
+    "secondary_cta": "Zobacz, jak to działa →",
+    "note": "Darmowa do pobrania · iPhone, iOS 17.1+ · Zdrowie i fitness",
+    "screenshot_alt": "Ekran główny aplikacji z białym szumem DRMN na iPhonie z napisem Fall Asleep Faster Tonight"
+  },
+  "facts": {
+    "aria_label": "DRMN w liczbach",
+    "items": [
+      {
+        "stat": "10 h",
+        "description": "maksymalny timer snu ze stopniowym wyciszaniem"
+      },
+      {
+        "stat": "Offline",
+        "description": "pobierz dźwięki i słuchaj bez internetu"
+      },
+      {
+        "stat": "Mikser",
+        "description": "połącz deszcz, szum i wentylator w jeden miks"
+      },
+      {
+        "stat": "31",
+        "description": "języków, w których dostępna jest aplikacja"
+      }
+    ]
+  },
+  "download": {
+    "kicker": "Pobierz",
+    "title": "Aplikacja z dźwiękami do snu zamiast urządzenia za 50 dolarów",
+    "description": "DRMN zastępuje osobne urządzenie z białym szumem telefonem, który i tak leży na Twojej szafce nocnej. Jest darmowa do pobrania, gra przez całą noc przy zablokowanym ekranie i nie pozwala, by nagłe dźwięki — ruch uliczny, drzwi, chrapanie — Cię budziły."
+  },
+  "screenshots": {
+    "kicker": "Zrzuty ekranu",
+    "title": "Każdy ekran zaprojektowano z myślą o porze snu",
+    "intro": "Ciemny interfejs, duże przyciski, nic, przy czym trzeba mrużyć oczy po zgaszeniu światła.",
+    "items": [
+      {
+        "src": "/img/screenshot-2-sounds.webp",
+        "alt": "Biblioteka dźwięków do snu w DRMN: biały szum, deszcz, morze i natura",
+        "caption_title": "Biblioteka dźwięków.",
+        "caption_text": "Biały, brązowy i różowy szum, deszcz, morze, grzmoty i odgłosy natury."
+      },
+      {
+        "src": "/img/screenshot-3-mix.webp",
+        "alt": "Mikser DRMN nakłada kilka dźwięków do snu w jeden pejzaż dźwiękowy",
+        "caption_title": "Mikser dźwięków.",
+        "caption_text": "Nakładaj kilka ścieżek z osobną głośnością i twórz własny pejzaż dźwiękowy."
+      },
+      {
+        "src": "/img/screenshot-4-fan.webp",
+        "alt": "Dźwięk wentylatora do snu w aplikacji DRMN",
+        "caption_title": "Dźwięk wentylatora.",
+        "caption_text": "Równy szum wentylatora, na którym polegają osoby z płytkim snem — bez włączonego wentylatora."
+      },
+      {
+        "src": "/img/screenshot-5-rain.webp",
+        "alt": "Odgłosy deszczu do snu w aplikacji z białym szumem DRMN",
+        "caption_title": "Odgłosy deszczu.",
+        "caption_text": "Deszcz zapętlony bez przerw — do zasypiania i spokojnego snu."
+      },
+      {
+        "src": "/img/screenshot-6-fade.webp",
+        "alt": "Ustawienie stopniowego wyciszania w aplikacji DRMN",
+        "caption_title": "Stopniowe wyciszanie.",
+        "caption_text": "Dźwięk cichnie tak łagodnie, że koniec nigdy Cię nie budzi."
+      },
+      {
+        "src": "/img/screenshot-7-timer.webp",
+        "alt": "Timer snu do 10 godzin w aplikacji DRMN",
+        "caption_title": "Timer snu.",
+        "caption_text": "Ustaw minuty lub do 10 godzin — odtwarzanie zatrzyma się samo."
+      },
+      {
+        "src": "/img/screenshot-1-cover.webp",
+        "alt": "Ekran startowy aplikacji DRMN: zaśnij szybciej dziś wieczorem",
+        "caption_title": "Jedno dotknięcie do snu.",
+        "caption_text": "Otwórz, naciśnij play i odłóż telefon."
+      }
+    ]
+  },
+  "how_it_works": {
+    "kicker": "Jak to działa",
+    "title": "Od „nie mogę zasnąć” do snu w czterech dotknięciach",
+    "intro": "Równy dźwięk maskuje nagłe odgłosy, które Cię budzą — drzwi, ruch uliczny, chrapanie. Oto cały rytuał.",
+    "steps": [
+      {
+        "title": "Wybierz dźwięk",
+        "description": "Wybierz z biblioteki biały, brązowy lub różowy szum, deszcz, morze, wentylator albo odgłosy natury."
+      },
+      {
+        "title": "Stwórz swój miks",
+        "description": "Nakładaj ścieżki w mikserze — deszcz na brązowy szum, grzmoty pod falami morza — z osobną głośnością dla każdej."
+      },
+      {
+        "title": "Ustaw timer",
+        "description": "Wybierz dowolny czas do 10 godzin. Dźwięk cichnie stopniowo, więc jego koniec nigdy Cię nie wybudzi."
+      },
+      {
+        "title": "Naciśnij play i śpij",
+        "description": "Zablokuj ekran i odłóż telefon. Dźwięki grają całą noc — nawet offline."
+      }
+    ]
+  },
+  "guides": {
+    "kicker": "Poradniki",
+    "title": "Poradniki o dźwiękach do snu — na prawdziwe problemy",
+    "intro": "Jak używać dźwięku, by szybciej zasypiać, zagłuszyć chrapanie, uspokoić niemowlę i nie tylko — z dokładnymi krokami w DRMN (po angielsku).",
+    "read_label": "Czytaj poradnik →",
+    "hub_label": "Wszystkie poradniki o dźwiękach do snu →"
+  },
+  "faq_section": {
+    "kicker": "FAQ",
+    "intro": "Krótkie odpowiedzi tutaj — pełne poradniki o jedno kliknięcie dalej."
   }
 }
