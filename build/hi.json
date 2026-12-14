@@ -294,7 +294,9 @@
     "fazier_badge_alt": "Fazier बैज",
     "superlaunch_badge_alt": "Super Launch पर फ़ीचर्ड",
     "about_link": "ऐप के बारे में",
-    "about_url": "/about.html"
+    "about_url": "/about.html",
+    "last_updated_label": "अंतिम अपडेट:",
+    "language_label": "भाषा"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -425,14 +427,27 @@
         "name": "DRMN",
         "url": "https://drmn.xyz/hi/",
         "logo": "https://drmn.xyz/img/logo.webp",
-        "description": "DRMN — iPhone के लिए वाइट नॉइज़ और ambient नींद की ध्वनियाँ। मिक्स, ऑफ़लाइन, नींद टाइमर। App Store पर मुफ़्त डाउनलोड।"
+        "description": "DRMN — iPhone के लिए वाइट नॉइज़ और ambient नींद की ध्वनियाँ। मिक्स, ऑफ़लाइन, नींद टाइमर। App Store पर मुफ़्त डाउनलोड।",
+        "founder": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko",
+          "url": "https://apps.apple.com/developer/id1239180595"
+        },
+        "sameAs": [
+          "https://apps.apple.com/developer/id1239180595",
+          "https://twitter.com/c__basso",
+          "https://fazier.com/launches/drmn.xyz",
+          "https://www.superlaun.ch/products/909",
+          "https://apps.apple.com/app/id6746480683"
+        ]
       },
       "website": {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "DRMN",
         "url": "https://drmn.xyz/hi/",
-        "description": "DRMN — iPhone के लिए वाइट नॉइज़ और ambient नींद की ध्वनियाँ। मिक्स, ऑफ़लाइन, नींद टाइमर। App Store पर मुफ़्त डाउनलोड।"
+        "description": "DRMN — iPhone के लिए वाइट नॉइज़ और ambient नींद की ध्वनियाँ। मिक्स, ऑफ़लाइन, नींद टाइमर। App Store पर मुफ़्त डाउनलोड।",
+        "inLanguage": "hi"
       },
       "howto": {
         "@context": "https://schema.org",
@@ -443,45 +458,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "DRMN डाउनलोड करें",
-            "text": "App Store से iPhone (iOS 17.1+) पर DRMN मुफ़्त इंस्टॉल करें। मुफ़्त संस्करण में 1 घंटे का टाइमर और बुनियादी ध्वनियाँ शामिल हैं।",
+            "name": "Pick a sound",
+            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "लाइब्रेरी देखें",
-            "text": "DRMN में वाइट और ब्राउन नॉइज़, बारिश, लहरें, आग, meditation और बच्चे की ध्वनियाँ मिलेंगी।"
+            "name": "Mix your soundscape",
+            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "ज़रूरत के हिसाब से चुनें",
-            "text": "परेशानी दबाने के लिए स्थिर ध्वनि, relax के लिए प्रकृति, बच्चे के कमरे के लिए baby sounds। चलाने से पहले सुनें।"
+            "name": "Set the timer",
+            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "ध्वनियाँ मिक्स करें (वैकल्पिक)",
-            "text": "वाइट नॉइज़ पर लहरें, या बारिश पर हल्की meditation—अपनी शाम की blend बनाएँ।"
-          },
-          {
-            "@type": "HowToStep",
-            "position": 5,
-            "name": "नींद टाइमर सेट करें",
-            "text": "अगर पूरी रात ध्वनि नहीं चाहिए तो ऑटो fade-out चालू करें। सोने के बाद volume धीरे-धीरे कम होता है।"
-          },
-          {
-            "@type": "HowToStep",
-            "position": 6,
-            "name": "चलाएँ और volume adjust करें",
-            "text": "शोर दबाने के लिए काफ़ी, पर कानों के लिए comfortable। bedside iPhone या headphones—दोनों चलते हैं।"
-          },
-          {
-            "@type": "HowToStep",
-            "position": 7,
-            "name": "ऑफ़लाइन के लिए डाउनलोड करें",
-            "text": "favorites locally save करें—यात्रा में या कमज़ोर Wi‑Fi वाले बेडरूम में useful।"
+            "name": "Press play and sleep",
+            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
           }
         ]
       }

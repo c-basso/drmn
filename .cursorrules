@@ -12,7 +12,10 @@
 ## Project Structure
 
 - `build/template.html` - Main template file for generating HTML
-- `build/build.js` - Build script that generates HTML from template
+- `website.config.js` - Settings of the shared `website-deploy` tool: `npm run build` generates the pages with its standard generator
+- `build/partials/` - Template parts shared by the page templates (head, navigation, footer, analytics)
+- `build/guide-template.html`, `build/guides-hub-template.html`, `build/guides/*.json` - Guide pages
+- `llms` in `build/en.json` - product facts for llms.txt; `build/blog/` - Blog data and templates (the generator is in `website-deploy`)
 - `build/*.json` - Translation files for multiple languages (en, ru, de, es, fr, it, pt)
 - `index.html` - Generated file for English (do not edit directly)
 - `*/index.html` - Generated files for language-specific pages (de, es, fr, it, pt, ru) - do not edit directly

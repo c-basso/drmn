@@ -1,29 +1,24 @@
 {
   "name": "drmn",
   "scripts": {
-    "build": "node build/build.js",
-    "validate": "node build/validate/index.js",
-    "sitemap": "node build/sitemap.js",
+    "build": "website-deploy build",
+    "validate": "website-deploy validate && npm run blog:validate",
+    "sitemap": "website-deploy sitemap",
     "start": "npx http-server",
-    "site:preview": "node build/preview.js",
-    "index:now": "node build/indexnow.js",
-    "gsc": "node build/gsc-report.js",
+    "site:preview": "website-deploy preview",
+    "site:preview:local": "website-deploy preview --local",
+    "index:now": "website-deploy index:now",
+    "index:google": "website-deploy index:google",
+    "index:google:status": "website-deploy index:google --status",
+    "gsc": "website-deploy gsc",
+    "gsc:inspect": "website-deploy gsc:inspect",
     "blog:new": "node tasks/generate-blog-post.js",
     "blog:clusters": "node tasks/generate-blog-post.js --list",
     "blog:audit": "node build/validate/audit-blog-post.js",
+    "blog:validate": "node build/validate/blogValidator.js",
     "telegraph:new": "node tasks/generate-telegraph-post.js",
     "blog:refresh-images": "node tasks/refresh-duplicate-blog-images.js",
-    "push": "git add . && git commit -m 'wip' && git push origin main",
-    "deploy": "npm run build && npm run validate && npm run sitemap && npm run push"
-  },
-  "dependencies": {
-    "@openrouter/sdk": "^0.13.7",
-    "@playwright/test": "^1.59.1",
-    "cheerio": "^1.2.0",
-    "dotenv": "^17.4.2",
-    "googleapis": "^173.0.0",
-    "jsonld": "^9.0.0",
-    "sharp": "^0.34.5",
-    "unsplash-js": "^8.0.0"
+    "push": "website-deploy push",
+    "deploy": "website-deploy deploy --no-push && npm run blog:validate && website-deploy push"
   }
 }

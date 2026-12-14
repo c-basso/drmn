@@ -294,7 +294,9 @@
     "fazier_badge_alt": "Odznak Fazier",
     "superlaunch_badge_alt": "Doporučeno na Super Launch",
     "about_link": "O aplikaci",
-    "about_url": "/about.html"
+    "about_url": "/about.html",
+    "last_updated_label": "Poslední aktualizace:",
+    "language_label": "Jazyk"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -425,14 +427,27 @@
         "name": "DRMN",
         "url": "https://drmn.xyz/cs/",
         "logo": "https://drmn.xyz/img/logo.webp",
-        "description": "DRMN — bílý šum a ambientní zvuky na spaní pro iPhone. Mix, offline, časovač spánku. Bezplatné stažení v App Store."
+        "description": "DRMN — bílý šum a ambientní zvuky na spaní pro iPhone. Mix, offline, časovač spánku. Bezplatné stažení v App Store.",
+        "founder": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko",
+          "url": "https://apps.apple.com/developer/id1239180595"
+        },
+        "sameAs": [
+          "https://apps.apple.com/developer/id1239180595",
+          "https://twitter.com/c__basso",
+          "https://fazier.com/launches/drmn.xyz",
+          "https://www.superlaun.ch/products/909",
+          "https://apps.apple.com/app/id6746480683"
+        ]
       },
       "website": {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "DRMN",
         "url": "https://drmn.xyz/cs/",
-        "description": "DRMN — bílý šum a ambientní zvuky na spaní pro iPhone. Mix, offline, časovač spánku. Bezplatné stažení v App Store."
+        "description": "DRMN — bílý šum a ambientní zvuky na spaní pro iPhone. Mix, offline, časovač spánku. Bezplatné stažení v App Store.",
+        "inLanguage": "cs"
       },
       "howto": {
         "@context": "https://schema.org",
@@ -443,45 +458,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "Stáhněte DRMN",
-            "text": "Nainstalujte DRMN zdarma z App Store na iPhone (iOS 17.1+). Bezplatná verze obsahuje hodinový časovač a základní zvuky.",
+            "name": "Pick a sound",
+            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Prohlédněte knihovnu",
-            "text": "V DRMN najdete bílý a hnědý šum, déšť, vlny, oheň, meditaci a zvuky pro miminko."
+            "name": "Mix your soundscape",
+            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "Vyberte podle potřeby",
-            "text": "Stálý zvuk na maskování rušení, příroda na relaxaci, zvuky pro miminko do dětského pokoje. Poslechněte si je před přehráním."
+            "name": "Set the timer",
+            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "Mixujte zvuky (volitelné)",
-            "text": "Překryjte bílý šum vlnami nebo déšť jemnou meditací—vytvořte si večerní směs."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 5,
-            "name": "Nastavte časovač spánku",
-            "text": "Zapněte automatické ztlumení, pokud nechcete zvuk celou noc. Po usnutí se postupně ztiší."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 6,
-            "name": "Přehrávejte a upravte hlasitost",
-            "text": "Dostatečně hlasitě na maskování hluku, ale pohodlně pro uši. iPhone u postele nebo sluchátka—obojí funguje."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 7,
-            "name": "Stáhněte pro offline",
-            "text": "Uložte oblíbené lokálně—užitečné na cestách nebo se slabým Wi‑Fi v ložnici."
+            "name": "Press play and sleep",
+            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
           }
         ]
       }

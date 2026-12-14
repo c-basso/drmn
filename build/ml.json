@@ -294,7 +294,9 @@
     "fazier_badge_alt": "Fazier ബാഡ്ജ്",
     "superlaunch_badge_alt": "Super Launch-ൽ പ്രദർശിപ്പിച്ച",
     "about_link": "ആപ്പിനെ കുറിച്ച്",
-    "about_url": "/about.html"
+    "about_url": "/about.html",
+    "last_updated_label": "അവസാനം അപ്‌ഡേറ്റ് ചെയ്തത്:",
+    "language_label": "ഭാഷ"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -425,14 +427,27 @@
         "name": "DRMN",
         "url": "https://drmn.xyz/ml/",
         "logo": "https://drmn.xyz/img/logo.webp",
-        "description": "DRMN — iPhone-നുള്ള വൈറ്റ് നോയിസ് & ambient ഉറക്ക ശബ്ദങ്ങൾ. മിക്സ്, ഓഫ്‌ലൈൻ, ഉറക്ക ടൈമർ. App Store-ൽ സൗജന്യം ഡൗൺലോഡ്."
+        "description": "DRMN — iPhone-നുള്ള വൈറ്റ് നോയിസ് & ambient ഉറക്ക ശബ്ദങ്ങൾ. മിക്സ്, ഓഫ്‌ലൈൻ, ഉറക്ക ടൈമർ. App Store-ൽ സൗജന്യം ഡൗൺലോഡ്.",
+        "founder": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko",
+          "url": "https://apps.apple.com/developer/id1239180595"
+        },
+        "sameAs": [
+          "https://apps.apple.com/developer/id1239180595",
+          "https://twitter.com/c__basso",
+          "https://fazier.com/launches/drmn.xyz",
+          "https://www.superlaun.ch/products/909",
+          "https://apps.apple.com/app/id6746480683"
+        ]
       },
       "website": {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "DRMN",
         "url": "https://drmn.xyz/ml/",
-        "description": "DRMN — iPhone-നുള്ള വൈറ്റ് നോയിസ് & ambient ഉറക്ക ശബ്ദങ്ങൾ. മിക്സ്, ഓഫ്‌ലൈൻ, ഉറക്ക ടൈമർ. App Store-ൽ സൗജന്യം ഡൗൺലോഡ്."
+        "description": "DRMN — iPhone-നുള്ള വൈറ്റ് നോയിസ് & ambient ഉറക്ക ശബ്ദങ്ങൾ. മിക്സ്, ഓഫ്‌ലൈൻ, ഉറക്ക ടൈമർ. App Store-ൽ സൗജന്യം ഡൗൺലോഡ്.",
+        "inLanguage": "ml"
       },
       "howto": {
         "@context": "https://schema.org",
@@ -443,45 +458,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "DRMN ഡൗൺലോഡ് ചെയ്യുക",
-            "text": "App Store-ൽ iPhone (iOS 17.1+)-ൽ DRMN സൗജന്യം ഇൻസ്റ്റാൾ ചെയ്യുക. സൗജന്യ പതിപ്പിൽ 1 മണിക്കൂർ ടൈമർ & അടിസ്ഥാന ശബ്ദങ്ങൾ.",
+            "name": "Pick a sound",
+            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "ലൈബ്രറി പര്യവേക്ഷണം ചെയ്യുക",
-            "text": "DRMN-ൽ വൈറ്റ് & ബ്രൗൺ നോയിസ്, മഴ, തിരമാല, തീ, ധ്യാനം & കുഞ്ഞുങ്ങളുടെ ശബ്ദങ്ങൾ കണ്ടെത്താം."
+            "name": "Mix your soundscape",
+            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "ആവശ്യാനുസരണം തിരഞ്ഞെടുക്കുക",
-            "text": "ശല്യങ്ങൾ മറയ്ക്കാൻ സ്ഥിര ശബ്ദം, ശാന്തതയ്ക്ക് പ്രകൃതി, കുഞ്ഞിന്റെ മുറിയ്ക്ക് baby sounds. പ്ലേ ചെയ്യുന്നതിന് മുമ്പ് കേൾക്കുക."
+            "name": "Set the timer",
+            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "ശബ്ദങ്ങൾ മിക്സ് ചെയ്യുക (ഐച്ഛികം)",
-            "text": "വൈറ്റ് നോയിസ് തിരമാലകളോട്, മഴ മൃദുവായ ധ്യാനത്തോട്—നിങ്ങളുടെ evening blend ഉണ്ടാക്കുക."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 5,
-            "name": "ഉറക്ക ടൈമർ സജ്ജമാക്കുക",
-            "text": "രാത്രി മുഴുവൻ ശബ്ദം വേണ്ടെങ്കിൽ ഓട്ടോ fade-out ഓൺ ചെയ്യുക. ഉറങ്ങിയ ശേഷം volume ക്രമേണ കുറയും."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 6,
-            "name": "പ്ലേ ചെയ്ത് volume adjust ചെയ്യുക",
-            "text": "ശബ്ദം മറയ്ക്കാൻ മതിയായത്, പക്ഷേ കാതിന് സുഖകരമായത്. iPhone bedside-ൽ അല്ലെങ്കിൽ headphones—രണ്ടും OK."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 7,
-            "name": "ഓഫ്‌ലൈനായി ഡൗൺലോഡ് ചെയ്യുക",
-            "text": "ഇഷ്ടപ്പെട്ടവ locally save ചെയ്യുക—യാത്രയിലോ ദുർബല Wi‑Fi ബെഡ്‌റൂമിലോ ഉപയോഗിക്കാം."
+            "name": "Press play and sleep",
+            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
           }
         ]
       }

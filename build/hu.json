@@ -294,7 +294,9 @@
     "fazier_badge_alt": "Fazier jelvény",
     "superlaunch_badge_alt": "Kiemelve a Super Launch-on",
     "about_link": "Rólunk",
-    "about_url": "/about.html"
+    "about_url": "/about.html",
+    "last_updated_label": "Utolsó frissítés:",
+    "language_label": "Nyelv"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -425,14 +427,27 @@
         "name": "DRMN",
         "url": "https://drmn.xyz/hu/",
         "logo": "https://drmn.xyz/img/logo.webp",
-        "description": "DRMN — fehér zaj és ambient alvási hangok iPhone-ra. Mix, offline, alvási időzítő. Ingyenes letöltés az App Store-ból."
+        "description": "DRMN — fehér zaj és ambient alvási hangok iPhone-ra. Mix, offline, alvási időzítő. Ingyenes letöltés az App Store-ból.",
+        "founder": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko",
+          "url": "https://apps.apple.com/developer/id1239180595"
+        },
+        "sameAs": [
+          "https://apps.apple.com/developer/id1239180595",
+          "https://twitter.com/c__basso",
+          "https://fazier.com/launches/drmn.xyz",
+          "https://www.superlaun.ch/products/909",
+          "https://apps.apple.com/app/id6746480683"
+        ]
       },
       "website": {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "DRMN",
         "url": "https://drmn.xyz/hu/",
-        "description": "DRMN — fehér zaj és ambient alvási hangok iPhone-ra. Mix, offline, alvási időzítő. Ingyenes letöltés az App Store-ból."
+        "description": "DRMN — fehér zaj és ambient alvási hangok iPhone-ra. Mix, offline, alvási időzítő. Ingyenes letöltés az App Store-ból.",
+        "inLanguage": "hu"
       },
       "howto": {
         "@context": "https://schema.org",
@@ -443,45 +458,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "Töltsd le a DRMN-t",
-            "text": "Telepítsd ingyen az App Store-ból iPhone-ra (iOS 17.1+). Az ingyenes verzió 1 órás időzítőt és alaphangokat tartalmaz.",
+            "name": "Pick a sound",
+            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Böngészd a könyvtárat",
-            "text": "A DRMN-ben fehér és barna zaj, eső, hullámok, tűz, meditáció és baba hangok találhatók."
+            "name": "Mix your soundscape",
+            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "Válassz igény szerint",
-            "text": "Állandó hang zavaró tényezők elnyomására, természet relaxációhoz, baba hangok a hálószobába. Hallgasd meg lejátszás előtt."
+            "name": "Set the timer",
+            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "Keverd a hangokat (opcionális)",
-            "text": "Rétegezd a fehér zajt hullámokra, vagy esőt lágy meditációval—készítsd el esti keverékedet."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 5,
-            "name": "Állíts be alvási időzítőt",
-            "text": "Kapcsold be az automatikus fade-outot, ha nem akarsz hangot egész éjjel. Elhalkul elaludás után."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 6,
-            "name": "Indítsd el és állítsd a hangerőt",
-            "text": "Elég hangos a zaj elnyomásához, de kényelmes a fülnek. iPhone az éjjeliszekrényen vagy fülhallgató—mindkettő működik."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 7,
-            "name": "Töltsd le offline használatra",
-            "text": "Mentsd el kedvenceidet helyileg—hasznos utazáskor vagy gyenge Wi‑Fi-nél a hálószobában."
+            "name": "Press play and sleep",
+            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
           }
         ]
       }

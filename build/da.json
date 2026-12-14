@@ -294,7 +294,9 @@
     "fazier_badge_alt": "Fazier-badge",
     "superlaunch_badge_alt": "Fremhævet på Super Launch",
     "about_link": "Om",
-    "about_url": "/about.html"
+    "about_url": "/about.html",
+    "last_updated_label": "Sidst opdateret:",
+    "language_label": "Sprog"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -425,14 +427,27 @@
         "name": "DRMN",
         "url": "https://drmn.xyz/da/",
         "logo": "https://drmn.xyz/img/logo.webp",
-        "description": "DRMN — hvid støj og ambient søvnlyde til iPhone. Mix, offline, søvntimer. Gratis download i App Store."
+        "description": "DRMN — hvid støj og ambient søvnlyde til iPhone. Mix, offline, søvntimer. Gratis download i App Store.",
+        "founder": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko",
+          "url": "https://apps.apple.com/developer/id1239180595"
+        },
+        "sameAs": [
+          "https://apps.apple.com/developer/id1239180595",
+          "https://twitter.com/c__basso",
+          "https://fazier.com/launches/drmn.xyz",
+          "https://www.superlaun.ch/products/909",
+          "https://apps.apple.com/app/id6746480683"
+        ]
       },
       "website": {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "DRMN",
         "url": "https://drmn.xyz/da/",
-        "description": "DRMN — hvid støj og ambient søvnlyde til iPhone. Mix, offline, søvntimer. Gratis download i App Store."
+        "description": "DRMN — hvid støj og ambient søvnlyde til iPhone. Mix, offline, søvntimer. Gratis download i App Store.",
+        "inLanguage": "da"
       },
       "howto": {
         "@context": "https://schema.org",
@@ -443,45 +458,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "Hent DRMN",
-            "text": "Installer DRMN gratis fra App Store på iPhone (iOS 17.1+). Gratis version inkluderer 1-times timer og grundlyde.",
+            "name": "Pick a sound",
+            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Udforsk biblioteket",
-            "text": "I DRMN finder du hvid og brun støj, regn, bølger, bål, meditation og babylyde."
+            "name": "Mix your soundscape",
+            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "Vælg efter behov",
-            "text": "Konstant lyd til at dæmpe forstyrrelser, natur til afslapning, babylyde til soveværelset. Lyt før du afspiller."
+            "name": "Set the timer",
+            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "Mix lyde (valgfrit)",
-            "text": "Læg hvid støj over bølger, eller regn med blød meditation—skab din aftenblanding."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 5,
-            "name": "Indstil søvntimer",
-            "text": "Slå automatisk fade-out til, hvis du ikke vil have lyd hele natten. Lyden dæmpes efter du falder i søvn."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 6,
-            "name": "Afspil og juster lydstyrke",
-            "text": "Højt nok til at dæmpe støj, men behageligt for ørerne. iPhone på natbordet eller hovedtelefoner—begge virker."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 7,
-            "name": "Download til offline",
-            "text": "Gem favoritter lokalt—nyttigt på rejser eller med svagt Wi‑Fi på soveværelset."
+            "name": "Press play and sleep",
+            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
           }
         ]
       }

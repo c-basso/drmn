@@ -294,7 +294,9 @@
     "fazier_badge_alt": "ป้าย Fazier",
     "superlaunch_badge_alt": "แนะนำบน Super Launch",
     "about_link": "เกี่ยวกับแอป",
-    "about_url": "/about.html"
+    "about_url": "/about.html",
+    "last_updated_label": "อัปเดตล่าสุด:",
+    "language_label": "ภาษา"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -425,14 +427,27 @@
         "name": "DRMN",
         "url": "https://drmn.xyz/th/",
         "logo": "https://drmn.xyz/img/logo.webp",
-        "description": "DRMN — ไวท์นอยส์ & เสียง ambient ช่วยนอนสำหรับ iPhone ผสมเสียง ออฟไลน์ ตัวจับเวลานอน ดาวน์โหลดฟรีบน App Store"
+        "description": "DRMN — ไวท์นอยส์ & เสียง ambient ช่วยนอนสำหรับ iPhone ผสมเสียง ออฟไลน์ ตัวจับเวลานอน ดาวน์โหลดฟรีบน App Store",
+        "founder": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko",
+          "url": "https://apps.apple.com/developer/id1239180595"
+        },
+        "sameAs": [
+          "https://apps.apple.com/developer/id1239180595",
+          "https://twitter.com/c__basso",
+          "https://fazier.com/launches/drmn.xyz",
+          "https://www.superlaun.ch/products/909",
+          "https://apps.apple.com/app/id6746480683"
+        ]
       },
       "website": {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "DRMN",
         "url": "https://drmn.xyz/th/",
-        "description": "DRMN — ไวท์นอยส์ & เสียง ambient ช่วยนอนสำหรับ iPhone ผสมเสียง ออฟไลน์ ตัวจับเวลานอน ดาวน์โหลดฟรีบน App Store"
+        "description": "DRMN — ไวท์นอยส์ & เสียง ambient ช่วยนอนสำหรับ iPhone ผสมเสียง ออฟไลน์ ตัวจับเวลานอน ดาวน์โหลดฟรีบน App Store",
+        "inLanguage": "th"
       },
       "howto": {
         "@context": "https://schema.org",
@@ -443,45 +458,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "ดาวน์โหลด DRMN",
-            "text": "ติดตั้ง DRMN ฟรีจาก App Store บน iPhone (iOS 17.1+) เวอร์ชันฟรีมีตัวจับเวลา 1 ชม. & เสียงพื้นฐาน",
+            "name": "Pick a sound",
+            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "สำรวจคลังเสียง",
-            "text": "ใน DRMN มีไวท์นอยส์ & เบราว์นนอยส์ ฝน คลื่น ไฟ สมาธิ & เสียงทารก"
+            "name": "Mix your soundscape",
+            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "เลือกตามความต้องการ",
-            "text": "เสียงสม่ำเสมอเพื่อบดบังสิ่งรบกวน ธรรมชาติเพื่อผ่อนคลาย เสียงทารกสำหรับห้องเด็ก ฟังก่อนเล่น"
+            "name": "Set the timer",
+            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "ผสมเสียง (ไม่บังคับ)",
-            "text": "ใส่ไวท์นอยส์ทับคลื่น หรือฝนกับสมาธิเบาๆ—สร้างมิกซ์ยามเย็นของคุณ"
-          },
-          {
-            "@type": "HowToStep",
-            "position": 5,
-            "name": "ตั้งตัวจับเวลานอน",
-            "text": "เปิด fade-out อัตโนมัติถ้าไม่ต้องการเสียงทั้งคืน หลังหลับเสียงจะค่อยๆ ลดลง"
-          },
-          {
-            "@type": "HowToStep",
-            "position": 6,
-            "name": "เล่น & ปรับระดับเสียง",
-            "text": "ดังพอที่จะบดบังเสียงรบกวน แต่สบายหู iPhone ข้างเตียงหรือหูฟัง—ใช้ได้ทั้งคู่"
-          },
-          {
-            "@type": "HowToStep",
-            "position": 7,
-            "name": "ดาวน์โหลดสำหรับออฟไลน์",
-            "text": "บันทึกรายการโปรดในเครื่อง—มีประโยชน์เวลาเดินทางหรือ Wi‑Fi อ่อนในห้องนอน"
+            "name": "Press play and sleep",
+            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
           }
         ]
       }

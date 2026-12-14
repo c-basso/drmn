@@ -1,0 +1,14 @@
+  <nav class="nav" aria-label="Main">
+    <div class="nav-inner">
+      <a class="brand" href="{{nav.home_url}}">
+        <img src="/img/logo-80.webp" alt="{{guides.labels.logo_alt}}" width="34" height="34" loading="eager" decoding="async">
+        {{header.app_name}}
+      </a>
+      <ul class="nav-links">
+        <li><a href="{{guides.hub_url}}"{{#if page.hub}} aria-current="page"{{/if}}>{{guides.labels.guides}}</a></li>
+        <li><a href="{{nav.home_url}}#faq">{{guides.labels.faq}}</a></li>
+        <li><a href="{{footer.blog_url}}">{{guides.labels.blog}}</a></li>
+        <li><a class="nav-cta" href="{{header.download_url}}" rel="noopener noreferrer">{{guides.labels.download}}</a></li>
+      </ul>
+    </div>
+  </nav>

@@ -294,7 +294,9 @@
     "fazier_badge_alt": "Fazierバッジ",
     "superlaunch_badge_alt": "Super Launch掲載",
     "about_link": "アプリについて",
-    "about_url": "/about.html"
+    "about_url": "/about.html",
+    "last_updated_label": "最終更新:",
+    "language_label": "言語"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -425,14 +427,27 @@
         "name": "DRMN",
         "url": "https://drmn.xyz/ja/",
         "logo": "https://drmn.xyz/img/logo.webp",
-        "description": "DRMN — iPhone向けホワイトノイズと環境音で睡眠をサポート。ミックス、オフライン、睡眠タイマー。App Storeで無料ダウンロード。"
+        "description": "DRMN — iPhone向けホワイトノイズと環境音で睡眠をサポート。ミックス、オフライン、睡眠タイマー。App Storeで無料ダウンロード。",
+        "founder": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko",
+          "url": "https://apps.apple.com/developer/id1239180595"
+        },
+        "sameAs": [
+          "https://apps.apple.com/developer/id1239180595",
+          "https://twitter.com/c__basso",
+          "https://fazier.com/launches/drmn.xyz",
+          "https://www.superlaun.ch/products/909",
+          "https://apps.apple.com/app/id6746480683"
+        ]
       },
       "website": {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "DRMN",
         "url": "https://drmn.xyz/ja/",
-        "description": "DRMN — iPhone向けホワイトノイズと環境音で睡眠をサポート。ミックス、オフライン、睡眠タイマー。App Storeで無料ダウンロード。"
+        "description": "DRMN — iPhone向けホワイトノイズと環境音で睡眠をサポート。ミックス、オフライン、睡眠タイマー。App Storeで無料ダウンロード。",
+        "inLanguage": "ja"
       },
       "howto": {
         "@context": "https://schema.org",
@@ -443,45 +458,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "DRMNをダウンロード",
-            "text": "App StoreからiPhone（iOS 17.1以降）にDRMNを無料インストール。無料版には1時間タイマーと基本サウンドが含まれます。",
+            "name": "Pick a sound",
+            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "ライブラリを見る",
-            "text": "DRMNにはホワイトノイズ、ブラウンノイズ、雨、波、焚き火、瞑想、赤ちゃん向けサウンドがあります。"
+            "name": "Mix your soundscape",
+            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "目的に合わせて選ぶ",
-            "text": "雑音を和らげる一定音、リラックス向けの自然音、寝室向けの赤ちゃんサウンドなど。再生前に試聴できます。"
+            "name": "Set the timer",
+            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "サウンドをミックス（任意）",
-            "text": "ホワイトノイズに波の音を重ねたり、雨音とやさしい瞑想音を組み合わせたり—就寝用のブレンドを作れます。"
-          },
-          {
-            "@type": "HowToStep",
-            "position": 5,
-            "name": "睡眠タイマーを設定",
-            "text": "一晩中再生したくない場合は自動フェードアウトをオンに。入眠後に音が徐々に小さくなります。"
-          },
-          {
-            "@type": "HowToStep",
-            "position": 6,
-            "name": "再生して音量を調整",
-            "text": "雑音を和らげつつ、耳に心地よい音量に。ベッドサイドのiPhoneでもイヤホンでも使えます。"
-          },
-          {
-            "@type": "HowToStep",
-            "position": 7,
-            "name": "オフライン用に保存",
-            "text": "お気に入りを端末に保存—旅行先や寝室のWi‑Fiが弱いときに便利です。"
+            "name": "Press play and sleep",
+            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
           }
         ]
       }

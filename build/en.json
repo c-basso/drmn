@@ -286,7 +286,8 @@
   "blog_promo": {
     "title": "Sleep & Focus Guides",
     "intro": "Science-backed articles on white noise, rain sounds, and sound masking—written to help you pick the right audio for sleep and concentration.",
-    "all_link_text": "Browse all articles"
+    "all_link_text": "Browse all articles",
+    "url": "/blog/"
   },
   "whats_new": {
     "title": "What's New",
@@ -333,7 +334,10 @@
     "superlaunch_badge_alt": "Featured on Super Launch",
     "blurb": "Sound Machine Deep Sleep DRMN is a white noise and sleep sounds app for iPhone by Vladimir Ivakhnenko. Free to download, works offline, available in 31 languages.",
     "guides_heading": "Guides",
-    "download_link": "Download on the App Store"
+    "download_link": "Download on the App Store",
+    "last_updated_label": "Last updated:",
+    "language_label": "Language",
+    "blog_url": "/blog/"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -366,80 +370,80 @@
       {
         "question": "What is the best white noise app for iPhone?",
         "answer": "A good white noise app needs four things: gapless looping, background playback with the screen locked, a fade-out timer, and offline support. DRMN does all four and adds a sound mixer, so you can layer white noise with rain or fan sounds.",
-        "link_url": "/guides/white-noise-app/",
-        "link_label": "Learn more"
+        "learn_more_url": "/guides/white-noise-app/",
+        "learn_more_label": "Learn more"
       },
       {
         "question": "Can a phone app replace a sleep sound machine?",
         "answer": "Yes. A sound machine app plays the same steady masking audio as a bedside device, adds mixing and fade timers most hardware lacks, travels with you, and skips the $50–$100 price tag.",
-        "link_url": "/guides/sound-machine-app/",
-        "link_label": "Learn more"
+        "learn_more_url": "/guides/sound-machine-app/",
+        "learn_more_label": "Learn more"
       },
       {
         "question": "What are the best sounds for sleep?",
         "answer": "Steady, unchanging sounds work best: white, pink, or brown noise, rain, fan hum, and ocean waves. They mask the sudden noises — doors, traffic, snoring — that actually wake you. The right one is personal, so test each for a full night.",
-        "link_url": "/guides/best-sounds-for-sleep/",
-        "link_label": "Learn more"
+        "learn_more_url": "/guides/best-sounds-for-sleep/",
+        "learn_more_label": "Learn more"
       },
       {
         "question": "How do sleep sounds help you fall asleep faster?",
         "answer": "Steady sound raises the threshold a noise needs to cross to alert your brain, and a consistent bedtime sound becomes a conditioning cue — after about a week, your brain links it to falling asleep.",
-        "link_url": "/guides/fall-asleep-fast/",
-        "link_label": "Learn more"
+        "learn_more_url": "/guides/fall-asleep-fast/",
+        "learn_more_label": "Learn more"
       },
       {
         "question": "Why do rain sounds help you sleep?",
         "answer": "Rain is natural broadband noise close to pink noise: it masks disruptions without sounding artificial, and most people find it calming. Layer it with brown noise to cover low-frequency sounds too.",
-        "link_url": "/guides/rain-sounds-for-sleeping/",
-        "link_label": "Learn more"
+        "learn_more_url": "/guides/rain-sounds-for-sleeping/",
+        "learn_more_label": "Learn more"
       },
       {
         "question": "Can sleep sounds turn off automatically with a timer?",
         "answer": "Yes — DRMN’s sleep timer runs from a few minutes up to 10 hours and ends with a gradual fade-out, so the stop never startles you awake the way a hard cutoff can.",
-        "link_url": "/blog/all-night-sleep-sounds-vs-timer/",
-        "link_label": "Learn more"
+        "learn_more_url": "/blog/all-night-sleep-sounds-vs-timer/",
+        "learn_more_label": "Learn more"
       },
       {
         "question": "Is white noise safe for babies?",
         "answer": "Yes, when kept at or below roughly 50 decibels with the phone at least 7 feet (2 meters) from the crib, per pediatric guidance. Use a timer rather than loud all-night playback, and never put the device in the crib.",
-        "link_url": "/guides/white-noise-for-babies/",
-        "link_label": "Learn more"
+        "learn_more_url": "/guides/white-noise-for-babies/",
+        "learn_more_label": "Learn more"
       },
       {
         "question": "How do I block out snoring at night?",
         "answer": "Snoring is low-frequency, so high-pitched white noise misses it. Use brown noise or fan sound — or rain layered over brown noise — set just above the snoring volume, with a long timer.",
-        "link_url": "/guides/block-out-snoring/",
-        "link_label": "Learn more"
+        "learn_more_url": "/guides/block-out-snoring/",
+        "learn_more_label": "Learn more"
       },
       {
         "question": "Can I get a fan sound for sleep without running a fan?",
         "answer": "Yes. DRMN plays a gapless fan hum with no cold air, no dust, and no fan running all night. Mix it with white noise and set a fade timer.",
-        "link_url": "/guides/fan-noise-for-sleep/",
-        "link_label": "Learn more"
+        "learn_more_url": "/guides/fan-noise-for-sleep/",
+        "learn_more_label": "Learn more"
       },
       {
         "question": "What sounds are best for deep sleep?",
         "answer": "Lower-frequency sounds — brown noise, pink noise, ocean waves — mask disruptions without harsh high frequencies, which makes them the usual picks for deep sleep support. Keep the volume at conversation level or below.",
-        "link_url": "/blog/pink-noise-for-deep-sleep/",
-        "link_label": "Learn more"
+        "learn_more_url": "/blog/pink-noise-for-deep-sleep/",
+        "learn_more_label": "Learn more"
       },
       {
         "question": "Is there a free white noise app for iPhone?",
         "answer": "Yes. DRMN is free to download on the App Store. The free tier includes a sleep timer, offline playback, sound mixing, and core sleep sounds. Premium unlocks longer sessions and additional tracks — no subscription required to try the basics.",
-        "link_url": "/guides/white-noise-app/",
-        "link_label": "Learn more"
+        "learn_more_url": "/guides/white-noise-app/",
+        "learn_more_label": "Learn more"
       },
       {
         "question": "Does DRMN work offline?",
         "answer": "Yes. After you download tracks, DRMN plays without internet. Battery optimization supports up to 10 hours of uninterrupted playback — enough for travel or all-night use.",
-        "link_url": "/guides/sound-machine-app/",
-        "link_label": "Learn more"
+        "learn_more_url": "/guides/sound-machine-app/",
+        "learn_more_label": "Learn more"
       },
       {
         "question": "Who makes DRMN?",
         "answer": "DRMN is developed by Vladimir Ivakhnenko, an independent iOS developer. The app is listed on the App Store with more than 10,000 downloads. Contact: c-basso@ya.ru.",
-        "link_url": "/about.html",
-        "link_label": "Learn more"
+        "learn_more_url": "/about.html",
+        "learn_more_label": "Learn more"
       }
     ],
     "structured_data": {
@@ -504,14 +508,27 @@
         "name": "DRMN",
         "url": "https://drmn.xyz/",
         "logo": "https://drmn.xyz/img/logo.webp",
-        "description": "DRMN — white noise and ambient sleep sounds for iPhone. Mix tracks, play offline, sleep timer included. Free download on the App Store."
+        "description": "DRMN — white noise and ambient sleep sounds for iPhone. Mix tracks, play offline, sleep timer included. Free download on the App Store.",
+        "founder": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko",
+          "url": "https://apps.apple.com/developer/id1239180595"
+        },
+        "sameAs": [
+          "https://apps.apple.com/developer/id1239180595",
+          "https://twitter.com/c__basso",
+          "https://fazier.com/launches/drmn.xyz",
+          "https://www.superlaun.ch/products/909",
+          "https://apps.apple.com/app/id6746480683"
+        ]
       },
       "website": {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "DRMN",
         "url": "https://drmn.xyz/",
-        "description": "DRMN — white noise and ambient sleep sounds for iPhone. Mix tracks, play offline, sleep timer included. Free download on the App Store."
+        "description": "DRMN — white noise and ambient sleep sounds for iPhone. Mix tracks, play offline, sleep timer included. Free download on the App Store.",
+        "inLanguage": "en"
       },
       "howto": {
         "@context": "https://schema.org",
@@ -522,45 +539,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "Download DRMN",
-            "text": "Get DRMN free from the App Store on iPhone (iOS 17.1 or later). The free tier includes a one-hour timer and core sounds.",
+            "name": "Pick a sound",
+            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Browse the sound library",
-            "text": "Open DRMN and explore white noise, brown noise, rain, ocean waves, fire, meditation tracks, and baby sleep sounds."
+            "name": "Mix your soundscape",
+            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "Choose sounds for your needs",
-            "text": "Pick steady noise to mask disruptions, nature sounds to relax, or baby sounds for nursery use. Preview any track before playing."
+            "name": "Set the timer",
+            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "Mix sounds (optional)",
-            "text": "Layer white noise with ocean waves, or rain with soft meditation audio, to build a custom bedtime blend."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 5,
-            "name": "Set a sleep timer",
-            "text": "Turn on the timer with auto-fade if you do not want audio all night. Audio tapers off after you drift off."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 6,
-            "name": "Play and adjust volume",
-            "text": "Start playback and set volume high enough to mask noise but low enough to stay comfortable. Phone on the nightstand or headphones both work."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 7,
-            "name": "Download for offline use",
-            "text": "Save favorite tracks for offline playback—useful when traveling or when your bedroom has weak Wi‑Fi."
+            "name": "Press play and sleep",
+            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
           }
         ]
       }
@@ -678,14 +677,58 @@
       }
     ]
   },
-  "guides_section": {
+  "guides": {
     "kicker": "Guides",
     "title": "Sleep sound guides, written for real problems",
     "intro": "How to use sound to fall asleep faster, block snoring, calm a baby, and more — each with exact steps in DRMN.",
-    "read_label": "Read the guide →"
+    "read_label": "Read the guide →",
+    "hub_label": "All sleep sound guides →",
+    "labels": {
+      "home": "Home",
+      "guides": "Guides",
+      "faq": "FAQ",
+      "blog": "Blog",
+      "download": "Download",
+      "privacy": "Privacy",
+      "terms": "Terms",
+      "last_updated": "Last updated",
+      "logo_alt": "DRMN sleep sounds app icon",
+      "app_full_name": "Sound Machine Deep Sleep DRMN",
+      "app_icon_alt": "Sound Machine Deep Sleep DRMN app icon",
+      "download_aria": "Download Sound Machine Deep Sleep DRMN on the App Store",
+      "badge_alt": "Download on the App Store",
+      "faq_heading": "Frequently asked questions",
+      "related_heading": "Related guides"
+    },
+    "hub": {
+      "title": "Sleep Sound Guides: White Noise, Rain & Fan Sounds | DRMN",
+      "h1": "Sleep sound guides",
+      "description": "Practical guides on white noise apps, sound machines, rain and fan sounds, baby white noise, snoring, and falling asleep fast — with exact steps in DRMN.",
+      "kicker": "Guides",
+      "intro": "Each guide answers one sleep question first — which sound to play, how loud, for how long — then shows the exact steps to do it in Sound Machine Deep Sleep DRMN on iPhone.",
+      "cta_tagline": "Free white noise, rain, fan and deep sleep sounds with a fade-out timer."
+    }
   },
   "faq_section": {
     "kicker": "FAQ",
     "intro": "Short answers here — full guides one click away."
+  },
+  "llms": {
+    "entity": [
+      "Full name: Sound Machine Deep Sleep DRMN",
+      "Type: white noise and sleep sounds app",
+      "Platform: iOS (iPhone)",
+      "Category: Health & Fitness",
+      "Age rating: 4+",
+      "Developer: Vladimir Ivakhnenko",
+      "Price: free with optional premium features",
+      "Sounds: white noise, brown noise, dark noise; nature sounds (rain, ocean, fire, birds); meditation and focus sounds; baby sleep sounds (hair dryer, vacuum, keyboard)",
+      "Features: sound mixing, offline mode, battery-optimized playback, sleep timer with auto-fade"
+    ],
+    "numbers": [
+      "File size: 37.4 MB",
+      "Minimum iOS: iOS 17.1 or later",
+      "User-reported: App Store reviewers often cite faster sleep onset when masking background noise (individual results vary)"
+    ]
   }
 }

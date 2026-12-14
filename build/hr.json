@@ -294,7 +294,9 @@
     "fazier_badge_alt": "Fazier značka",
     "superlaunch_badge_alt": "Predstavljeno na Super Launchu",
     "about_link": "O aplikaciji",
-    "about_url": "/about.html"
+    "about_url": "/about.html",
+    "last_updated_label": "Zadnje ažuriranje:",
+    "language_label": "Jezik"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -425,14 +427,27 @@
         "name": "DRMN",
         "url": "https://drmn.xyz/hr/",
         "logo": "https://drmn.xyz/img/logo.webp",
-        "description": "DRMN — bijeli šum i ambijentalni zvukovi za spavanje na iPhoneu. Mix, offline, timer za spavanje. Besplatno preuzimanje u App Storeu."
+        "description": "DRMN — bijeli šum i ambijentalni zvukovi za spavanje na iPhoneu. Mix, offline, timer za spavanje. Besplatno preuzimanje u App Storeu.",
+        "founder": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko",
+          "url": "https://apps.apple.com/developer/id1239180595"
+        },
+        "sameAs": [
+          "https://apps.apple.com/developer/id1239180595",
+          "https://twitter.com/c__basso",
+          "https://fazier.com/launches/drmn.xyz",
+          "https://www.superlaun.ch/products/909",
+          "https://apps.apple.com/app/id6746480683"
+        ]
       },
       "website": {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "DRMN",
         "url": "https://drmn.xyz/hr/",
-        "description": "DRMN — bijeli šum i ambijentalni zvukovi za spavanje na iPhoneu. Mix, offline, timer za spavanje. Besplatno preuzimanje u App Storeu."
+        "description": "DRMN — bijeli šum i ambijentalni zvukovi za spavanje na iPhoneu. Mix, offline, timer za spavanje. Besplatno preuzimanje u App Storeu.",
+        "inLanguage": "hr"
       },
       "howto": {
         "@context": "https://schema.org",
@@ -443,45 +458,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "Preuzmi DRMN",
-            "text": "Instaliraj DRMN besplatno iz App Storea na iPhone (iOS 17.1+). Besplatna verzija uključuje timer od sata i osnovne zvukove.",
+            "name": "Pick a sound",
+            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Pregledaj biblioteku",
-            "text": "U DRMN-u ćeš pronaći bijeli i smeđi šum, kišu, valove, vatru, meditaciju i zvukove za bebu."
+            "name": "Mix your soundscape",
+            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "Odaberi prema potrebi",
-            "text": "Stalni zvuk za maskiranje smetnji, priroda za opuštanje, zvukovi za bebu za spavaću sobu. Slušaj prije reprodukcije."
+            "name": "Set the timer",
+            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "Mixaj zvukove (opcionalno)",
-            "text": "Preklopi bijeli šum s valovima ili kišu s nježnom meditacijom—stvori svoju večernju mješavinu."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 5,
-            "name": "Postavi timer za spavanje",
-            "text": "Uključi automatski fade-out ako ne želiš zvuk cijelu noć. Smanjuje se nakon što zaspiš."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 6,
-            "name": "Reproduciraj i prilagodi glasnoću",
-            "text": "Dovoljno glasno da maskira buku, ali ugodno za uši. iPhone na noćnom stolcu ili slušalice—oba rade."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 7,
-            "name": "Preuzmi za offline",
-            "text": "Spremi favorite lokalno—korisno na putovanjima ili sa slabim Wi‑Fi-jem u spavaćoj sobi."
+            "name": "Press play and sleep",
+            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
           }
         ]
       }

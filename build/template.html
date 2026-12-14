@@ -3,99 +3,7 @@
 <html lang="{{meta.html_lang}}" dir="{{meta.html_dir}}">
 
 <head>
-  <meta charset="UTF-8">
-
-  <!-- Preconnect to external domains for performance -->
-  <link rel="preconnect" href="https://apps.apple.com">
-  <link rel="preconnect" href="https://mc.yandex.ru">
-  <link rel="dns-prefetch" href="https://apps.apple.com">
-  <link rel="dns-prefetch" href="https://mc.yandex.ru">
-
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
-  <title>{{meta.title}}</title>
-
-  <!-- App Store Smart App Banner -->
-  <meta name="apple-itunes-app" content="app-id={{meta.app_store_id}}">
-
-  <!-- Core SEO -->
-  <meta name="description" content="{{meta.description}}">
-  <meta name="keywords" content="{{meta.keywords}}">
-  <meta name="author" content="{{meta.author}}">
-  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-  <meta name="googlebot" content="index, follow">
-  <meta name="bingbot" content="index, follow">
-  <link rel="canonical" href="{{meta.canonical}}">
-  <!-- Site verification codes: build/constants.js (GOOGLE_SITE_VERIFICATION, MS_VALIDATE) -->
-  {{#if meta.google_site_verification}}
-  <meta name="google-site-verification" content="{{meta.google_site_verification}}" />
-  {{/if}}
-  {{#if meta.ms_validate}}
-  <meta name="msvalidate.01" content="{{meta.ms_validate}}" />
-  {{/if}}
-
-  <!-- Alternate Language Links -->
-  {{#each meta.alternate_languages as |lang|}}
-  <link rel="alternate" hreflang="{{lang.lang}}" href="{{lang.url}}" />
-  {{/each}}
-  <link rel="alternate" hreflang="x-default" href="{{meta.alternate_default}}" />
-
-  <!-- PWA & Theming -->
-  <meta name="theme-color" content="{{meta.theme_color}}">
-  <meta name="msapplication-TileColor" content="{{meta.theme_color}}">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="{{meta.apple_mobile_web_app_status_bar_style}}">
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="{{meta.og_title}}">
-  <meta property="og:description" content="{{meta.og_description}}">
-  <meta property="og:image" content="{{meta.og_image}}">
-  <meta property="og:image:width" content="{{meta.og_image_width}}">
-  <meta property="og:image:height" content="{{meta.og_image_height}}">
-  <meta property="og:image:alt" content="{{meta.og_image_alt}}">
-  <meta property="og:logo" content="https://drmn.xyz/img/logo.webp">
-  <meta property="og:type" content="{{meta.og_type}}">
-  <meta property="og:url" content="{{meta.og_url}}">
-  <meta property="og:site_name" content="{{header.app_name}}">
-  <meta property="og:locale" content="{{meta.og_locale}}">
-  {{#each meta.og_locale_alternates as |alt|}}
-  <meta property="og:locale:alternate" content="{{alt}}">
-  {{/each}}
-
-  <!-- Twitter Cards -->
-  <meta name="twitter:card" content="{{meta.twitter_card}}">
-  <meta name="twitter:url" content="{{meta.twitter_url}}">
-  <meta name="twitter:title" content="{{meta.twitter_title}}">
-  <meta name="twitter:description" content="{{meta.twitter_description}}">
-  <meta name="twitter:image" content="{{meta.twitter_image}}">
-  <meta name="twitter:image:width" content="{{meta.twitter_image_width}}">
-  <meta name="twitter:image:height" content="{{meta.twitter_image_height}}">
-  <meta name="twitter:image:alt" content="{{meta.twitter_image_alt}}">
-  {{#if meta.twitter_site}}
-  <meta name="twitter:site" content="{{meta.twitter_site}}">
-  {{/if}}
-  {{#if meta.twitter_creator}}
-  <meta name="twitter:creator" content="{{meta.twitter_creator}}">
-  {{/if}}
-
-  <!-- Icons & Manifest -->
-  <link rel="icon" type="image/x-icon" href="/img/favicon.ico">
-  <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
-  <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon-96x96.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
-  <link rel="mask-icon" href="/img/favicon.svg" color="{{meta.theme_color}}">
-  <link rel="manifest" href="/site.webmanifest">
-  <link rel="icon" type="image/png" sizes="192x192" href="/img/web-app-manifest-192x192.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="/img/web-app-manifest-512x512.png">
-
-  <!-- Application Name -->
-  <meta name="application-name" content="{{header.app_name}} – {{header.app_name_suffix}}">
-
-  <!-- Self-hosted fonts (declared in style.css; avoids Google Fonts critical request chain) -->
-  <link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" href="/img/screenshot-1-cover.webp" type="image/webp">
-  <link rel="stylesheet" href="/style.css?v={{meta.version}}">
+{{> head}}
 </head>
 
 <body>
@@ -262,21 +170,21 @@
     <!-- Guides -->
     <section id="guides" class="wrap" aria-labelledby="guides-heading">
       <div class="section-head">
-        <span class="kicker">{{guides_section.kicker}}</span>
-        <h2 id="guides-heading">{{guides_section.title}}</h2>
-        <p>{{guides_section.intro}}</p>
+        <span class="kicker">{{guides.kicker}}</span>
+        <h2 id="guides-heading">{{guides.title}}</h2>
+        <p>{{guides.intro}}</p>
       </div>
       <div class="guides">
-        {{#each guides_section.items as |item|}}
+        {{#each guides.items as |item|}}
         <a class="guide-card" href="{{item.url}}">
           <h3>{{item.title}}</h3>
-          <p>{{item.description}}</p>
-          <span class="go">{{guides_section.read_label}}</span>
+          <p>{{item.summary}}</p>
+          <span class="go">{{guides.read_label}}</span>
         </a>
         {{/each}}
       </div>
-      {{#if guides_section.hub_url}}
-      <p style="margin-top:1.6rem"><a class="go" href="{{guides_section.hub_url}}">{{guides_section.hub_label}}</a></p>
+      {{#if guides.hub_url}}
+      <p style="margin-top:1.6rem"><a class="go" href="{{guides.hub_url}}">{{guides.hub_label}}</a></p>
       {{/if}}
     </section>
 
@@ -289,9 +197,9 @@
         <p>{{blog_promo.intro}}</p>
         {{/if}}
       </div>
-      {{#if blog_promo.featured}}
+      {{#if blog.featured}}
       <ul class="promo-links">
-        {{#each blog_promo.featured as |item|}}
+        {{#each blog.featured as |item|}}
         <li><a href="{{item.url}}">{{item.title}}</a></li>
         {{/each}}
       </ul>
@@ -312,7 +220,7 @@
         <details>
           <summary>{{faq.question}}</summary>
           <div class="faq-body">
-            <p>{{faq.answer}}{{#if faq.link_url}} <a href="{{faq.link_url}}">{{faq.link_label}}</a>{{/if}}</p>
+            <p>{{faq.answer}}{{#if faq.learn_more_url}} <a href="{{faq.learn_more_url}}">{{faq.learn_more_label}}</a>{{/if}}</p>
           </div>
         </details>
         {{/each}}
@@ -362,8 +270,8 @@
         <div>
           <h4>{{footer.guides_heading}}</h4>
           <ul>
-            {{#each guides_section.footer_items as |item|}}
-            <li><a href="{{item.url}}">{{item.short_title}}</a></li>
+            {{#each footer.guides as |item|}}
+            <li><a href="{{item.url}}">{{item.label}}</a></li>
             {{/each}}
           </ul>
         </div>
@@ -390,21 +298,16 @@
       </div>
       <div class="legal">
         <span>{{footer.copyright}}</span>
-        <span>{{footer.last_updated}}</span>
-        <div class="language-switcher">
-          <label for="lang-select" class="visually-hidden">{{language_switcher.label}}</label>
-          <select id="lang-select" class="lang-select" aria-label="{{language_switcher.label}}">
-            {{#each language_switcher.locales as |loc|}}
-            <option value="{{loc.url}}"{{#if loc.is_current}} selected{{/if}}>{{loc.name}}</option>
+        <span>{{footer.last_updated_label}} {{footer.last_updated_label_date}}</span>
+        <details class="language-switcher lang-menu">
+          <summary class="lang-select" aria-label="{{footer.language_label}}">{{#each meta.language_links as |lang|}}{{#if lang.current}}{{lang.name}}{{/if}}{{/each}}</summary>
+          <ul>
+            {{#each meta.language_links as |lang|}}
+            <li><a href="{{lang.url}}" hreflang="{{lang.hreflang}}" lang="{{lang.hreflang}}"{{#if lang.current}} aria-current="page"{{/if}}>{{lang.name}}</a></li>
             {{/each}}
-          </select>
-        </div>
+          </ul>
+        </details>
       </div>
-      <script>
-        document.getElementById('lang-select')?.addEventListener('change', function () {
-          if (this.value) { window.location.href = this.value; }
-        });
-      </script>
     </div>
   </footer>
 
@@ -434,8 +337,7 @@
     {{seo.structured_data.breadcrumb_list|json}}
   </script>
 
-  {{analytics.yandex_metrika}}
-  {{analytics.ga4}}
+{{> analytics}}
 
 
 </body>

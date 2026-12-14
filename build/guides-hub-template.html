@@ -1,0 +1,52 @@
+<!-- Version: {{meta.version}} -->
+<!DOCTYPE html>
+<html lang="{{meta.html_lang}}" dir="{{meta.html_dir}}">
+
+<head>
+{{> head}}
+  <script type="application/ld+json">
+    {{seo.structured_data.collection|json}}
+  </script>
+  <script type="application/ld+json">
+    {{seo.structured_data.item_list|json}}
+  </script>
+  <script type="application/ld+json">
+    {{seo.structured_data.breadcrumb_list|json}}
+  </script>
+</head>
+
+<body>
+  <div class="sky" aria-hidden="true"></div>
+
+{{> article-nav}}
+
+  <main>
+    <section class="wrap" aria-labelledby="guides-hub-heading" style="padding-top:4rem;padding-bottom:3rem">
+      <div class="section-head">
+        <span class="kicker">{{guides.hub.kicker}}</span>
+        <h1 id="guides-hub-heading">{{guides.hub.h1}}</h1>
+        <p>{{guides.hub.intro}}</p>
+      </div>
+      <div class="guides">
+        {{#each guides.items as |item|}}
+        <a class="guide-card" href="{{item.url}}">
+          <h2 style="font-size:1.15rem">{{item.title}}</h2>
+          <p>{{item.summary}}</p>
+          <span class="go">{{guides.read_label}}</span>
+        </a>
+        {{/each}}
+      </div>
+    </section>
+
+    <div class="article" style="padding-top:0">
+      {{> cta-inline tagline="guides.hub.cta_tagline"}}
+    </div>
+  </main>
+
+{{> article-footer}}
+
+{{> analytics}}
+
+</body>
+
+</html>

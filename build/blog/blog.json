@@ -8,6 +8,14 @@
     "twitter_card": "summary_large_image",
     "theme_color": "#1a1b2e"
   },
+  "rss": {
+    "title": "DRMN Blog — Sleep & Focus Sounds",
+    "description": "Guides on white noise, sleep sounds, and focus audio for better rest and concentration."
+  },
+  "author": {
+    "name": "Vladimir Ivakhnenko",
+    "url": "/about.html"
+  },
   "header": {
     "logo_alt": "DRMN sleep sound machine app logo",
     "home_aria_label": "DRMN home"
@@ -28,6 +36,7 @@
     "pagination_prev": "Newer posts",
     "pagination_next": "Older posts",
     "page_of": "Page",
+    "page_title": "{title}, Page {n}",
     "no_posts": "No articles yet. Check back soon.",
     "summarize_with": "Summarize with:",
     "ai_chatgpt": "ChatGPT",

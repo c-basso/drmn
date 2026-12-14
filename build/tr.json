@@ -294,7 +294,9 @@
     "fazier_badge_alt": "Fazier rozeti",
     "superlaunch_badge_alt": "Super Launch'ta öne çıkarıldı",
     "about_link": "Hakkında",
-    "about_url": "/about.html"
+    "about_url": "/about.html",
+    "last_updated_label": "Son güncelleme:",
+    "language_label": "Dil"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -425,14 +427,27 @@
         "name": "DRMN",
         "url": "https://drmn.xyz/tr/",
         "logo": "https://drmn.xyz/img/logo.webp",
-        "description": "DRMN — iPhone için beyaz gürültü ve ambient uyku sesleri. Karıştırma, çevrimdışı mod, uyku zamanlayıcısı. App Store'dan ücretsiz indirin."
+        "description": "DRMN — iPhone için beyaz gürültü ve ambient uyku sesleri. Karıştırma, çevrimdışı mod, uyku zamanlayıcısı. App Store'dan ücretsiz indirin.",
+        "founder": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko",
+          "url": "https://apps.apple.com/developer/id1239180595"
+        },
+        "sameAs": [
+          "https://apps.apple.com/developer/id1239180595",
+          "https://twitter.com/c__basso",
+          "https://fazier.com/launches/drmn.xyz",
+          "https://www.superlaun.ch/products/909",
+          "https://apps.apple.com/app/id6746480683"
+        ]
       },
       "website": {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "DRMN",
         "url": "https://drmn.xyz/tr/",
-        "description": "DRMN — iPhone için beyaz gürültü ve ambient uyku sesleri. Karıştırma, çevrimdışı mod, uyku zamanlayıcısı. App Store'dan ücretsiz indirin."
+        "description": "DRMN — iPhone için beyaz gürültü ve ambient uyku sesleri. Karıştırma, çevrimdışı mod, uyku zamanlayıcısı. App Store'dan ücretsiz indirin.",
+        "inLanguage": "tr"
       },
       "howto": {
         "@context": "https://schema.org",
@@ -443,45 +458,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "DRMN'yi indirin",
-            "text": "iPhone'unuza (iOS 17.1+) App Store'dan DRMN'yi ücretsiz yükleyin. Ücretsiz sürüm 1 saatlik zamanlayıcı ve temel sesler içerir.",
+            "name": "Pick a sound",
+            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Kütüphaneyi keşfedin",
-            "text": "DRMN'de beyaz ve kahverengi gürültü, yağmur, dalgalar, ateş, meditasyon ve bebek sesleri bulunur."
+            "name": "Mix your soundscape",
+            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "İhtiyacınıza göre seçin",
-            "text": "Rahatsız edici sesleri bastırmak için düzenli gürültü, rahatlama için doğa, bebek odası için bebek sesleri. Oynatmadan önce dinleyin."
+            "name": "Set the timer",
+            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "Sesleri karıştırın (isteğe bağlı)",
-            "text": "Beyaz gürültüyü dalgaların üzerine ekleyin veya yağmuru yumuşak meditasyonla birleştirin—akşam karışımınızı oluşturun."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 5,
-            "name": "Uyku zamanlayıcısını ayarlayın",
-            "text": "Tüm gece ses istemiyorsanız otomatik fade-out'u açın. Uyuduktan sonra ses yavaşça azalır."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 6,
-            "name": "Oynatın ve sesi ayarlayın",
-            "text": "Gürültüyü bastıracak kadar yüksek, kulaklarınız için rahat. iPhone komodininizde veya kulaklıkla—ikisi de işe yarar."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 7,
-            "name": "Çevrimdışı için indirin",
-            "text": "Favorileri yerel olarak kaydedin—seyahatte veya yatak odasında zayıf Wi‑Fi'de kullanışlı."
+            "name": "Press play and sleep",
+            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
           }
         ]
       }

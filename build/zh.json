@@ -294,7 +294,9 @@
     "fazier_badge_alt": "Fazier 徽章",
     "superlaunch_badge_alt": "Super Launch 推荐",
     "about_link": "关于",
-    "about_url": "/about.html"
+    "about_url": "/about.html",
+    "last_updated_label": "最后更新：",
+    "language_label": "语言"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -425,14 +427,27 @@
         "name": "DRMN",
         "url": "https://drmn.xyz/zh/",
         "logo": "https://drmn.xyz/img/logo.webp",
-        "description": "DRMN — iPhone 白噪音与环境音助眠 App。混音、离线、睡眠定时器。App Store 免费下载。"
+        "description": "DRMN — iPhone 白噪音与环境音助眠 App。混音、离线、睡眠定时器。App Store 免费下载。",
+        "founder": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko",
+          "url": "https://apps.apple.com/developer/id1239180595"
+        },
+        "sameAs": [
+          "https://apps.apple.com/developer/id1239180595",
+          "https://twitter.com/c__basso",
+          "https://fazier.com/launches/drmn.xyz",
+          "https://www.superlaun.ch/products/909",
+          "https://apps.apple.com/app/id6746480683"
+        ]
       },
       "website": {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "DRMN",
         "url": "https://drmn.xyz/zh/",
-        "description": "DRMN — iPhone 白噪音与环境音助眠 App。混音、离线、睡眠定时器。App Store 免费下载。"
+        "description": "DRMN — iPhone 白噪音与环境音助眠 App。混音、离线、睡眠定时器。App Store 免费下载。",
+        "inLanguage": "zh"
       },
       "howto": {
         "@context": "https://schema.org",
@@ -443,45 +458,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "下载 DRMN",
-            "text": "在 App Store 免费安装到 iPhone（iOS 17.1+）。免费基础版含 1 小时定时与基础声音。",
+            "name": "Pick a sound",
+            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "浏览声音库",
-            "text": "DRMN 含白噪音、棕噪音、雨声、海浪、篝火、冥想与宝宝专用音。"
+            "name": "Mix your soundscape",
+            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "按需求选择",
-            "text": "掩盖干扰的稳定音、放松用的自然音、卧室用的宝宝音等。播放前可先试听。"
+            "name": "Set the timer",
+            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "混音（可选）",
-            "text": "白噪音叠海浪，或雨声配轻柔冥想音——打造你的睡前配方。"
-          },
-          {
-            "@type": "HowToStep",
-            "position": 5,
-            "name": "设置睡眠定时器",
-            "text": "不想整夜播放可开启自动淡出，入睡后音量逐渐降低。"
-          },
-          {
-            "@type": "HowToStep",
-            "position": 6,
-            "name": "播放并调节音量",
-            "text": "足以掩盖噪音，又保持耳朵舒适。床头 iPhone 或耳机均可。"
-          },
-          {
-            "@type": "HowToStep",
-            "position": 7,
-            "name": "下载供离线使用",
-            "text": "收藏保存到本地，旅行或卧室 Wi‑Fi 弱时很方便。"
+            "name": "Press play and sleep",
+            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
           }
         ]
       }

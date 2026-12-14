@@ -294,7 +294,9 @@
     "fazier_badge_alt": "Insignă Fazier",
     "superlaunch_badge_alt": "Prezentat pe Super Launch",
     "about_link": "Despre",
-    "about_url": "/about.html"
+    "about_url": "/about.html",
+    "last_updated_label": "Ultima actualizare:",
+    "language_label": "Limbă"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -425,14 +427,27 @@
         "name": "DRMN",
         "url": "https://drmn.xyz/ro/",
         "logo": "https://drmn.xyz/img/logo.webp",
-        "description": "DRMN — zgomot alb și sunete ambient de somn pentru iPhone. Mix, offline, cronometru de somn. Descărcare gratuită în App Store."
+        "description": "DRMN — zgomot alb și sunete ambient de somn pentru iPhone. Mix, offline, cronometru de somn. Descărcare gratuită în App Store.",
+        "founder": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko",
+          "url": "https://apps.apple.com/developer/id1239180595"
+        },
+        "sameAs": [
+          "https://apps.apple.com/developer/id1239180595",
+          "https://twitter.com/c__basso",
+          "https://fazier.com/launches/drmn.xyz",
+          "https://www.superlaun.ch/products/909",
+          "https://apps.apple.com/app/id6746480683"
+        ]
       },
       "website": {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "DRMN",
         "url": "https://drmn.xyz/ro/",
-        "description": "DRMN — zgomot alb și sunete ambient de somn pentru iPhone. Mix, offline, cronometru de somn. Descărcare gratuită în App Store."
+        "description": "DRMN — zgomot alb și sunete ambient de somn pentru iPhone. Mix, offline, cronometru de somn. Descărcare gratuită în App Store.",
+        "inLanguage": "ro"
       },
       "howto": {
         "@context": "https://schema.org",
@@ -443,45 +458,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "Descarcă DRMN",
-            "text": "Instalează DRMN gratuit din App Store pe iPhone (iOS 17.1+). Versiunea gratuită include cronometru de o oră și sunete de bază.",
+            "name": "Pick a sound",
+            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Explorează biblioteca",
-            "text": "În DRMN găsești zgomot alb și maro, ploaie, valuri, foc, meditație și sunete pentru bebeluș."
+            "name": "Mix your soundscape",
+            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "Alege după nevoie",
-            "text": "Sunet constant pentru a masca perturbările, natură pentru relaxare, sunete pentru bebeluș în camera copilului. Ascultă înainte de redare."
+            "name": "Set the timer",
+            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "Mixează sunete (opțional)",
-            "text": "Adaugă zgomot alb peste valuri sau ploaie peste meditație blândă—creează amestecul tău de seară."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 5,
-            "name": "Setează cronometrul de somn",
-            "text": "Activează fade-out automat dacă nu vrei sunet toată noaptea. Volumul scade treptat după ce adormi."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 6,
-            "name": "Redă și reglează volumul",
-            "text": "Destul de tare ca să mascheze zgomotele, dar confortabil pentru urechi. iPhone pe noptieră sau căști—ambele funcționează."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 7,
-            "name": "Descarcă pentru offline",
-            "text": "Salvează favoritele local—util în călătorii sau cu Wi‑Fi slab în dormitor."
+            "name": "Press play and sleep",
+            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
           }
         ]
       }

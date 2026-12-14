@@ -2,160 +2,10 @@ const fs = require('fs');
 const path = require('path');
 const { spawnSync } = require('child_process');
 
-const {
-    BLOG_INDEX_JSON_LD_TYPES,
-    BLOG_POST_JSON_LD_TYPES
-} = require('../constants');
-const { getBlogBuildManifest } = require('../blog/build-blog');
-const { extractDocumentTitle } = require('./seoValidator');
-const { extractMetaTags } = require('./opengraphValidator');
+const { SITE_URL, BLOG_POSTS_PER_PAGE } = require('../constants');
 const { auditBlogPost } = require('./blogPostContentQuality');
-const {
-    extractJsonLdBlocks,
-    parseJsonLdBlock,
-    expandJsonLdBlock,
-    normalizeJsonLdTypes
-} = require('./jsonLdValidator');
-
 
 const UNSAFE_XML_AMP = /&(?!amp;|lt;|gt;|quot;|apos;|#x?[0-9a-fA-F]+;)/;
-
-function hasUnreplacedTemplateVars(html) {
-    return /\{\{[^}]+\}\}/.test(html);
-}
-
-function extractLinkRel(html, rel) {
-    const re = new RegExp(`<link\\s[^>]*rel=["']${rel}["'][^>]*>`, 'i');
-    const match = html.match(re);
-    if (!match) {
-        return null;
-    }
-    const hrefMatch = match[0].match(/\bhref=["']([^"']+)["']/i);
-    return hrefMatch ? hrefMatch[1] : null;
-}
-
-const BLOG_TITLE_HARD_MAX = 85;
-const BLOG_TITLE_WARN_MAX = 70;
-
-function validateBlogSeo(html, pageMeta) {
-    const errors = [];
-    const warnings = [];
-    const { file } = pageMeta;
-
-    const title = extractDocumentTitle(html);
-    if (title === null) {
-        errors.push('missing <title> element');
-    } else if (!title.length) {
-        errors.push('<title> is empty');
-    } else if (title.length < 25) {
-        errors.push(`<title> too short: ${title.length} characters`);
-    } else if (title.length > BLOG_TITLE_HARD_MAX) {
-        errors.push(`<title> too long: ${title.length} characters (max ${BLOG_TITLE_HARD_MAX} for blog)`);
-    } else if (title.length > BLOG_TITLE_WARN_MAX) {
-        warnings.push(`<title> length ${title.length} exceeds typical SERP display (~${BLOG_TITLE_WARN_MAX} chars)`);
-    }
-
-    const metaTags = extractMetaTags(html);
-    const description = metaTags.description;
-    if (description === undefined) {
-        errors.push('missing <meta name="description">');
-    } else if (!String(description).trim().length) {
-        errors.push('<meta name="description"> has empty content');
-    } else {
-        const len = String(description).trim().length;
-        if (len < 50) {
-            errors.push(`meta description too short: ${len} characters`);
-        } else if (len > 165) {
-            errors.push(`meta description too long: ${len} characters`);
-        } else if (len < 150 || len > 160) {
-            warnings.push(`meta description length ${len} is outside optimal range 150–160`);
-        }
-    }
-
-    return { ok: errors.length === 0, errors, warnings, meta: { file, ...pageMeta } };
-}
-
-function validateBlogHtmlPage(html, pageMeta) {
-    const errors = [];
-    const warnings = [];
-    const { file, kind } = pageMeta;
-
-    if (hasUnreplacedTemplateVars(html)) {
-        errors.push('unreplaced template variables ({{...}}) found in HTML');
-    }
-
-    const seo = validateBlogSeo(html, pageMeta);
-    if (!seo.ok) {
-        errors.push(...seo.errors);
-    }
-    warnings.push(...seo.warnings);
-
-    const canonical = extractLinkRel(html, 'canonical');
-    if (!canonical) {
-        errors.push('missing <link rel="canonical">');
-    } else if (pageMeta.url && canonical !== pageMeta.url) {
-        errors.push(`canonical mismatch: expected ${pageMeta.url}, got ${canonical}`);
-    }
-
-    if (kind === 'index' || kind === 'pagination') {
-        const rss = extractLinkRel(html, 'alternate');
-        if (!rss || !/feed\.xml$/i.test(rss)) {
-            errors.push('missing RSS alternate link (<link rel="alternate" type="application/rss+xml">)');
-        }
-    }
-
-    const expectedTypes = kind === 'post' ? BLOG_POST_JSON_LD_TYPES : BLOG_INDEX_JSON_LD_TYPES;
-    const blocks = extractJsonLdBlocks(html);
-    if (blocks.length === 0) {
-        errors.push('no JSON-LD blocks found');
-    } else {
-        const foundTypes = new Set();
-        blocks.forEach((block, index) => {
-            const parsed = parseJsonLdBlock(block);
-            if (!parsed.ok) {
-                errors.push(`JSON-LD block #${index + 1}: ${parsed.error}`);
-                return;
-            }
-            normalizeJsonLdTypes(parsed.type).forEach((type) => foundTypes.add(type));
-        });
-
-        for (const expectedType of expectedTypes) {
-            if (!foundTypes.has(expectedType)) {
-                errors.push(`missing JSON-LD @type: ${expectedType}`);
-            }
-        }
-    }
-
-    const requiredOg = ['og:title', 'og:description', 'og:image', 'og:url', 'og:type'];
-    for (const tag of requiredOg) {
-        const re = new RegExp(`<meta\\s+property=["']${tag}["']\\s+content=["'][^"']+["']`, 'i');
-        if (!re.test(html)) {
-            errors.push(`missing Open Graph meta: ${tag}`);
-        }
-    }
-    if (kind === 'post' && !/property=["']og:type["']\s+content=["']article["']/i.test(html)) {
-        warnings.push('og:type is not "article" on blog post');
-    }
-
-    return { ok: errors.length === 0, errors, warnings, meta: pageMeta };
-}
-
-async function validateBlogJsonLdExpansion(html, file) {
-    const issues = [];
-    const blocks = extractJsonLdBlocks(html);
-    for (let i = 0; i < blocks.length; i += 1) {
-        const parsed = parseJsonLdBlock(blocks[i]);
-        if (!parsed.ok) {
-            continue;
-        }
-        try {
-            await expandJsonLdBlock(parsed.obj);
-        } catch (error) {
-            issues.push(`JSON-LD block #${i + 1} expansion failed: ${error.message}`);
-        }
-    }
-    return issues;
-}
 
 function validateXmlWithXmllint(filePath) {
     const result = spawnSync('xmllint', ['--noout', filePath], { encoding: 'utf8' });
@@ -292,133 +142,76 @@ function validateBlogPostSources(projectRoot, posts) {
     return { ok: errors.length === 0, errors, warnings };
 }
 
-function validateBlogUrlsInSitemap(projectRoot, expectedUrls) {
-    const blogSitemapPath = path.join(projectRoot, 'sitemaps', 'blog.xml');
-    const errors = [];
-
-    if (expectedUrls.length === 0) {
-        return { ok: true, errors: [] };
+/** Posts of build/blog/posts/, newest first — the order of the feed. */
+function loadPosts(projectRoot) {
+    const postsDir = path.join(projectRoot, 'build', 'blog', 'posts');
+    if (!fs.existsSync(postsDir)) {
+        return [];
     }
-
-    if (!fs.existsSync(blogSitemapPath)) {
-        return { ok: false, errors: ['missing sitemaps/blog.xml (run build or npm run sitemap)'] };
-    }
-
-    const sitemap = fs.readFileSync(blogSitemapPath, 'utf8');
-    for (const url of expectedUrls) {
-        if (!sitemap.includes(`<loc>${url}</loc>`)) {
-            errors.push(`sitemaps/blog.xml missing blog URL: ${url}`);
-        }
-    }
-
-    return { ok: errors.length === 0, errors };
+    return fs.readdirSync(postsDir)
+        .filter((name) => name.endsWith('.json'))
+        .map((name) => JSON.parse(fs.readFileSync(path.join(postsDir, name), 'utf8')))
+        .map((post) => ({ ...post, canonical: `${SITE_URL}blog/${post.slug}/` }))
+        .sort((a, b) => b.datePublished.localeCompare(a.datePublished) || a.slug.localeCompare(b.slug));
 }
 
+/**
+ * What `website-deploy validate` does not look at: the RSS feed and the quality rules for post sources.
+ * The blog pages themselves (meta tags, JSON-LD, links, sitemap) are checked by `website-deploy validate`.
+ */
 async function validateBlog() {
     const projectRoot = path.join(__dirname, '..', '..');
-    const manifest = getBlogBuildManifest(projectRoot);
+    const posts = loadPosts(projectRoot);
 
-    if (manifest.posts.length === 0) {
+    if (posts.length === 0) {
         console.log('ℹ️  No blog posts — skipping blog validation');
         return { ok: true, skipped: true };
     }
 
-    console.log(`Validating blog (${manifest.pages.length} HTML page(s), RSS, sitemap)...`);
+    const totalPages = Math.max(1, Math.ceil(posts.length / BLOG_POSTS_PER_PAGE));
+    console.log(`Validating blog (${posts.length} post(s), ${totalPages} index page(s)): RSS feed and post sources...`);
 
-    const pageResults = [];
-    let allOk = true;
-
-    for (const page of manifest.pages) {
-        if (!fs.existsSync(page.file)) {
-            allOk = false;
-            pageResults.push({
-                ok: false,
-                errors: [`missing built HTML file: ${page.file}`],
-                warnings: [],
-                meta: page
-            });
-            continue;
-        }
-
-        const html = fs.readFileSync(page.file, 'utf8');
-        const result = validateBlogHtmlPage(html, page);
-        const expansionErrors = await validateBlogJsonLdExpansion(html, page.file);
-        if (expansionErrors.length > 0) {
-            result.errors.push(...expansionErrors);
-            result.ok = false;
-        }
-
-        pageResults.push(result);
-        if (!result.ok) {
-            allOk = false;
-        } else {
-            const label = page.kind === 'post' ? page.slug : page.kind;
-            console.log(`  blog/${label}: OK`);
-            result.warnings.forEach((warning) => console.log(`    ⚠️  ${warning}`));
-        }
-    }
-
-    const rssResult = validateBlogRss(manifest.feedPath, manifest.posts);
-    if (!rssResult.ok) {
-        allOk = false;
-    } else {
-        console.log(`  blog/feed.xml: OK (${manifest.posts.length} item(s))`);
+    const rssResult = validateBlogRss(path.join(projectRoot, 'blog', 'feed.xml'), posts);
+    if (rssResult.ok) {
+        console.log(`  blog/feed.xml: OK (${posts.length} item(s))`);
         rssResult.warnings.forEach((warning) => console.log(`    ⚠️  ${warning}`));
     }
 
-    const contentQualityResult = validateBlogPostSources(projectRoot, manifest.posts);
-    if (!contentQualityResult.ok) {
-        allOk = false;
-    } else {
-        console.log(`  blog/post-sources: OK (${manifest.posts.length} JSON file(s))`);
+    const contentQualityResult = validateBlogPostSources(projectRoot, posts);
+    if (contentQualityResult.ok) {
+        console.log(`  blog/post-sources: OK (${posts.length} JSON file(s))`);
         contentQualityResult.warnings.forEach((warning) => console.log(`    ⚠️  ${warning}`));
     }
 
-    const sitemapResult = validateBlogUrlsInSitemap(projectRoot, manifest.urls);
-    if (!sitemapResult.ok) {
-        allOk = false;
-    } else {
-        console.log(`  sitemaps/blog.xml: OK (${manifest.urls.length} blog URL(s))`);
-    }
-
+    const allOk = rssResult.ok && contentQualityResult.ok;
     if (!allOk) {
         console.error('\n❌ Blog validation failed:');
-        for (const result of pageResults) {
-            if (result.ok) {
-                continue;
-            }
-            const label = result.meta?.slug || result.meta?.kind || 'page';
-            console.error(`\n- blog/${label}: ${result.meta?.file}`);
-            result.errors.forEach((error) => console.error(`  ❌ ${error}`));
-        }
         if (!rssResult.ok) {
             console.error('\n- blog/feed.xml');
             rssResult.errors.forEach((error) => console.error(`  ❌ ${error}`));
-        }
-        if (!sitemapResult.ok) {
-            console.error('\n- sitemaps/blog.xml');
-            sitemapResult.errors.forEach((error) => console.error(`  ❌ ${error}`));
         }
         if (!contentQualityResult.ok) {
             console.error('\n- blog post source JSON');
             contentQualityResult.errors.forEach((error) => console.error(`  ❌ ${error}`));
         }
     } else {
-        console.log('\n✅ Blog validation OK: pages, RSS, and sitemap');
+        console.log('\n✅ Blog validation OK: RSS feed and post sources');
     }
 
-    return {
-        ok: allOk,
-        pageResults,
-        rssResult,
-        sitemapResult,
-        contentQualityResult
-    };
+    return { ok: allOk, rssResult, contentQualityResult };
+}
+
+// npm run blog:validate — after `website-deploy build`.
+if (require.main === module) {
+    validateBlog()
+        .then((result) => process.exit(result.ok ? 0 : 1))
+        .catch((error) => {
+            console.error('Unexpected error while validating the blog:', error);
+            process.exit(1);
+        });
 }
 
 module.exports = {
     validateBlog,
-    validateBlogHtmlPage,
-    validateBlogRss,
-    validateBlogUrlsInSitemap
+    validateBlogRss
 };

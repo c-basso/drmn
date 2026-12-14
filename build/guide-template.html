@@ -1,0 +1,59 @@
+<!-- Version: {{meta.version}} -->
+<!DOCTYPE html>
+<html lang="{{meta.html_lang}}" dir="{{meta.html_dir}}">
+
+<head>
+{{> head}}
+  <script type="application/ld+json">
+    {{seo.structured_data.article|json}}
+  </script>
+  <script type="application/ld+json">
+    {{seo.structured_data.faqpage|json}}
+  </script>
+  <script type="application/ld+json">
+    {{seo.structured_data.breadcrumb_list|json}}
+  </script>
+</head>
+
+<body>
+  <div class="sky" aria-hidden="true"></div>
+
+{{> article-nav}}
+
+  <article class="article">
+    <span class="kicker">{{guide.kicker}}</span>
+    <h1>{{guide.h1}}</h1>
+    <p class="lede">{{guide.lede}}</p>
+    <p class="updated">{{guides.labels.last_updated}}: {{guide.updated_label}}</p>
+
+    <div class="answer-box">
+      {{guide.answer_html}}
+    </div>
+
+    {{guide.body_html}}
+
+    {{> cta-inline tagline="guide.cta_tagline"}}
+
+    <h2>{{guides.labels.faq_heading}}</h2>
+    {{#each guide.faq as |faq|}}
+    <h3>{{faq.question}}</h3>
+    <p>{{faq.answer}}</p>
+    {{/each}}
+  </article>
+
+  <aside class="related">
+    <h2>{{guides.labels.related_heading}}</h2>
+    <ul>
+      {{#each guide.related as |item|}}
+      <li><a href="{{item.url}}">{{item.title}}</a></li>
+      {{/each}}
+    </ul>
+  </aside>
+
+{{> article-footer}}
+
+{{> analytics}}
+
+</body>
+
+</html>

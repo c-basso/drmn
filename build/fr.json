@@ -294,7 +294,9 @@
     "fazier_badge_alt": "Badge Fazier",
     "superlaunch_badge_alt": "Recommandé sur Super Launch",
     "about_link": "À propos",
-    "about_url": "/about.html"
+    "about_url": "/about.html",
+    "last_updated_label": "Dernière mise à jour :",
+    "language_label": "Langue"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -425,14 +427,27 @@
         "name": "DRMN",
         "url": "https://drmn.xyz/fr/",
         "logo": "https://drmn.xyz/img/logo.webp",
-        "description": "DRMN — bruit blanc et sons ambient pour dormir sur iPhone. Mixage, hors ligne, minuteur de sommeil. Téléchargement gratuit sur l'App Store."
+        "description": "DRMN — bruit blanc et sons ambient pour dormir sur iPhone. Mixage, hors ligne, minuteur de sommeil. Téléchargement gratuit sur l'App Store.",
+        "founder": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko",
+          "url": "https://apps.apple.com/developer/id1239180595"
+        },
+        "sameAs": [
+          "https://apps.apple.com/developer/id1239180595",
+          "https://twitter.com/c__basso",
+          "https://fazier.com/launches/drmn.xyz",
+          "https://www.superlaun.ch/products/909",
+          "https://apps.apple.com/app/id6746480683"
+        ]
       },
       "website": {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "DRMN",
         "url": "https://drmn.xyz/fr/",
-        "description": "DRMN — bruit blanc et sons ambient pour dormir sur iPhone. Mixage, hors ligne, minuteur de sommeil. Téléchargement gratuit sur l'App Store."
+        "description": "DRMN — bruit blanc et sons ambient pour dormir sur iPhone. Mixage, hors ligne, minuteur de sommeil. Téléchargement gratuit sur l'App Store.",
+        "inLanguage": "fr"
       },
       "howto": {
         "@context": "https://schema.org",
@@ -443,45 +458,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "Télécharge DRMN",
-            "text": "Installe DRMN gratuitement depuis l'App Store sur iPhone (iOS 17.1+). La version gratuite inclut un minuteur d'une heure et sons de base.",
+            "name": "Pick a sound",
+            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Explore la bibliothèque",
-            "text": "Dans DRMN : bruit blanc et marron, pluie, vagues, feu, méditation et sons pour bébé."
+            "name": "Mix your soundscape",
+            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "Choisis selon ton besoin",
-            "text": "Son régulier pour masquer les nuisances, nature pour te détendre, sons bébé pour la chambre. Écoute avant de lancer la lecture."
+            "name": "Set the timer",
+            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "Mixe les sons (optionnel)",
-            "text": "Superpose bruit blanc et vagues, ou pluie et méditation douce—crée ton mix du soir."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 5,
-            "name": "Règle le minuteur",
-            "text": "Active le fondu automatique si tu ne veux pas de son toute la nuit. L'audio s'atténue après ton endormissement."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 6,
-            "name": "Lance et règle le volume",
-            "text": "Assez fort pour masquer le bruit, mais confortable pour tes oreilles. iPhone sur la table de nuit ou écouteurs—les deux conviennent."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 7,
-            "name": "Télécharge pour hors ligne",
-            "text": "Enregistre tes favoris localement—pratique en voyage ou quand le Wi‑Fi est faible dans la chambre."
+            "name": "Press play and sleep",
+            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
           }
         ]
       }

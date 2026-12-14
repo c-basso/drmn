@@ -294,7 +294,9 @@
     "fazier_badge_alt": "Fazier-märke",
     "superlaunch_badge_alt": "Utvald på Super Launch",
     "about_link": "Om",
-    "about_url": "/about.html"
+    "about_url": "/about.html",
+    "last_updated_label": "Senast uppdaterad:",
+    "language_label": "Språk"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -425,14 +427,27 @@
         "name": "DRMN",
         "url": "https://drmn.xyz/sv/",
         "logo": "https://drmn.xyz/img/logo.webp",
-        "description": "DRMN — vitt brus och ambienta sömnljud för iPhone. Mix, offline, sömntimer. Gratis nedladdning i App Store."
+        "description": "DRMN — vitt brus och ambienta sömnljud för iPhone. Mix, offline, sömntimer. Gratis nedladdning i App Store.",
+        "founder": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko",
+          "url": "https://apps.apple.com/developer/id1239180595"
+        },
+        "sameAs": [
+          "https://apps.apple.com/developer/id1239180595",
+          "https://twitter.com/c__basso",
+          "https://fazier.com/launches/drmn.xyz",
+          "https://www.superlaun.ch/products/909",
+          "https://apps.apple.com/app/id6746480683"
+        ]
       },
       "website": {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "DRMN",
         "url": "https://drmn.xyz/sv/",
-        "description": "DRMN — vitt brus och ambienta sömnljud för iPhone. Mix, offline, sömntimer. Gratis nedladdning i App Store."
+        "description": "DRMN — vitt brus och ambienta sömnljud för iPhone. Mix, offline, sömntimer. Gratis nedladdning i App Store.",
+        "inLanguage": "sv"
       },
       "howto": {
         "@context": "https://schema.org",
@@ -443,45 +458,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "Ladda ner DRMN",
-            "text": "Installera DRMN gratis från App Store på iPhone (iOS 17.1+). Gratisversionen inkluderar 1-timmes timer och grundljud.",
+            "name": "Pick a sound",
+            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Utforska biblioteket",
-            "text": "I DRMN hittar du vitt och brunt brus, regn, vågor, eld, meditation och babyljud."
+            "name": "Mix your soundscape",
+            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "Välj efter behov",
-            "text": "Jämnt ljud för att dämpa störningar, natur för avslappning, babyljud till barnrummet. Lyssna innan du spelar upp."
+            "name": "Set the timer",
+            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "Mixa ljud (valfritt)",
-            "text": "Lägg vitt brus över vågor, eller regn med mjuk meditation—skapa din kvällsblandning."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 5,
-            "name": "Ställ in sömntimer",
-            "text": "Slå på automatisk fade-out om du inte vill ha ljud hela natten. Ljudet dämpas efter att du somnat."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 6,
-            "name": "Spela upp och justera volym",
-            "text": "Tillräckligt högt för att dämpa buller, men behagligt för öronen. iPhone på nattduksbordet eller hörlurar—båda fungerar."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 7,
-            "name": "Ladda ner för offline",
-            "text": "Spara favoriter lokalt—användbart på resa eller med svagt Wi‑Fi på sovrummet."
+            "name": "Press play and sleep",
+            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
           }
         ]
       }

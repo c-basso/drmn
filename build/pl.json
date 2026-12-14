@@ -294,7 +294,9 @@
     "fazier_badge_alt": "Odznaka Fazier",
     "superlaunch_badge_alt": "Wyróżnione w Super Launch",
     "about_link": "O aplikacji",
-    "about_url": "/about.html"
+    "about_url": "/about.html",
+    "last_updated_label": "Ostatnia aktualizacja:",
+    "language_label": "Język"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -425,14 +427,27 @@
         "name": "DRMN",
         "url": "https://drmn.xyz/pl/",
         "logo": "https://drmn.xyz/img/logo.webp",
-        "description": "DRMN — biały szum i ambientowe dźwięki do snu na iPhone. Mix, offline, timer snu. Darmowe pobranie w App Store."
+        "description": "DRMN — biały szum i ambientowe dźwięki do snu na iPhone. Mix, offline, timer snu. Darmowe pobranie w App Store.",
+        "founder": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko",
+          "url": "https://apps.apple.com/developer/id1239180595"
+        },
+        "sameAs": [
+          "https://apps.apple.com/developer/id1239180595",
+          "https://twitter.com/c__basso",
+          "https://fazier.com/launches/drmn.xyz",
+          "https://www.superlaun.ch/products/909",
+          "https://apps.apple.com/app/id6746480683"
+        ]
       },
       "website": {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "DRMN",
         "url": "https://drmn.xyz/pl/",
-        "description": "DRMN — biały szum i ambientowe dźwięki do snu na iPhone. Mix, offline, timer snu. Darmowe pobranie w App Store."
+        "description": "DRMN — biały szum i ambientowe dźwięki do snu na iPhone. Mix, offline, timer snu. Darmowe pobranie w App Store.",
+        "inLanguage": "pl"
       },
       "howto": {
         "@context": "https://schema.org",
@@ -443,45 +458,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "Pobierz DRMN",
-            "text": "Zainstaluj DRMN za darmo z App Store na iPhonie (iOS 17.1+). Darmowa wersja obejmuje godzinny timer i podstawowe dźwięki.",
+            "name": "Pick a sound",
+            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Przeglądaj bibliotekę",
-            "text": "W DRMN znajdziesz biały i brązowy szum, deszcz, fale, ogień, medytację i dźwięki dla dziecka."
+            "name": "Mix your soundscape",
+            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "Wybierz według potrzeb",
-            "text": "Stały dźwięk do maskowania zakłóceń, natura do relaksu, dźwięki dziecka do pokoju malucha. Posłuchaj przed odtwarzaniem."
+            "name": "Set the timer",
+            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "Mixuj dźwięki (opcjonalnie)",
-            "text": "Nałóż biały szum na fale albo deszcz na delikatną medytację—stwórz wieczorną mieszankę."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 5,
-            "name": "Ustaw timer snu",
-            "text": "Włącz automatyczne wyciszanie, jeśli nie chcesz dźwięku przez całą noc. Po zaśnięciu głośność stopniowo spada."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 6,
-            "name": "Odtwarzaj i reguluj głośność",
-            "text": "Wystarczająco głośno, by maskować hałas, ale wygodnie dla uszu. iPhone na stoliku nocnym albo słuchawki—oba działają."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 7,
-            "name": "Pobierz do offline",
-            "text": "Zapisz ulubione lokalnie—przydatne w podróży albo przy słabym Wi‑Fi w sypialni."
+            "name": "Press play and sleep",
+            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
           }
         ]
       }

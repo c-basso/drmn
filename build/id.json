@@ -294,7 +294,9 @@
     "fazier_badge_alt": "Lencana Fazier",
     "superlaunch_badge_alt": "Unggulan di Super Launch",
     "about_link": "Tentang",
-    "about_url": "/about.html"
+    "about_url": "/about.html",
+    "last_updated_label": "Terakhir diperbarui:",
+    "language_label": "Bahasa"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -425,14 +427,27 @@
         "name": "DRMN",
         "url": "https://drmn.xyz/id/",
         "logo": "https://drmn.xyz/img/logo.webp",
-        "description": "DRMN — white noise dan suara ambient tidur untuk iPhone. Mix, offline, timer tidur. Unduh gratis di App Store."
+        "description": "DRMN — white noise dan suara ambient tidur untuk iPhone. Mix, offline, timer tidur. Unduh gratis di App Store.",
+        "founder": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko",
+          "url": "https://apps.apple.com/developer/id1239180595"
+        },
+        "sameAs": [
+          "https://apps.apple.com/developer/id1239180595",
+          "https://twitter.com/c__basso",
+          "https://fazier.com/launches/drmn.xyz",
+          "https://www.superlaun.ch/products/909",
+          "https://apps.apple.com/app/id6746480683"
+        ]
       },
       "website": {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "DRMN",
         "url": "https://drmn.xyz/id/",
-        "description": "DRMN — white noise dan suara ambient tidur untuk iPhone. Mix, offline, timer tidur. Unduh gratis di App Store."
+        "description": "DRMN — white noise dan suara ambient tidur untuk iPhone. Mix, offline, timer tidur. Unduh gratis di App Store.",
+        "inLanguage": "id"
       },
       "howto": {
         "@context": "https://schema.org",
@@ -443,45 +458,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "Unduh DRMN",
-            "text": "Instal DRMN gratis dari App Store di iPhone (iOS 17.1+). Versi gratis mencakup timer 1 jam dan suara dasar.",
+            "name": "Pick a sound",
+            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Jelajahi library",
-            "text": "Di DRMN ada white dan brown noise, hujan, ombak, api, meditasi, dan suara bayi."
+            "name": "Mix your soundscape",
+            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "Pilih sesuai kebutuhan",
-            "text": "Suara stabil untuk menutupi gangguan, alam untuk rileks, suara bayi untuk kamar. Dengar dulu sebelum memutar."
+            "name": "Set the timer",
+            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "Mix suara (opsional)",
-            "text": "Lapisi white noise dengan ombak, atau hujan dengan meditasi lembut—buat blend malammu."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 5,
-            "name": "Atur timer tidur",
-            "text": "Nyalakan fade-out otomatis jika tidak mau audio sepanjang malam. Suara mereda setelah kamu tertidur."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 6,
-            "name": "Putar dan atur volume",
-            "text": "Cukup keras untuk menutupi bising, tapi nyaman di telinga. iPhone di meja samping tempat tidur atau headphone—keduanya bisa."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 7,
-            "name": "Unduh untuk offline",
-            "text": "Simpan favorit secara lokal—berguna saat bepergian atau Wi‑Fi lemah di kamar."
+            "name": "Press play and sleep",
+            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
           }
         ]
       }

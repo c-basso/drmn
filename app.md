@@ -143,7 +143,7 @@ Sources: App Store search popularity (`keywords.csv`), Google Trends US (`top-se
 ### Strategy
 
 - Landing page (`index.html`, built from `build/en.json` + `build/template.html`) targets the transactional head: **white noise app, sleep sounds app, sound machine app, sounds for sleep**.
-- 10 guide pages (`guides/<slug>/`, built from `build/guides/pages/*.json`) plus a hub at `/guides/` linking all of them each own one keyword, answer the searcher's question first, then show how to do it in DRMN.
+- 10 guide pages (`guides/<slug>/`, built from `build/guides/*.json`) plus a hub at `/guides/` linking all of them each own one keyword, answer the searcher's question first, then show how to do it in DRMN.
 - FAQ on landing = one question per guide keyword, with Learn More links to the guides (internal linking + FAQPage schema).
 - Existing blog (drmn.xyz/blog) covers informational science topics; guides are how-to/app-usage intent to avoid cannibalization.
 

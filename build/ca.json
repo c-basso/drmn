@@ -294,7 +294,9 @@
     "fazier_badge_alt": "Insígnia Fazier",
     "superlaunch_badge_alt": "Destacat a Super Launch",
     "about_link": "Sobre l'app",
-    "about_url": "/about.html"
+    "about_url": "/about.html",
+    "last_updated_label": "Darrera actualització:",
+    "language_label": "Idioma"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -425,14 +427,27 @@
         "name": "DRMN",
         "url": "https://drmn.xyz/ca/",
         "logo": "https://drmn.xyz/img/logo.webp",
-        "description": "DRMN — soroll blanc i sons ambientals per dormir per a iPhone. Mix, fora de línia, temporitzador de son. Descàrrega gratuïta a l'App Store."
+        "description": "DRMN — soroll blanc i sons ambientals per dormir per a iPhone. Mix, fora de línia, temporitzador de son. Descàrrega gratuïta a l'App Store.",
+        "founder": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko",
+          "url": "https://apps.apple.com/developer/id1239180595"
+        },
+        "sameAs": [
+          "https://apps.apple.com/developer/id1239180595",
+          "https://twitter.com/c__basso",
+          "https://fazier.com/launches/drmn.xyz",
+          "https://www.superlaun.ch/products/909",
+          "https://apps.apple.com/app/id6746480683"
+        ]
       },
       "website": {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "DRMN",
         "url": "https://drmn.xyz/ca/",
-        "description": "DRMN — soroll blanc i sons ambientals per dormir per a iPhone. Mix, fora de línia, temporitzador de son. Descàrrega gratuïta a l'App Store."
+        "description": "DRMN — soroll blanc i sons ambientals per dormir per a iPhone. Mix, fora de línia, temporitzador de son. Descàrrega gratuïta a l'App Store.",
+        "inLanguage": "ca"
       },
       "howto": {
         "@context": "https://schema.org",
@@ -443,45 +458,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "Descarrega DRMN",
-            "text": "Instal·la DRMN gratis des de l'App Store a l'iPhone (iOS 17.1+). La versió gratuïta inclou un temporitzador d'una hora i sons bàsics.",
+            "name": "Pick a sound",
+            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Explora la biblioteca",
-            "text": "A DRMN trobaràs soroll blanc i marró, pluja, ones, foc, meditació i sons per nadons."
+            "name": "Mix your soundscape",
+            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "Tria segons la necessitat",
-            "text": "So constant per emmascarar molèsties, natura per relaxar-te, sons per nadons a l'habitació. Escolta abans de reproduir."
+            "name": "Set the timer",
+            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "Fes mix de sons (opcional)",
-            "text": "Afegeix soroll blanc sobre ones, o pluja amb meditació suau—crea la teva barreja de vespre."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 5,
-            "name": "Configura el temporitzador de son",
-            "text": "Activa el desvaneciment automàtic si no vols so tota la nit. El volum baixa gradualment després d'adormir-te."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 6,
-            "name": "Reprodueix i ajusta el volum",
-            "text": "Prou fort per emmascarar sorolls, però còmode per a les orelles. iPhone a la tauleta de nit o auriculars—ambdós funcionen."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 7,
-            "name": "Descarrega per fora de línia",
-            "text": "Desa els preferits localment—útil en viatges o amb Wi‑Fi feble al dormitori."
+            "name": "Press play and sleep",
+            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
           }
         ]
       }

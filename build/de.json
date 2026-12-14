@@ -294,7 +294,9 @@
     "fazier_badge_alt": "Fazier-Abzeichen",
     "superlaunch_badge_alt": "Empfohlen auf Super Launch",
     "about_link": "Über die App",
-    "about_url": "/about.html"
+    "about_url": "/about.html",
+    "last_updated_label": "Zuletzt aktualisiert:",
+    "language_label": "Sprache"
   },
   "app_info": {
     "developer": "Vladimir Ivakhnenko",
@@ -425,14 +427,27 @@
         "name": "DRMN",
         "url": "https://drmn.xyz/de/",
         "logo": "https://drmn.xyz/img/logo.webp",
-        "description": "DRMN — weißes Rauschen und Ambient-Klänge zum Einschlafen auf dem iPhone. Mix, Offline, Schlaf-Timer. Kostenloser Download im App Store."
+        "description": "DRMN — weißes Rauschen und Ambient-Klänge zum Einschlafen auf dem iPhone. Mix, Offline, Schlaf-Timer. Kostenloser Download im App Store.",
+        "founder": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko",
+          "url": "https://apps.apple.com/developer/id1239180595"
+        },
+        "sameAs": [
+          "https://apps.apple.com/developer/id1239180595",
+          "https://twitter.com/c__basso",
+          "https://fazier.com/launches/drmn.xyz",
+          "https://www.superlaun.ch/products/909",
+          "https://apps.apple.com/app/id6746480683"
+        ]
       },
       "website": {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "DRMN",
         "url": "https://drmn.xyz/de/",
-        "description": "DRMN — weißes Rauschen und Ambient-Klänge zum Einschlafen auf dem iPhone. Mix, Offline, Schlaf-Timer. Kostenloser Download im App Store."
+        "description": "DRMN — weißes Rauschen und Ambient-Klänge zum Einschlafen auf dem iPhone. Mix, Offline, Schlaf-Timer. Kostenloser Download im App Store.",
+        "inLanguage": "de"
       },
       "howto": {
         "@context": "https://schema.org",
@@ -443,45 +458,27 @@
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "DRMN laden",
-            "text": "Installiere DRMN kostenlos aus dem App Store auf dem iPhone (iOS 17.1+). Die kostenlose Version enthält 1-Stunden-Timer und Grundklänge.",
+            "name": "Pick a sound",
+            "text": "Choose white, brown, or pink noise, rain, ocean, fan, or nature ambience from the library.",
             "url": "https://apps.apple.com/app/id6746480683"
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Bibliothek erkunden",
-            "text": "In DRMN findest du weißes und braunes Rauschen, Regen, Wellen, Feuer, Meditation und Babyschlafgeräusche."
+            "name": "Mix your soundscape",
+            "text": "Layer tracks in the mixer — rain over brown noise, thunder under ocean waves — with per-track volume."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "Passende Klänge wählen",
-            "text": "Gleichmäßiges Rauschen zum Überdecken, Natur zum Entspannen oder Baby-Klänge fürs Kinderzimmer. Vor dem Abspielen anhören."
+            "name": "Set the timer",
+            "text": "Pick anything up to 10 hours. Playback fades out gradually so the stop never startles you awake."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "Klänge mischen (optional)",
-            "text": "Lege weißes Rauschen über Wellen oder Regen über sanfte Meditation—stelle deinen Abend-Mix zusammen."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 5,
-            "name": "Schlaf-Timer einstellen",
-            "text": "Aktiviere automatisches Ausblenden, wenn du nicht die ganze Nacht hören willst. Der Sound wird leiser, nachdem du eingeschlafen bist."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 6,
-            "name": "Abspielen und Lautstärke anpassen",
-            "text": "Laut genug, um Störgeräusche zu überdecken, aber angenehm für die Ohren. iPhone am Bett oder Kopfhörer—beides funktioniert."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 7,
-            "name": "Für Offline speichern",
-            "text": "Speichere Favoriten lokal—praktisch auf Reisen oder bei schwachem WLAN im Schlafzimmer."
+            "name": "Press play and sleep",
+            "text": "Lock the screen and put the phone down. Sounds keep playing all night — even offline."
           }
         ]
       }
