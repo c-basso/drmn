@@ -218,12 +218,12 @@
       "Simple interface: pick a sound and press play, no setup",
       "Works offline once you download sounds, up to 10 hours per charge",
       "Battery-optimized for all-night playback",
-      "Free to download, with an optional $29.99 lifetime unlock"
+      "Free to download, with an optional one-time lifetime unlock"
     ]
   },
   "comparison": {
     "title": "DRMN vs Calm & BetterSleep — How Sleep Sound Apps Compare",
-    "description": "See how DRMN compares to Calm and BetterSleep for sleep sounds on iPhone. Based on publicly listed App Store features and typical U.S. pricing as of 2026.",
+    "description": "See how DRMN compares to Calm and BetterSleep for sleep sounds on iPhone. Based on publicly listed App Store features as of 2026.",
     "table": {
       "headers": [
         "Feature",
@@ -275,10 +275,10 @@
           "premium": "Timer features in premium"
         },
         {
-          "feature": "Typical premium price",
-          "drmn": "Optional lifetime $29.99",
-          "typical": "~$69.99/year",
-          "premium": "~$59.99/year"
+          "feature": "Paid plan",
+          "drmn": "Optional subscription or one-time lifetime purchase",
+          "typical": "Annual subscription",
+          "premium": "Annual subscription"
         }
       ]
     }

@@ -214,7 +214,7 @@
       "Interfaz simple: elige un sonido y pulsa play, sin configuración",
       "Funciona sin conexión tras descargar los sonidos, hasta 10 horas por carga",
       "Batería optimizada para reproducir toda la noche",
-      "Descarga gratuita, con desbloqueo de por vida opcional por 29,99 US$"
+      "Descarga gratuita, con desbloqueo de por vida opcional mediante pago único"
     ]
   },
   "comparison": {
@@ -271,10 +271,10 @@
           "premium": "Temporizador en premium"
         },
         {
-          "feature": "Precio premium típico",
-          "drmn": "Pago único opcional de ~29,99 US$",
-          "typical": "~69,99 US$ al año",
-          "premium": "~59,99 US$ al año"
+          "feature": "Plan de pago",
+          "drmn": "Suscripción o pago único de por vida, opcionales",
+          "typical": "Suscripción anual",
+          "premium": "Suscripción anual"
         }
       ]
     }

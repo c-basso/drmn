@@ -1,0 +1,46 @@
+{
+  "slug": "is-rain-white-noise",
+  "title": "Is Rain White Noise? Rain vs White Noise for Sleep and Focus",
+  "seoTitle": "Is Rain White Noise? Rain vs White Noise for Sleep and Focus",
+  "description": "Is rain white noise? No: rain is broadband sound closer to pink noise. How the two differ, which masks better for sleep and focus, and when to mix them.",
+  "excerpt": "Rain gets called white noise all the time. On a spectrum chart it is something else, and the difference explains why many people sleep better to rain.",
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "author": "Vladimir Ivakhnenko",
+  "tags": [
+    "rain sounds",
+    "white noise",
+    "pink noise",
+    "sound colors",
+    "sleep sounds"
+  ],
+  "readingTimeMinutes": 5,
+  "hero": {
+    "src": "is-rain-white-noise.webp",
+    "source": "rain-sound1.jpg",
+    "alt": "Rain falling on a window at dusk, the kind of steady rain sound often mistaken for white noise"
+  },
+  "faq": [
+    {
+      "question": "Is rain considered white noise?",
+      "answer": "No. White noise has equal power at all frequencies. Rain is broadband but carries more energy in the low and middle frequencies and varies over time, so it is closer to pink noise. In casual speech people still call it white noise."
+    },
+    {
+      "question": "Is rain pink noise?",
+      "answer": "Steady rain is close to pink noise and is often listed as an example of it. A recording is not a pure noise color, though: light rain on leaves sounds brighter, and a heavy downpour leans toward brown noise."
+    },
+    {
+      "question": "Is rain or white noise better for sleep?",
+      "answer": "Both mask sudden sounds. White noise covers sharp, high-pitched noise best; rain is easier for most people to tolerate all night. Studies do not agree on a winner, so pick the one you stop noticing."
+    },
+    {
+      "question": "Can I mix rain and white noise?",
+      "answer": "Yes. Rain with a quiet layer of white noise covers voices better than rain alone, and rain over brown noise covers low rumble. DRMN's mixer gives each sound its own volume."
+    },
+    {
+      "question": "Is a fan white noise?",
+      "answer": "Not strictly. A fan produces broadband sound with more low-frequency energy and a motor hum, which puts it closer to pink or brown noise. It masks bedroom noise the same way."
+    }
+  ],
+  "content": "<p><strong>Rain is not white noise.</strong> White noise has equal power at every frequency, which the ear hears as a bright, even hiss. Rain is broadband sound too, but its energy leans toward the lower frequencies and it shifts from second to second, so a rain recording sits closer to pink noise with natural texture on top.</p>\n\n<p>The two do the same job at night. Both fill the quiet gaps where a door, a car, or a snore would otherwise stand out. The difference is how they feel after a few hours, and that decides which one you can sleep or work with.</p>\n\n<h2>Key takeaways</h2>\n<ul>\n<li>Rain is broadband noise, but it is not flat across frequencies, so it does not meet the definition of white noise.</li>\n<li>Steady rain is usually described as close to pink noise: softer highs, fuller lows.</li>\n<li>Rain masks sudden sounds nearly as well as white noise and most people find it easier to tolerate.</li>\n<li>Sharp, high-pitched noise is the case where white noise still covers more.</li>\n<li>You can mix the two. Rain with a little white or brown noise under it fixes most gaps.</li>\n</ul>\n\n<h2>What white noise is</h2>\n<p>Engineers name noise by its spectrum. <strong>White noise</strong> puts the same power into every frequency, the way white light contains every color. Because each higher octave spans twice as many frequencies as the one below it, white noise delivers more energy to the high end of your hearing. That is the hiss of a radio between stations.</p>\n<p><strong>Pink noise</strong> drops about 3 dB with each octave going up, which gives every octave equal energy and sounds more balanced. <strong>Brown noise</strong> falls about 6 dB per octave and sounds like a low rumble. Our overview of <a href=\"/blog/sound-colors-impact-sleep-quality/\">how sound colors differ</a> covers the full set.</p>\n\n<h2>Where rain sits on that scale</h2>\n<p>Rain is thousands of small impacts per second on leaves, roofs, pavement, and puddles. Random impacts spread sound across the whole audible range, which is why rain masks so well. The mix is not flat, though. High frequencies fade faster over distance and soft surfaces absorb them, so by the time rain reaches your window the low and middle bands dominate.</p>\n<p>That profile is why sleep and audio references tend to file steady rain under pink noise. An audio researcher at Columbia University puts it more carefully: natural sounds such as wind and waves are often closer to pink noise than white, and they carry extra modulation, a slow rise and fall that pure noise lacks (<a href=\"https://www.ee.columbia.edu/~dpwe/noise/\" rel=\"noopener\">Dan Ellis, Columbia</a>). Rain behaves the same way.</p>\n<p>One caveat. A rain track in an app or playlist is a recording, and recordings differ. The surface and the intensity change the sound:</p>\n<table>\n<thead><tr><th>Rain recording</th><th>How it sounds</th><th>Closest noise color</th></tr></thead>\n<tbody>\n<tr><td>Light rain on leaves</td><td>Thin, bright, hissy</td><td>Between white and pink</td></tr>\n<tr><td>Steady rain on a roof</td><td>Full, even patter</td><td>Pink</td></tr>\n<tr><td>Heavy downpour</td><td>Dense, with low roar</td><td>Pink to brown</td></tr>\n<tr><td>Rain with thunder</td><td>Steady bed plus loud low bursts</td><td>Not steady enough to class</td></tr>\n</tbody>\n</table>\n\n<h2>Rain vs white noise for sleep</h2>\n<p>For masking, steadiness matters more than color. Your sleeping brain reacts to change, so any even, non-verbal sound that raises the room's background level makes a sudden noise less likely to wake you. Rain and white noise both qualify.</p>\n<p>They differ in comfort. White noise is the stronger cover for sharp, high-pitched sounds such as voices, dishes, or a phone alert in the next room, and some people find its hiss tiring by morning. Rain is gentler on the ear and familiar, so more people can leave it on all night. Studies on which sound improves sleep the most do not agree, so your own tolerance is the best guide.</p>\n<ul>\n<li><strong>Pick rain</strong> if hiss irritates you, if you want something that feels natural, or if your noise problem is general household sound.</li>\n<li><strong>Pick white noise</strong> if what wakes you is sharp and high: speech through a wall, a barking dog, hallway doors.</li>\n<li><strong>Skip thunder</strong> for sleep unless you know it relaxes you. Each rumble is a sudden change, which is what masking is meant to remove.</li>\n</ul>\n<p>Volume counts more than the choice of sound. Keep either one around 40 to 50 dB at the pillow; the <a href=\"/blog/white-noise-machine-guide/\">white noise machine guide</a> explains how to measure that. For the full bedtime setup, see <a href=\"/guides/rain-sounds-for-sleeping/\">rain sounds for sleeping</a> and <a href=\"/blog/white-noise-for-sleep/\">white noise for sleep</a>.</p>\n\n<h2>Rain vs white noise for focus</h2>\n<p>The same logic holds at a desk. White noise hides nearby speech best, which matters in an open office. Rain is easier to keep on for a three-hour work block. If rain helps you concentrate, <a href=\"/blog/rain-sounds-for-focus/\">rain sounds for focus</a> covers which kind of rain to use and how loud.</p>\n\n<h2>How to tell what your rain track is doing</h2>\n<ol>\n<li>Play white noise and your rain track at the same volume, one after the other. If the rain sounds darker and less hissy, it is behaving like pink noise.</li>\n<li>Listen for a loop point. A drip, a car, or a bird that returns every 30 seconds will start to stand out at night.</li>\n<li>Test it against your real noise. Ask someone to talk in the next room while the track plays. If you can follow the words, add a thin layer of white noise.</li>\n<li>If low sounds still get through, such as footsteps or traffic rumble, add brown noise under the rain instead.</li>\n</ol>\n<p>In DRMN you can do all four steps in the mixer: rain, white noise, and brown noise each get their own volume slider, and the mix plays offline with the screen locked.</p>\n\n<h2>Is a fan white noise? Is the ocean?</h2>\n<p>The same answer applies to most household and nature sounds. A fan is broadband with a low motor hum, closer to pink or brown noise; our <a href=\"/guides/fan-noise-for-sleep/\">fan noise for sleeping</a> guide goes into it. Ocean waves swell and fade every few seconds, so they are less steady than rain. People call all of them white noise in everyday speech, and for choosing a sleep sound that loose usage does no harm.</p>\n\n<blockquote><strong>Medical disclaimer:</strong> Sleep and focus audio supports healthy habits; it is not a substitute for clinical care. If poor sleep persists for weeks, you snore loudly, or you feel exhausted despite long time in bed, talk to a healthcare provider.</blockquote>"
+}

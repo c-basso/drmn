@@ -1,0 +1,46 @@
+[
+  {
+    "date": "2026-12-24",
+    "totals": {
+      "clicks": 32,
+      "impressions": 4040
+    },
+    "pages": [
+      {
+        "page": "https://drmn.xyz/guides/fan-noise-for-sleep/",
+        "query": "fan noise for sleeping",
+        "position": 18.5,
+        "impressions": 32,
+        "clicks": 1
+      },
+      {
+        "page": "https://drmn.xyz/guides/white-noise-app/",
+        "query": "white noise iphone",
+        "position": 28.5,
+        "impressions": 59,
+        "clicks": 0
+      },
+      {
+        "page": "https://drmn.xyz/blog/best-white-noise-apps-iphone-compared/",
+        "query": "white noise app for iphone",
+        "position": 11.8,
+        "impressions": 528,
+        "clicks": 1
+      },
+      {
+        "page": "https://drmn.xyz/blog/sound-volume-sleep-quality/",
+        "query": "acceptable decibel levels for sleeping",
+        "position": 10.9,
+        "impressions": 452,
+        "clicks": 3
+      },
+      {
+        "page": "https://drmn.xyz/blog/sound-masking-focus-open-office/",
+        "query": "office white noise",
+        "position": 23.4,
+        "impressions": 400,
+        "clicks": 0
+      }
+    ]
+  }
+]

@@ -23,3 +23,10 @@
 - `privacy.html` - Privacy policy page
 - `terms.html` - Terms of service page
 - `package.json` - Node.js dependencies and scripts
+
+## Pricing in content (decided 2026-12-25)
+
+- **Do not write exact app prices on any page**: not DRMN's ($5.99 / $29.99) and not competitors' (Calm, BetterSleep, etc.). Exact figures do not help rankings or conversions and go stale; a wrong "$19.99" sat in three posts.
+- Describe the **pricing model** instead: "free download", "1-hour timer free, up to 10 hours with premium", "optional subscription or one-time lifetime purchase", "annual subscription".
+- Rough ranges for a product category (for example "a $50 bedside machine") are fine.
+- The actual prices live only in `app.md` and `app_info.subscriptions` in `build/*.json` (data, not rendered as page copy). Do not reopen this question in SEO plans or audits.

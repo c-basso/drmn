@@ -21,7 +21,7 @@
 - Minimum iOS: iOS 17.1 or later
 - User-reported: App Store reviewers often cite faster sleep onset when masking background noise (individual results vary)
 - Public website: https://drmn.xyz/
-- Last website build date: 2026-12-14
+- Last website build date: 2026-12-24
 
 ## Main sections
 - [Home](https://drmn.xyz/): Product overview, how it works, FAQ, and App Store link
@@ -33,14 +33,14 @@
 
 ## How-to guides (English)
 - [All guides](https://drmn.xyz/guides/)
-- [What Makes a Good White Noise App for iPhone](https://drmn.xyz/guides/white-noise-app/): Choosing a white noise app for iPhone? Check for gapless loops, screen-off playback, a fade-out timer and offline mode, then play white noise all night.
+- [White Noise on iPhone: the Built-In Option and What an App Adds](https://drmn.xyz/guides/white-noise-app/): How to play white noise on iPhone with built-in Background Sounds, and what a white noise app adds: gapless loops, a fade-out timer, mixing and offline mode.
 - [Sound Machine App vs Bedside Machine: Which Should You Buy?](https://drmn.xyz/guides/sound-machine-app/): Can a sound machine app for sleep replace a $50 bedside device? What an iPhone app adds (mixing, fade timer, travel), when hardware still wins, and setup.
 - [The Best Sounds for Sleep, Ranked by What Wakes You](https://drmn.xyz/guides/best-sounds-for-sleep/): White, pink, and brown noise, rain, fan, and ocean waves compared: which sound to sleep to for traffic, snoring, racing thoughts, or a too-quiet room.
 - [How to Fall Asleep Fast Using Sound](https://drmn.xyz/guides/fall-asleep-fast/): Fall asleep faster with sound conditioning: the same steady audio cue every night trains your brain to switch off. A 15-minute routine with DRMN settings.
 - [Rain Sounds for Sleeping: Why They Work and How to Use Them](https://drmn.xyz/guides/rain-sounds-for-sleeping/): Rain sounds sit close to pink noise: broadband masking with a natural texture. Why rain beats white noise for many sleepers, plus a rain + brown noise mix.
 - [White Noise for Babies: Safe Volume, Distance, and Setup](https://drmn.xyz/guides/white-noise-for-babies/): Baby white noise, safely: 50 decibels or below, at least 7 feet from the crib, a timer instead of loud all-night play. Plus which sounds settle newborns.
 - [How to Block Out Snoring With Sound Masking](https://drmn.xyz/guides/block-out-snoring/): Snoring peaks in the low frequencies, so ordinary white noise misses it. Use brown noise, or rain over brown noise, set just above the snoring volume.
-- [Fan Noise for Sleep — Without Running a Fan All Night](https://drmn.xyz/guides/fan-noise-for-sleep/): Fan sound for sleep without the cold air, dust, or electricity of a real fan. Why fan hum works as a sleep cue and how to loop it on iPhone with a timer.
+- [Fan Noise for Sleeping, Without Running a Fan All Night](https://drmn.xyz/guides/fan-noise-for-sleep/): Fan noise for sleeping without the cold air, dust, or power bill of a real fan. Why the hum works, whether it is white noise, and how to loop it on iPhone.
 
 ## How-to guides (Русский)
 - [Русский guides hub](https://drmn.xyz/ru/guides/)
@@ -55,6 +55,7 @@
 
 ## Blog posts
 - [All posts](https://drmn.xyz/blog/)
+- [Is Rain White Noise? Rain vs White Noise for Sleep and Focus](https://drmn.xyz/blog/is-rain-white-noise/): Is rain white noise? No: rain is broadband sound closer to pink noise. How the two differ, which masks better for sleep and focus, and when to mix them.
 - [White Noise Machine: How It Works, Volume, and App Alternatives](https://drmn.xyz/blog/white-noise-machine-guide/): How a white noise machine works, whether it actually helps you sleep, how loud to set it, and when your iPhone can replace one. Plain answers, no hype.
 - [Sleep Sounds All Night vs Timer: What Works](https://drmn.xyz/blog/all-night-sleep-sounds-vs-timer/): All-night sleep sounds vs timer: when to loop audio until morning, when a 30–60 minute fade works better, and how to test both for noisy vs quiet bedrooms.
 - [Sleep Sounds Travel Hacks: Planes, Hotels, Jet Lag](https://drmn.xyz/blog/sleep-sounds-travel-hacks/): Sleep sounds travel hacks for planes, trains, and hotels: mask cabin noise with pink or brown noise, safe volume, offline downloads, and jet-lag wind-down.
@@ -69,7 +70,7 @@
 - [Noise-Canceling Headphones for Sleep: When They Help](https://drmn.xyz/blog/noise-canceling-headphones-sleep/): Can noise-canceling headphones improve sleep? Learn when ANC helps, when speakers work better, safe volume, side-sleep fit, and pairing with DRMN sleep sounds.
 - [How Sound Colors Shape Sleep Quality](https://drmn.xyz/blog/sound-colors-impact-sleep-quality/): How sound colors shape sleep quality: compare white, pink, brown, and green noise on apps and machines, pick the right tone, and set safe volume levels.
 - [Sound Frequency and Circadian Rhythms: Timing Audio Right](https://drmn.xyz/blog/sound-frequency-circadian-rhythms/): Learn how sound frequency and circadian rhythms interact at bedtime and wake-up. Evening and morning audio cues, safe volume, and a simple weekly routine.
-- [Sound Masking for Focus in Open Offices](https://drmn.xyz/blog/sound-masking-focus-open-office/): Sound masking for focus adds steady background audio so sudden office noise stands out less. Learn how it works, which sounds to use, volume, and setup tips.
+- [Office White Noise and Sound Masking for Focus in Open Offices](https://drmn.xyz/blog/sound-masking-focus-open-office/): Office white noise and sound masking add steady background audio so speech and sudden noise distract less. How each works, which sound to pick, and volume.
 - [Brown Noise for Concentration: How Deep Sound Helps Focus](https://drmn.xyz/blog/brown-noise-concentration-benefits/): Does brown noise help you study? How it masks distractions, how it compares to white noise, what research says, and the safe volume for long study sessions.
 - [Pink Noise for Deep Sleep: What Research Shows](https://drmn.xyz/blog/pink-noise-for-deep-sleep/): Pink noise for deep sleep is softer than white noise and may support slow-wave rest. Learn how it works, what studies suggest, safe volume, and how to test it.
 - [Rain Sounds for Focus: Why Steady Rain Helps Deep Work](https://drmn.xyz/blog/rain-sounds-for-focus/): Why rain sounds help you focus at work or while studying, which rainfall textures mask distractions best, what to skip, and how loud to play them for hours.
@@ -158,4 +159,4 @@ DRMN is developed by Vladimir Ivakhnenko, an independent iOS developer. The app 
 - Privacy: https://drmn.xyz/privacy.html
 - Terms: https://drmn.xyz/terms.html
 
-Last updated: 2026-12-14
+Last updated: 2026-12-24

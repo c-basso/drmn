@@ -5,9 +5,17 @@
     <link>https://drmn.xyz/blog/</link>
     <description>Guides on white noise, sleep sounds, and focus audio for better rest and concentration.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://drmn.xyz/blog/feed.xml" rel="self" type="application/rss+xml"/>
     
+    <item>
+      <title>Is Rain White Noise? Rain vs White Noise for Sleep and Focus</title>
+      <link>https://drmn.xyz/blog/is-rain-white-noise/</link>
+      <guid isPermaLink="true">https://drmn.xyz/blog/is-rain-white-noise/</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Rain gets called white noise all the time. On a spectrum chart it is something else, and the difference explains why many people sleep better to rain.</description>
+      <enclosure url="https://drmn.xyz/blog/img/is-rain-white-noise.webp" type="image/webp" length="235536"/>
+    </item>
     <item>
       <title>White Noise Machine: How It Works, Volume, and App Alternatives</title>
       <link>https://drmn.xyz/blog/white-noise-machine-guide/</link>
@@ -121,7 +129,7 @@
       <enclosure url="https://drmn.xyz/blog/img/sound-frequency-circadian-rhythms.webp" type="image/webp" length="60198"/>
     </item>
     <item>
-      <title>Sound Masking for Focus in Open Offices</title>
+      <title>Office White Noise and Sound Masking for Focus in Open Offices</title>
       <link>https://drmn.xyz/blog/sound-masking-focus-open-office/</link>
       <guid isPermaLink="true">https://drmn.xyz/blog/sound-masking-focus-open-office/</guid>
       <pubDate>Thu, 18 Jun 2026 12:00:00 GMT</pubDate>
