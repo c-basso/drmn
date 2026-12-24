@@ -5,3 +5,5 @@ service_account.json
 gsc/
 .index-google-state.json
 .index-google-state.json.tmp
+seo/
+*.zip
